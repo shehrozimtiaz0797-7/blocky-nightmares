@@ -3,9 +3,9 @@ Rendered by blocky/facility_build.py (sets: office, corridor, factory hall, cont
 """
 
 VOICE = "en-US-AndrewMultilingualNeural"
-RATE = "+6%"
+RATE = "+0%"
 PITCH = "-4Hz"
-PAD = 0.32
+PAD = 0.42
 TITLE = "I Took the Night Shift at an Empty Toy Factory 😨 (Part 1) #shorts"
 HOOK = "The manager gave me one rule: never talk to the night workers. I never said a word. They still found me. 😨"
 STORY_ID = "factory1"
