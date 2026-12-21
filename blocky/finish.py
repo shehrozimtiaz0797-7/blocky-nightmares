@@ -5,7 +5,8 @@ import json, subprocess, sys, wave
 import numpy as np
 import importlib, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-story = importlib.import_module(os.environ.get("STORY", "story"))
+import storyload
+story = storyload.load()
 
 D = sys.argv[1]
 T = json.load(open(f"{D}/timing.json"))
