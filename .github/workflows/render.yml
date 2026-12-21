@@ -116,8 +116,33 @@ jobs:
           BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
         run: |
           python blocky/upload.py out "${{ inputs.publish_at }}"
-          git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add history.json && git commit -qm "history: ${{ inputs.story }}" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done || true
+      - name: Save to history.json (safe when several videos finish together)
+        if: inputs.mode == 'full' && inputs.upload == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STORY_ID_IN: ${{ inputs.story }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, time, urllib.request, urllib.error
+          sid = os.path.basename(os.environ["STORY_ID_IN"]).rsplit(".json", 1)[0]
+          mine = [h for h in json.load(open("history.json")) if h.get("story") == sid and h.get("videoId")]
+          if not mine: raise SystemExit("nothing new to save")
+          u = "https://api.github.com/repos/${{ github.repository }}/contents/history.json"
+          H = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"}
+          for i in range(8):
+              cur = json.load(urllib.request.urlopen(urllib.request.Request(u + "?ref=main", headers=H)))
+              h = json.loads(base64.b64decode(cur["content"]))
+              if any(x.get("story") == sid and x.get("videoId") for x in h): print("already saved"); break
+              h.append(mine[-1])
+              body = json.dumps({"message": "history: " + sid, "sha": cur["sha"], "branch": "main",
+                                 "content": base64.b64encode(json.dumps(h, indent=1, ensure_ascii=False).encode()).decode()}).encode()
+              try:
+                  urllib.request.urlopen(urllib.request.Request(u, body, H, method="PUT")); print("saved", mine[-1]); break
+              except urllib.error.HTTPError as e:
+                  print("retry", i, e.code); time.sleep(3 + 4 * i)
+          else:
+              raise SystemExit("could not save history.json")
+          PY
       - name: Publish to branch blocky-out
         run: |
           cd pub
