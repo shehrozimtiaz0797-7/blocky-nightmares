@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-23-4",
+ "series": "night_shift",
+ "part": 4,
+ "title": "The Night Shift: One Minute to Six 😨 (Part 4) #shorts",
+ "hook": "The guard was one of them. A worker handed me a yellow cap in my size. The clock said 5:59. 😨",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s7",
+ "keywords": [
+  "guard",
+  "smile",
+  "ran",
+  "worker",
+  "exit",
+  "manager",
+  "cap",
+  "six",
+  "minute",
+  "list",
+  "five"
+ ],
+ "shots": [
+  {
+   "set": "hall",
+   "cam": "close",
+   "on": "guard",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "stand",
+     "at": "floor",
+     "face": "crates",
+     "mood": "happy"
+    }
+   ],
+   "text": "The guard's smile stretched wider and wider. He was one of them.",
+   "fx": [
+    "sting@0.3"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "crowd": {
+    "look": true
+   },
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "floor",
+     "to": "entrance",
+     "mood": "scared"
+    }
+   ],
+   "text": "I ran, and every worker turned to watch me go.",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow_actor",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "far",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "text": "The corridor felt longer than before. The exit sign kept moving away.",
+   "light": "flicker",
+   "id": "s3",
+   "fx": []
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "far",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "text": "Somewhere behind me, the manager called my name. Shift isn't over, Max.",
+   "light": "dark",
+   "id": "s4",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "to": "middle",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
+     "mood": "happy"
+    }
+   ],
+   "text": "I ran into the locker room again. This time, I wasn't alone.",
+   "light": "flicker",
+   "id": "s5",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "actors": [
+    {
+     "who": "w",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "middle",
+     "face": "bench",
+     "mood": "scared"
+    }
+   ],
+   "text": "A worker sat on the bench, holding a yellow cap. My size.",
+   "id": "s6",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "on": "w",
+   "actors": [
+    {
+     "who": "w",
+     "act": "talk",
+     "at": "bench",
+     "face": "middle",
+     "mood": "happy"
+    }
+   ],
+   "voice_role": "creature",
+   "text": "Put it on. It's almost six.",
+   "fx": [
+    "sting@0.0"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away"
+    }
+   ],
+   "text": "On the cameras, the factory clock said five fifty nine.",
+   "light": "red",
+   "fx": [
+    "buzz@0.2"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "text": "If I could just survive one more minute.",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "talk",
+     "at": "behind_desk",
+     "face": "desk_front",
+     "mood": "happy"
+    }
+   ],
+   "text": "In his office, the manager crossed my name off the list. Follow for part five.",
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s10"
+  }
+ ]
+}
