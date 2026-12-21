@@ -124,3 +124,11 @@ jobs:
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add -A; git commit -qm "blocky ${{ inputs.mode }} $(date -u +%FT%TZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "v/$ID"
+          echo "OUT_SHA=$(git rev-parse HEAD)" >> $GITHUB_ENV
+      - name: Schedule on TikTok (Buffer)
+        if: inputs.mode == 'full' && inputs.upload == 'true' && inputs.publish_at != ''
+        continue-on-error: true
+        env:
+          STORY: ${{ inputs.story }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/${{ env.OUT_SHA }}/final.mp4" "${{ inputs.publish_at }}"
