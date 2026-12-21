@@ -1,0 +1,65 @@
+name: Publish an already-rendered video (YouTube + TikTok)
+# Owner 22 Dec: the approved 3D test "The Night Shift Part 1" was rendered already; this uploads it without rendering again.
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: story module (e.g. factory1) or stories/<id>.json
+        required: true
+      sha:
+        description: commit of branch v/<id> that holds final.mp4
+        required: true
+      publish_at:
+        description: publish time ISO UTC (scheduled, private until then)
+        required: true
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the video
+        run: |
+          mkdir -p out && curl -sfL -o out/final.mp4 "https://raw.githubusercontent.com/${{ github.repository }}/${{ inputs.sha }}/final.mp4"
+          ls -la out/final.mp4
+          echo "OUT_SHA=${{ inputs.sha }}" >> $GITHUB_ENV
+      - name: Upload to YouTube
+        env:
+          STORY: ${{ inputs.story }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+        run: python blocky/upload.py out "${{ inputs.publish_at }}"
+      - name: Save to history.json (safe when several videos finish together)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STORY_ID_IN: ${{ inputs.story }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, time, urllib.request, urllib.error
+          sid = os.path.basename(os.environ["STORY_ID_IN"]).rsplit(".json", 1)[0]
+          mine = [h for h in json.load(open("history.json")) if h.get("story") == sid and h.get("videoId")]
+          if not mine: raise SystemExit("nothing new to save")
+          u = "https://api.github.com/repos/${{ github.repository }}/contents/history.json"
+          H = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"}
+          for i in range(8):
+              cur = json.load(urllib.request.urlopen(urllib.request.Request(u + "?ref=main", headers=H)))
+              h = json.loads(base64.b64decode(cur["content"]))
+              if any(x.get("story") == sid and x.get("videoId") for x in h): print("already saved"); break
+              h.append(mine[-1])
+              body = json.dumps({"message": "history: " + sid, "sha": cur["sha"], "branch": "main",
+                                 "content": base64.b64encode(json.dumps(h, indent=1, ensure_ascii=False).encode()).decode()}).encode()
+              try:
+                  urllib.request.urlopen(urllib.request.Request(u, body, H, method="PUT")); print("saved", mine[-1]); break
+              except urllib.error.HTTPError as e:
+                  print("retry", i, e.code); time.sleep(3 + 4 * i)
+          else:
+              raise SystemExit("could not save history.json")
+          PY
+      - name: Schedule on TikTok (Buffer)
+        continue-on-error: true
+        env:
+          STORY: ${{ inputs.story }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/${{ env.OUT_SHA }}/final.mp4" "${{ inputs.publish_at }}"
