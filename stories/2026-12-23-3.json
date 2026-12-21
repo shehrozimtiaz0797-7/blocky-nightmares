@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-23-3",
+ "series": "night_shift",
+ "part": 3,
+ "title": "The Night Shift: Don't Talk at the Belt 😨 (Part 3) #shorts",
+ "hook": "An old guard told me the doors only open at 6 AM. Until then, work the belt and never talk. 😨",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s10",
+ "keywords": [
+  "manager",
+  "factory",
+  "footsteps",
+  "guard",
+  "six",
+  "belt",
+  "talk",
+  "heads",
+  "whispered",
+  "four"
+ ],
+ "shots": [
+  {
+   "set": "control",
+   "cam": "back",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "monitors",
+     "to": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "corner",
+     "face": "monitors",
+     "mood": "happy"
+    }
+   ],
+   "text": "I pushed past the manager and ran into the dark factory.",
+   "fx": [
+    "slam@0.2"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "far",
+     "to": "start",
+     "mood": "scared",
+     "flashlight": true
+    },
+    {
+     "who": "w",
+     "act": "walk",
+     "at": "end",
+     "to": "far"
+    }
+   ],
+   "text": "Behind me, slow footsteps followed. Always the same distance.",
+   "light": "flicker",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "crowd": {},
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "to": "crates",
+     "mood": "scared"
+    }
+   ],
+   "text": "The machines were still running. The workers didn't even look up.",
+   "fx": [
+    "rumble@0.0"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "crowd": {},
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "crates",
+     "face": "floor",
+     "mood": "scared"
+    },
+    {
+     "who": "guard",
+     "act": "point",
+     "at": "floor",
+     "face": "crates"
+    }
+   ],
+   "text": "Behind the crates, an old security guard grabbed my arm.",
+   "id": "s4",
+   "fx": []
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "on": "guard",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "talk",
+     "at": "floor",
+     "face": "crates"
+    }
+   ],
+   "voice_role": "man",
+   "text": "Don't scream, kid. I've been stuck here since nineteen ninety nine.",
+   "id": "s5",
+   "fx": []
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "crates",
+     "face": "floor",
+     "mood": "scared"
+    }
+   ],
+   "text": "He said the doors only open at six in the morning.",
+   "id": "s6",
+   "fx": []
+  },
+  {
+   "set": "hall",
+   "cam": "belt",
+   "crowd": {},
+   "actors": [],
+   "text": "Until then, you work the belt like them. And you never talk.",
+   "id": "s7",
+   "fx": []
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "crowd": {},
+   "actors": [
+    {
+     "who": "hero",
+     "act": "work",
+     "at": "behind_workers",
+     "face": "belt_3"
+    }
+   ],
+   "text": "So I stood at the belt with the night workers.",
+   "fx": [
+    "drone@0.0"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "crowd": {
+    "heads": true
+   },
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_workers",
+     "face": "belt_3",
+     "mood": "scared"
+    }
+   ],
+   "text": "Then the belt stopped. And twelve heads turned toward me.",
+   "fx": [
+    "sting@0.42"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "on": "guard",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "talk",
+     "at": "floor",
+     "face": "crates",
+     "mood": "happy"
+    }
+   ],
+   "voice_role": "whisper",
+   "text": "You just talked, kid. Follow for part four.",
+   "fx": [
+    "sting@0.0"
+   ],
+   "id": "s10"
+  }
+ ]
+}
