@@ -1,0 +1,12 @@
+name: Buffer TikTok channels (read-only list)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python blocky/tiktok.py list
