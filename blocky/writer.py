@@ -22,17 +22,30 @@ for f in sorted(glob.glob("stories/*.json"))[-60:]:
 
 catalog = {k: {"about": v["about"], "hero_spots": list(v["hero"]), "creature_spots": list(v["creature"]), "cams": list(v["cams"])}
            for k, v in KC.SETS.items()}
-EXAMPLE = json.load(open(sorted(glob.glob("stories/*.json"))[0])) if glob.glob("stories/*.json") else {}
+EXAMPLE = {}
+for f in sorted(glob.glob("stories/*.json"), reverse=True):   # newest story that fits today's rules
+    try:
+        ex = json.load(open(f))
+        if not KC.validate(json.loads(json.dumps(ex)))[1]:
+            EXAMPLE = ex; break
+    except Exception:
+        pass
+LO, HI = KC.LIMITS["words"]
 PROMPT = f"""You write ONE original, short horror story for a YouTube Shorts channel (Blocky Nightmares):
-2D stickman characters inside 3D sets, a calm narrator, ~35-45 seconds, 7-10 shots, 70-120 words in total.
-Rules: hook in the first sentence (a rule, a warning, a strange text or a sound at night); build tension; a twist in the
-last shot that ends with "Follow for part two."; no gore, no real people or brands, no self-harm, suitable for teens.
-Each shot's text is 6-20 words. Use the creature only in 2-4 shots. Use a phone shot (set "phone") for any text message.
-For a mirror shot use set "bathroom", cam "mirror", hero pose "back", creature "twin" at "reflection".
-In bedroom the "bed" spot means the hero sits in bed. "window" creature spots only show glowing eyes.
+2D stickman characters inside 3D sets, a calm narrator, 25-32 seconds, {KC.LIMITS["shots"][0]}-{KC.LIMITS["shots"][1]} shots,
+{LO}-{HI} words in total. Each shot's text is 4-{KC.LIMITS["shot_words"]} words.
+Rules: the first sentence is the hook (a rule, a warning, a strange text or a sound at night); build tension fast; a twist
+near the end; the last shot ends with "Follow for part two."; no gore, no real people or brands, no self-harm, suitable for teens.
+The video opens with a 1.5 second flash of the scariest shot: set "cold_open" to the id of that shot (a creature shot, e.g. "s6").
+Make it MOVE: give the hero a "move" in at least 3 shots: walk, run, back_away or turn (turn = seen from behind, then turns).
+Creature shots: set "approach": true when it should come closer. Use the creature in 2-4 shots.
+Use a phone shot (set "phone") for any text message. For a mirror shot use set "bathroom", cam "mirror", hero pose "back",
+creature "twin" at "reflection". In bedroom the "bed" spot means the hero sits in bed. "window" spots show glowing eyes
+(or the "smiler" face). Use a set or creature that the last stories did NOT use, so every video looks different.
+Series (optional): {json.dumps(KC.SERIES)}; if you write an episode, set "series" and start the title with "Grandma's Rule #N:".
 Voice roles: narrator (default), creature (a creepy voice from the dark), whisper, man, child.
 FX (optional, list, add "@0.5" for the moment in the shot): {KC.FX}.
-Heroes: {KC.HEROES}. Poses: {KC.POSES}. Moods: {KC.MOODS}. Creatures: {json.dumps(KC.CREATURES)}.
+Heroes: {KC.HEROES}. Poses: {KC.POSES}. Moves: {KC.MOVES}. Moods: {KC.MOODS}. Creatures: {json.dumps(KC.CREATURES)}.
 Sets (use only these names, spots and cams): {json.dumps(catalog)}
 Do NOT reuse these story ideas/titles: {json.dumps(used[-40:])}
 Return ONLY JSON in exactly this shape (title ends with an emoji and " #shorts", hook is 1-2 sentences for the description,
