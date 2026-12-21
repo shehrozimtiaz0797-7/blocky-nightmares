@@ -26,7 +26,7 @@
  "shots": [
   {
    "set": "control",
-   "cam": "back",
+   "cam": "door",
    "actors": [
     {
      "who": "hero",
