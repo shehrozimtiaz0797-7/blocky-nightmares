@@ -1,0 +1,69 @@
+"""Upload out/final.mp4 to the Blocky Nightmares channel (and only that channel).
+python blocky/upload.py out <publish_at_iso_utc or ''>
+- Refuses to upload if the token's channel is not Blocky Nightmares.
+- Skips if this story id is already in history.json (no duplicates).
+- Scheduled uploads go up as private with publishAt (YouTube makes them public at that time).
+"""
+import importlib, json, os, sys, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+STORY = os.environ.get("STORY", "story")
+story = importlib.import_module(STORY)
+D = sys.argv[1]
+PUBLISH_AT = sys.argv[2] if len(sys.argv) > 2 else ""
+CHANNEL_ID = "UC95WlWMspzSHq_1D3vmsnHg"   # Blocky Nightmares
+HIST = "history.json"
+
+
+def token():
+    data = urllib.parse.urlencode({
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    return json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=30))["access_token"]
+
+
+def api(url, tok, body=None, method="GET", headers=None):
+    h = {"Authorization": "Bearer " + tok}
+    h.update(headers or {})
+    req = urllib.request.Request(url, body, h, method=method)
+    return urllib.request.urlopen(req, timeout=600)
+
+
+hist = json.load(open(HIST)) if os.path.exists(HIST) else []
+if any(x.get("story") == STORY and x.get("videoId") for x in hist):
+    print("already uploaded:", STORY); sys.exit(0)
+
+tok = token()
+me = json.load(api("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", tok))
+cid = me["items"][0]["id"] if me.get("items") else None
+if cid != CHANNEL_ID:
+    sys.exit(f"REFUSING: token belongs to {cid}, not Blocky Nightmares")
+
+title = story.TITLE if "#shorts" in story.TITLE.lower() else story.TITLE + " #shorts"
+hook = getattr(story, "HOOK", story.SHOTS[0]["text"])
+desc = (f"{hook}\n\n"
+        "A short original 3D horror story from Blocky Nightmares. New scary stories every day.\n"
+        "🔔 Subscribe so you don't miss the next part!\n\n"
+        "This story is fiction. Narration uses an AI voice.\n\n"
+        "#horror #scarystories #horrorstory #animation #3danimation #creepy #shorts")
+tags = getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
+                               "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
+status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
+if PUBLISH_AT:
+    status["publishAt"] = PUBLISH_AT
+meta = {"snippet": {"title": title[:100], "description": desc, "tags": tags, "categoryId": "24",
+                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": status}
+path = f"{D}/final.mp4"
+size = os.path.getsize(path)
+r = api("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", tok,
+        json.dumps(meta).encode(), "POST",
+        {"Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+         "X-Upload-Content-Length": str(size)})
+loc = r.headers["Location"]
+with open(path, "rb") as f:
+    res = json.load(api(loc, tok, f.read(), "PUT", {"Content-Type": "video/mp4"}))
+vid = res["id"]
+print("uploaded", vid, res["status"].get("privacyStatus"), res["status"].get("publishAt"))
+hist.append({"story": STORY, "videoId": vid, "title": title, "publishAt": PUBLISH_AT or None})
+json.dump(hist, open(HIST, "w"), indent=1)
