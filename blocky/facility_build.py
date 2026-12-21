@@ -403,8 +403,8 @@ for xx in (-10, -3, 4, 11):
     box("ha_shade", (1.2, 1.2, 0.35), (HA + xx, 1.0, 5.4), (0.2, 0.22, 0.2), bevel=0.05, kind="metal")
     hl = light("ha_lamp", "SPOT", (HA + xx, 1.0, 5.2), 2600, (1, 0.85, 0.6), 0.3, rot=(0, 0, 0))
     hl.data.spot_size = math.radians(75)
-light("ha_fill", "AREA", (HA, 10, 8.0), 2600, (0.55, 0.65, 1.0), 12, rot=(math.radians(-50), 0, 0), size_y=6)
-light("ha_front", "AREA", (HA, -11, 7.0), 2600, (0.75, 0.8, 1.0), 12, rot=(math.radians(50), 0, 0), size_y=6)
+light("ha_fill", "AREA", (HA, 10, 8.0), 1500, (0.55, 0.65, 1.0), 12, rot=(math.radians(-50), 0, 0), size_y=6)
+light("ha_front", "AREA", (HA, -11, 7.0), 1500, (0.75, 0.8, 1.0), 12, rot=(math.radians(50), 0, 0), size_y=6)
 for mx in (-15.2, 15.2):   # machines swallowing the belt at both ends
     box("ha_mach", (2.5, 3.2, 3.2), (HA + mx, BELT_Y, 1.6), (0.55, 0.15, 0.12), bevel=0.05, kind="metal")
 belt_boxes = []
@@ -639,7 +639,7 @@ for i, w in enumerate(workers[:8]):
     key(w.head, "rotation_euler", F(s, 0.42), (0, 0, 0))
     key(w.head, "rotation_euler", F(s, 0.42) + 5, (0, 0, PI), "CONSTANT")
     w.face(F(s), "s")
-cam(s, 24, [(0.0, (HA - 1, -12.5, 3.2), (HA - 1, BELT_Y - 1.75, 2.0)), (1.0, (HA - 1, -9.5, 2.9), (HA - 1, BELT_Y - 1.75, 2.2))])
+cam(s, 24, [(0.0, (HA - 4.5, -9.0, 3.0), (HA - 4.5, BELT_Y - 1.75, 2.1)), (1.0, (HA - 4.5, -7.6, 2.8), (HA - 4.5, BELT_Y - 1.75, 2.2))])
 
 # ================================================================== camera handheld + render
 scene.frame_start = 1
