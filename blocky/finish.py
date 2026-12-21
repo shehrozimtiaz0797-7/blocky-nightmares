@@ -26,6 +26,7 @@ ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920"
        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
        "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
        "Style: W,Poppins ExtraBold,138,&H00FFFFFF,&H00FFFFFF,&H00101010,&H78000000,1,0,0,0,100,100,0,0,1,10,5,5,40,40,0,1",
+       "Style: E,Poppins ExtraBold,74,&H003A3AFF,&H003A3AFF,&H00101010,&H78000000,1,0,0,0,100,100,2,0,1,7,3,5,40,40,0,1",
        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 KEY = getattr(story, "KEYWORDS", {"b7", "down", "neighbors", "still", "me", "smiled", "five", "new", "button", "turned", "two"})
 words = [w for s in T["shots"] for w in s["words"]]
@@ -35,6 +36,21 @@ for i, (a, b, w) in enumerate(words):
     colr = "\\c&H00D7FF&" if clean in KEY else ""
     txt = "{\\pos(540,1250)\\fscx80\\fscy80\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)" + colr + "}" + clean
     ass.append(f"Dialogue: 0,{ts(a)},{ts(end)},W,,0,0,0,,{txt}")
+# ---------- cold open (22 Dec): the scariest moment first, then the story from the start
+DATA = getattr(story, "DATA", None) or {}
+CO_LEN = 1.5
+co = None
+if DATA.get("cold_open", "") != "none":
+    ids = [x["id"] for x in T["shots"]]
+    cid = DATA.get("cold_open") if DATA.get("cold_open") in ids else None
+    if not cid:
+        cre = [x.get("id") for x in DATA.get("shots", []) if x.get("creature")]
+        cid = cre[-1] if cre and cre[-1] in ids else (ids[-1] if ids else None)
+    if cid:
+        sh = next(x for x in T["shots"] if x["id"] == cid)
+        co = max(sh["start"], min(sh["start"] + sh["dur"] - CO_LEN, sh["start"] + sh["dur"] * 0.45))
+if co is not None:
+    ass.append("Dialogue: 1,0:00:00.00,0:00:01.60,E,,0,0,0,,{\\pos(540,300)\\fad(150,250)}EARLIER THAT NIGHT...")
 open(f"{D}/cap.ass", "w").write("\n".join(ass) + "\n")
 
 # ---------- sound design (made with math: no outside music)
@@ -109,13 +125,38 @@ with wave.open(f"{D}/sfx.wav", "wb") as wf:
     wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
     wf.writeframes((bed * 32767).astype(np.int16).tobytes())
 
-cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
-       "-filter_complex",
-       "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
-       "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a];"
-       f"[0:v]scale=1080:1920:flags=lanczos,subtitles={D}/cap.ass:fontsdir=fonts[vv]",
-       "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-       "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-       "-shortest", f"{D}/final.mp4"]
+AF = "aformat=sample_rates=48000:channel_layouts=stereo"
+if co is None:
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
+           "-filter_complex",
+           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
+           "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a];"
+           f"[0:v]scale=1080:1920:flags=lanczos,subtitles={D}/cap.ass:fontsdir=fonts[vv]",
+           "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+           "-shortest", f"{D}/final.mp4"]
+else:
+    # cold-open sound: a hit and a rising whine that cuts off at the flash
+    L = int(CO_LEN * SR); tt = np.arange(L) / SR
+    hit = (np.sin(2 * np.pi * 55 * tt) + 0.6 * np.sin(2 * np.pi * 82 * tt) + 0.5 * rng.standard_normal(L) * np.exp(-tt * 6)) * np.exp(-tt * 1.6)
+    rise = np.sin(2 * np.pi * (300 * tt + 900 * tt ** 2)) * (tt / CO_LEN) ** 2 * 0.35
+    coa = np.clip(0.45 * hit + rise, -1, 1) * np.minimum(1, (CO_LEN - tt) / 0.03)
+    with wave.open(f"{D}/co.wav", "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
+        wf.writeframes((coa * 32767).astype(np.int16).tobytes())
+    pdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                 f"{D}/picture.mp4"], capture_output=True, text=True).stdout.strip())
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
+           "-i", f"{D}/co.wav", "-filter_complex",
+           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
+           f"[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,{AF},apad,atrim=0:{pdur:.3f}[ma];"
+           f"[3:a]{AF}[ca];"
+           "[0:v]split[p1][p2];"
+           f"[p1]trim=start={co:.3f}:duration={CO_LEN},setpts=PTS-STARTPTS,scale=1188:2112:flags=lanczos,crop=1080:1920,"
+           f"eq=contrast=1.12:saturation=0.85,fade=t=out:st={CO_LEN - 0.12:.2f}:d=0.12:color=white,setsar=1[cv];"
+           f"[p2]scale=1080:1920:flags=lanczos,subtitles={D}/cap.ass:fontsdir=fonts,fade=t=in:st=0:d=0.18:color=white,setsar=1[mv];"
+           "[cv][ca][mv][ma]concat=n=2:v=1:a=1[vv][a]",
+           "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{D}/final.mp4"]
 subprocess.run(cmd, check=True)
 print("final ok")
