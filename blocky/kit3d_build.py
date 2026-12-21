@@ -393,7 +393,7 @@ for xx in range(-14, 15, 2):
     box("ha_leg", (0.15, 2.3, 0.1), (HA + xx, BELT_Y, 1.18), (0.6, 0.6, 0.62), kind="metal")
 hazard("ha_haz", HA, BELT_Y + 1.6, 0.006, 30, 0.35, along_x=True, n=40)
 hazard("ha_haz2", HA, BELT_Y - 1.6, 0.006, 30, 0.35, along_x=True, n=40)
-for (px, py) in ((-9, 5), (0, 5), (9, 5), (-9, -9), (0, -9), (9, -9)):
+for (px, py) in ((-13.5, 5), (13.5, 5), (-13.5, -10), (0, -10), (13.5, -10), (0, 11.5)):   # kept away from the action
     box("ha_pillar", (0.9, 0.9, 9), (HA + px, py, 4.5), (0.4, 0.4, 0.42), kind="noise")
     for k in range(6):
         box("ha_pstripe", (0.92, 0.92, 0.18), (HA + px, py, 0.3 + k * 0.36), HAZ_Y if k % 2 == 0 else HAZ_K)
@@ -568,6 +568,9 @@ for si, s in enumerate(STORYJ["shots"]):
     pos = {}        # actor -> (p0, p1, rot)
     cam_def = K3.SETS[st]["cams"].get(s.get("cam"))
     cam_loc0 = O(st, cam_def[0][0]) if cam_def else None
+    slit_k = int(s.get("locker", 4)) - 1 if s.get("cam") == "slits" else None
+    if slit_k is not None:
+        cam_loc0 = O(st, (K3.LOCKX[slit_k], K3.LY, 0))
     # ---- first pass: where every actor stands
     for a in s.get("actors", []):
         who = a["who"]
@@ -575,6 +578,8 @@ for si, s in enumerate(STORYJ["shots"]):
             continue
         p0 = spot(st, a["at"])
         p1 = spot(st, a["to"]) if a.get("to") and a.get("act") in ("walk", "run", "hide") else p0
+        if slit_k is not None and a["at"] == f"locker_{slit_k + 1}":   # seen through the vents: stand back a little
+            p0 = p0 + Vector((0, -1.6, 0)); p1 = p1 + Vector((0, -1.6, 0))
         pos[who] = [p0, p1, None]
     for a in s.get("actors", []):
         who = a["who"]
@@ -589,9 +594,9 @@ for si, s in enumerate(STORYJ["shots"]):
                 rot = yaw_to(p0, cam_loc0)
             elif fc == "away" and cam_loc0 is not None:
                 rot = yaw_to(p0, cam_loc0) + PI
-            elif fc in K3.SETS[st]["spots"]:
+            elif fc in K3.SETS[st]["spots"] and (spot(st, fc) - p0).length > 0.3:
                 rot = yaw_to(p0, spot(st, fc))
-            elif fc in pos:
+            elif fc in pos and (pos[fc][0] - p0).length > 0.3:
                 rot = yaw_to(p0, pos[fc][0])
             else:
                 rot = yaw_to(p0, cam_loc0) if cam_loc0 is not None else 0.0
@@ -608,11 +613,11 @@ for si, s in enumerate(STORYJ["shots"]):
             cam_keys(s, st, p0 - fwd * 4.0 + Vector((0.6, 0, 2.6)), p0 + fwd * 5 + Vector((0, 0, 1.6)),
                      p1 - fwd * 4.0 + Vector((0.6, 0, 2.6)), p1 + fwd * 5 + Vector((0, 0, 1.6)), 28)
     elif cm == "slits":
-        k = int(s.get("locker", 4)) - 1
+        k = slit_k
         lx = O(st, (K3.LOCKX[k], K3.LY, 0))
         key(slit, "location", f0, (lx.x, lx.y - 0.4, 0), "CONSTANT")
         key(slit, "location", f1 + 1, (0, -80, 0), "CONSTANT")
-        dr = lk_doors.get(k)
+        dr = bpy.data.objects.get(f"lk_piv.{k:03d}" if k else "lk_piv")
         if dr:
             key(dr, "location", 1, tuple(dr.location), "CONSTANT")
             key(dr, "location", f0, (dr.location.x, dr.location.y, -60), "CONSTANT")
@@ -644,7 +649,7 @@ for si, s in enumerate(STORYJ["shots"]):
         elif act == "hide":
             k = int(a["to"].split("_")[1]) - 1
             inside = O(st, (K3.LOCKX[k], K3.LY, 0))
-            dr = lk_doors.get(k)
+            dr = bpy.data.objects.get(f"lk_piv.{k:03d}" if k else "lk_piv")
             walk(c, f0, F(sid, 0.45), p0, p1, rot, 9)
             if dr:
                 key(dr, "rotation_euler", 1, (0, 0, 0), "CONSTANT")
@@ -654,7 +659,6 @@ for si, s in enumerate(STORYJ["shots"]):
             key(c.root, "rotation_euler", F(sid, 0.62), (0, 0, 0), "CONSTANT")
         else:
             c.place(f0, tuple(p0), rot)
-            key(c.root, "location", f0, tuple(p0), "LINEAR")
             key(c.root, "location", f1, tuple(p0 + Vector((math.sin(rot), -math.cos(rot), 0)) * 0.12), "CONSTANT")
             if act == "sit":
                 for p in c.legs:
@@ -673,9 +677,11 @@ for si, s in enumerate(STORYJ["shots"]):
                 key(c.head, "rotation_euler", F(sid, 0.5), (0, 0, 2.4), "CONSTANT")
             if act == "peek":
                 fwd = Vector((math.sin(rot), -math.cos(rot), 0))
+                room = (cam_loc0 - p0).length - 1.0 if cam_loc0 is not None else 1.35
+                lean = max(0.2, min(1.45, room))
                 key(c.root, "location", F(sid, 0.5), tuple(p0), "LINEAR")
-                key(c.root, "location", F(sid, 0.8), tuple(p0 + fwd * 1.35 + Vector((0, 0, -0.15))), "CONSTANT")
-                key(c.root, "location", f1, tuple(p0 + fwd * 1.35 + Vector((0, 0, -0.15))), "CONSTANT")
+                key(c.root, "location", F(sid, 0.8), tuple(p0 + fwd * lean + Vector((0, 0, -0.15))), "CONSTANT")
+                key(c.root, "location", f1, tuple(p0 + fwd * lean + Vector((0, 0, -0.15))), "CONSTANT")
         if a.get("talk") or act == "talk":
             talk(c, "o" if mood == "scared" else base, F(sid, 0.08), F(sid, 0.92))
         if who == "hero":
@@ -687,7 +693,7 @@ for si, s in enumerate(STORYJ["shots"]):
     # ---- crowd of belt workers
     cr = s.get("crowd")
     for i, c in enumerate(CROWD):
-        if cr and st == "hall":
+        if cr is not None and st == "hall":
             p = spot(st, f"belt_{i + 1}")
             reset(c, f0)
             c.place(f0, tuple(p), PI)
