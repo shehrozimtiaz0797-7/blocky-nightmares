@@ -560,6 +560,48 @@ box("fr_post", (0.15, 0.15, 4), (ox + 2.2, -6, 2), (0.2, 0.2, 0.22), kind="metal
 box("fr_lampb", (0.5, 0.3, 0.2), (ox + 1.9, -6, 4.0), (1, 0.85, 0.55), emit=10)
 light("fr_lamp_l", "POINT", (ox + 1.9, -6, 3.7), 300, (1, 0.8, 0.5), 0.3)
 
+# ---- living room (TV static is the main light)
+ox = KC.ORIGIN["living_room"][0]
+LW = (0.42, 0.36, 0.4)
+room("lr", ox, -3, 3, -3, 3, 2.8, LW, (0.3, 0.22, 0.16), "noise", skip=("w-",))
+box("lr_wl1", (0.1, 2.5, 2.8), (ox - 3, -1.75, 1.4), LW, kind="noise")
+box("lr_wl2", (0.1, 1.5, 2.8), (ox - 3, 2.25, 1.4), LW, kind="noise")
+box("lr_wl3", (0.1, 2.0, 0.8), (ox - 3, 0.5, 0.4), LW, kind="noise")
+box("lr_wl4", (0.1, 2.0, 0.6), (ox - 3, 0.5, 2.5), LW, kind="noise")
+box("lr_win", (0.05, 2.0, 1.4), (ox - 3.08, 0.5, 1.5), (0.04, 0.05, 0.09))      # dark window (eyes show up here)
+for dy in (-0.9, 0.9):
+    box("lr_curtain", (0.06, 0.45, 2.2), (ox - 2.9, 0.5 + dy, 1.4), (0.45, 0.12, 0.14), kind="rough")
+box("lr_couch", (2.6, 0.9, 0.45), (ox + 0.2, 1.7, 0.25), (0.25, 0.3, 0.45), bevel=0.06, kind="rough")
+box("lr_couchb", (2.6, 0.25, 0.6), (ox + 0.2, 2.1, 0.75), (0.25, 0.3, 0.45), bevel=0.06, kind="rough")
+for sx in (-1, 1):
+    box("lr_arm", (0.25, 0.9, 0.35), (ox + 0.2 + sx * 1.3, 1.7, 0.55), (0.25, 0.3, 0.45), bevel=0.06, kind="rough")
+box("lr_tvstand", (1.6, 0.5, 0.5), (ox + 0.3, -2.7, 0.25), (0.3, 0.2, 0.14), bevel=0.02)
+box("lr_tv", (1.3, 0.08, 0.78), (ox + 0.3, -2.7, 0.95), (0.05, 0.05, 0.06), bevel=0.02)
+box("lr_screen", (1.18, 0.02, 0.66), (ox + 0.3, -2.65, 0.95), (0.75, 0.82, 0.95), emit=3.5, kind="noise")
+light("lr_tv_l", "AREA", (ox + 0.3, -2.4, 0.95), 70, (0.6, 0.75, 1.0), 1.1, rot=(math.radians(-90), 0, 0), size_y=0.7)
+box("lr_rug", (2.6, 2.0, 0.015), (ox + 0.2, -0.4, 0.008), (0.45, 0.2, 0.15), kind="rough")
+box("lr_table", (1.1, 0.6, 0.05), (ox + 0.2, 0.5, 0.42), (0.35, 0.23, 0.15))
+light("lr_moon", "AREA", (ox - 2.8, 0.6, 1.5), 12, (0.5, 0.6, 1.0), 1.0, rot=(0, math.radians(90), 0))
+
+# ---- attic (low beams, sheets over furniture, round window)
+ox = KC.ORIGIN["attic"][0]
+AW = (0.42, 0.33, 0.24)
+room("at", ox, -3, 3, -4, 4, 2.4, AW, (0.36, 0.27, 0.18), "noise", ceil=(0.3, 0.23, 0.17))
+for yy in (-3, -1.5, 0, 1.5, 3):
+    box("at_beam", (6, 0.18, 0.2), (ox, yy, 2.25), (0.28, 0.2, 0.13))
+box("at_win", (0.7, 0.05, 0.7), (ox, -3.96, 1.4), (0.03, 0.04, 0.08))
+light("at_moon", "SPOT", (ox, -3.7, 1.5), 60, (0.55, 0.65, 1.0), 0.2, rot=(math.radians(80), 0, 0))
+for bx, by, bw, bh in ((-1.8, -2.6, 0.9, 1.5), (-2.3, 1.0, 1.2, 0.9), (1.6, -1.2, 0.8, 1.1)):
+    box("at_sheet", (bw, 0.8, bh), (ox + bx, by + 0.6, bh / 2), (0.86, 0.85, 0.8), bevel=0.12, kind="rough")
+for bx, by, bz in ((2.3, 1.2, 0.3), (2.3, 1.8, 0.3), (2.3, 1.5, 0.85), (-2.4, 3.2, 0.3)):
+    box("at_box", (0.55, 0.55, 0.55), (ox + bx, by, bz), (0.6, 0.46, 0.28), bevel=0.02, kind="rough")
+box("at_hatch", (0.9, 0.9, 0.03), (ox + 1.8, 2.8, 0.02), (0.1, 0.08, 0.06))
+light("at_hatch_l", "POINT", (ox + 1.8, 2.8, 0.15), 25, (1, 0.8, 0.5), 0.3)
+at_piv = empty("at_piv", (ox + 0.1, 0.3, 2.4))
+box("at_cord", (0.02, 0.02, 0.5), (0, 0, -0.25), (0.1, 0.1, 0.1), at_piv)
+box("at_bulb", (0.1, 0.1, 0.14), (0, 0, -0.56), (1, 0.85, 0.5), at_piv, emit=8)
+al = light("at_bulb_l", "POINT", (0, 0, -0.62), 35, (1, 0.78, 0.45), 0.1); al.parent = at_piv
+
 # ================================================================== cut-out characters (from the art library)
 IMGMATS = {}
 
@@ -639,8 +681,9 @@ HERO_KIND = STORYJ.get("hero", "boy")
 HERO_H = {"boy": 1.75, "girl": 1.7, "man": 2.0, "woman": 1.95}[HERO_KIND]
 hero = Bill("hero")
 creatures = {}
-CRE_H = {"thing": 2.95, "shadow": 2.7, "doll": 0.85, "eyes": 0.42, "twin": HERO_H}
-CRE_GLOW = {"thing": 0.3, "shadow": 1.2, "doll": 0.3, "eyes": 3.0, "twin": 0.25}
+CRE_H = {"thing": 2.95, "shadow": 2.7, "doll": 0.85, "eyes": 0.42, "twin": HERO_H, "granny": 1.75, "smiler": 0.95, "crawler": 0.75}
+CRE_GLOW = {"thing": 0.3, "shadow": 1.2, "doll": 0.3, "eyes": 3.0, "twin": 0.25, "granny": 0.35, "smiler": 1.1, "crawler": 0.45}
+FLOAT = {"eyes": 1.45, "smiler": 0.85}   # lifted off the floor when the spot is on the ground
 
 
 def creature(ctype):
@@ -703,9 +746,52 @@ for si, s in enumerate(STORYJ["shots"]):
         key_ = f"{pose}_{mood}"
         hh = HERO_H * (0.72 if pose == "sit_phone" else 1.0)
         hero.pose(key_, f"{HERO_KIND}_{pose}_{mood}", hh)
-        hero.place(f0, O(st, meta["hero"][h["spot"]]), cl, key_)
-        if pose == "sit_phone":
-            pass
+        base = Vector(O(st, meta["hero"][h["spot"]]))
+        mv = h.get("move", "") if pose != "sit_phone" else ""
+        first_key = key_
+        if mv == "turn":   # starts seen from behind, turns to the camera halfway
+            first_key = f"back_{mood}"
+            hero.pose(first_key, f"{HERO_KIND}_back_{mood}", hh)
+            if key_ == first_key:
+                key_ = f"stand_{mood}"; hero.pose(key_, f"{HERO_KIND}_stand_{mood}", hh)
+        hero.place(f0, tuple(base), cl, first_key)
+        fa, fb = f0, max(f0 + 2, fend(sid))
+        view = Vector(cl) - base; view.z = 0
+        view = view.normalized() if view.length > 1e-6 else Vector((0, -1, 0))
+        perp = Vector((-view.y, view.x, 0))
+        small = st in ("bathroom", "bedroom", "kitchen", "basement", "living_room", "attic")
+        L = 0.7 if small else 1.4
+        if mv == "turn":
+            hero.show(fr(sid, 0.45), key_)
+        if mv in ("walk", "run", "back_away"):
+            run = mv == "run"
+            gait = "run" if run else "walk"
+            gk = f"{gait}_{mood}"
+            hero.pose(gk, f"{HERO_KIND}_{gait}_{mood}", hh)
+            if mv == "walk":
+                p0, p1 = base - perp * L, base
+            elif run:
+                p0, p1 = base - perp * L * 1.6, base + perp * L * 0.5
+            else:
+                p0, p1 = base - view * 0.3, base + view * 0.9
+            step = 6 if run else 9
+            bob = 0.07 if run else 0.035
+            f = fa
+            while f <= fb:
+                t = (f - fa) / (fb - fa)
+                t = t * t * (3 - 2 * t) if mv == "back_away" else t
+                p = p0.lerp(p1, t)
+                p.z += bob * abs(math.sin(math.pi * (f - fa) / step))
+                key(hero.root, "location", f, tuple(p), "LINEAR" if f + 3 <= fb else "CONSTANT")
+                f += 3
+            ph = 0
+            f = fa
+            while f < fb:
+                hero.show(f, gk if ph % 2 == 0 else key_)
+                ph += 1; f += step
+        elif not mv:   # never fully still: a small slow drift
+            key(hero.root, "location", fa, tuple(base), "LINEAR")
+            key(hero.root, "location", fb, tuple(base + perp * 0.09), "CONSTANT")
     else:
         hero.hide(f0)
     # creatures
@@ -713,18 +799,18 @@ for si, s in enumerate(STORYJ["shots"]):
     for ct_, b in list(creatures.items()):
         b.hide(f0)
     if c and c.get("spot") in meta["creature"]:
-        if c["spot"] == "window":
+        if c["spot"] == "window" and c["type"] != "smiler":
             c["type"] = "eyes"
         b = creature(c["type"])
         cpos = O(st, meta["creature"][c["spot"]])
-        if c["type"] == "eyes" and meta["creature"][c["spot"]][2] == 0:
-            cpos = (cpos[0], cpos[1], cpos[2] + 1.45)
+        if c["type"] in FLOAT and meta["creature"][c["spot"]][2] == 0:
+            cpos = (cpos[0], cpos[1], cpos[2] + FLOAT[c["type"]])
         b.place(f0, cpos, cl, st if st in KC.CEIL else "open")
-        if c.get("approach"):
-            p0 = Vector(O(st, meta["creature"][c["spot"]]))
-            p1 = p0 + (Vector(cl) - p0) * 0.25
-            p1.z = p0.z
-            key(b.root, "location", fr(sid, 0.95), tuple(p1), "LINEAR")
+        p0 = Vector(cpos)
+        p1 = p0 + (Vector(cl) - p0) * (0.3 if c.get("approach") else 0.08)   # always creeps a little closer
+        p1.z = p0.z
+        key(b.root, "location", f0, tuple(p0), "LINEAR")
+        key(b.root, "location", max(f0 + 2, fend(sid)), tuple(p1), "CONSTANT")
     # phone
     if st == "phone" and s.get("phone"):
         if ph_name and s["phone"].get("from"):
@@ -759,6 +845,7 @@ F_END = scene.frame_end
 # swinging basement bulb
 for f in range(1, F_END, 24):
     key(bulb_piv, "rotation_euler", f, (0.12 * math.sin(f / 13.0), 0.08 * math.cos(f / 17.0), 0))
+    key(at_piv, "rotation_euler", f, (0.07 * math.sin(f / 11.0), 0.05 * math.cos(f / 15.0), 0))
 
 # handheld camera
 for sid, c in cams.items():
