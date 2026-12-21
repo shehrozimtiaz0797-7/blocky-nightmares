@@ -1,0 +1,19 @@
+name: Delete one video (owner request only)
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: YouTube video id on Blocky Nightmares
+        required: true
+permissions:
+  contents: read
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+        run: python blocky/delete.py "${{ inputs.video_id }}"
