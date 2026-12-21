@@ -515,13 +515,14 @@ box("bt_wb1", (1.3, 0.1, 2.8), (ox - 1.15, -1.8, 1.4), BT, kind="tile")
 box("bt_wb2", (1.3, 0.1, 2.8), (ox + 1.15, -1.8, 1.4), BT, kind="tile")
 box("bt_wb3", (1.0, 0.1, 1.2), (ox, -1.8, 0.6), BT, kind="tile")
 box("bt_wb4", (1.0, 0.1, 0.7), (ox, -1.8, 2.45), BT, kind="tile")
-box("bt_frame", (1.12, 0.08, 1.02), (ox, -1.76, 1.65), (0.2, 0.2, 0.22), kind="metal")
+for fx_, fz_, fw_, fh_ in ((0, 2.13, 1.12, 0.06), (0, 1.17, 1.12, 0.06), (-0.53, 1.65, 0.06, 1.0), (0.53, 1.65, 0.06, 1.0)):
+    box("bt_frame", (fw_, 0.08, fh_), (ox + fx_, -1.76, fz_), (0.2, 0.2, 0.22), kind="metal")
 room("btm", ox, -1.8, 1.8, -4.4, -1.8, 2.8, (0.55, 0.6, 0.64), (0.6, 0.6, 0.6), "tile", skip=("y+",))
 box("bt_sink", (0.8, 0.5, 0.2), (ox, -1.5, 0.85), (0.95, 0.95, 0.95), bevel=0.05)
 box("bt_ped", (0.25, 0.25, 0.75), (ox, -1.5, 0.38), (0.95, 0.95, 0.95))
 box("bt_tub", (0.9, 1.9, 0.6), (ox + 1.3, 0.5, 0.3), (0.95, 0.95, 0.95), bevel=0.06)
 box("bt_lamp", (0.8, 0.08, 0.08), (ox, -1.7, 2.3), (1, 0.95, 0.85), emit=6)
-light("bt_l", "AREA", (ox, -1.5, 2.2), 55, (1, 0.93, 0.85), 0.8, size_y=0.2)
+light("bt_l", "AREA", (ox, -1.5, 2.2), 28, (1, 0.93, 0.85), 0.8, size_y=0.2)
 light("btm_l", "POINT", (ox, -3.2, 2.2), 12, (0.7, 0.8, 1.0), 0.5)
 
 # ---- basement (swinging bulb)
@@ -638,7 +639,7 @@ HERO_KIND = STORYJ.get("hero", "boy")
 HERO_H = {"boy": 1.75, "girl": 1.7, "man": 2.0, "woman": 1.95}[HERO_KIND]
 hero = Bill("hero")
 creatures = {}
-CRE_H = {"thing": 2.95, "shadow": 2.7, "doll": 0.85, "eyes": 0.3, "twin": HERO_H}
+CRE_H = {"thing": 2.95, "shadow": 2.7, "doll": 0.85, "eyes": 0.42, "twin": HERO_H}
 CRE_GLOW = {"thing": 0.3, "shadow": 1.2, "doll": 0.3, "eyes": 3.0, "twin": 0.25}
 
 
@@ -679,7 +680,8 @@ if STORYJ.get("clock"):
     for nm in ("clock_t", "ph_time"):
         ob = bpy.data.objects.get(nm)
         if ob:
-            ob.data.body = STORYJ["clock"] if nm == "clock_t" else STORYJ["clock"] + " AM"
+            clk = STORYJ["clock"]
+            ob.data.body = clk.split()[0] if nm == "clock_t" else (clk if "M" in clk.upper() else clk + " AM")
 
 # ================================================================== shots from the story
 cams_used = []
