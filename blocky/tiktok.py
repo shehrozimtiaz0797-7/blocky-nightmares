@@ -1,6 +1,7 @@
 """TikTok for Blocky Nightmares through Buffer (the owner's second Buffer account).
   python blocky/tiktok.py list                       -> prints Buffer channels (service | name | id)
   python blocky/tiktok.py schedule <mp4_url> <dueAt> -> schedules the current STORY on the Blocky TikTok channel
+  python blocky/tiktok.py delete <postId>           -> deletes one Buffer post (owner request only)
 Secret: BUFFER_API_KEY. The channel is matched by name ("blocky"), never "the first one".
 """
 import json, os, re, sys, urllib.error, urllib.request
@@ -52,6 +53,20 @@ def main():
             print(c.get("service"), "|", c.get("name"), "|", c.get("id"))
         print("blocky tiktok:", (blocky(chs) or {}).get("name"))
         return
+    if mode == "delete":   # owner asked (22 Dec) to remove the old stickman posts; only posts on the Blocky TikTok channel
+        pid = sys.argv[2]
+        tt = blocky(chs)
+        shapes = [
+            "mutation { deletePost(input: { id: %s }) { __typename ... on MutationError { message } } }",
+            "mutation { deletePost(input: { postId: %s }) { __typename ... on MutationError { message } } }",
+            "mutation { deletePost(id: %s) { __typename } }",
+        ]
+        for sh in shapes:
+            try:
+                print("Buffer delete:", gql(sh % q(pid)), "| channel", (tt or {}).get("name")); return
+            except Exception as e:
+                print("try failed:", str(e)[:400])
+        sys.exit("Buffer delete failed")
     import storyload
     st = storyload.load()
     url, due = sys.argv[2], sys.argv[3]
