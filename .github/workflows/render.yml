@@ -74,7 +74,7 @@ jobs:
           mkdir -p r
           pip install -q pillow && python3 blocky/stickart.py out/art
           ARGS="${{ inputs.mode }} r ${{ matrix.part }} 16"
-          xvfb-run -a -s "-screen 0 1280x1024x24" ~/blender/blender -b -noaudio --factory-startup -P blocky/${{ inputs.scene }} -- out/timing.json $ARGS 2>&1 | grep -vE "^Fra:|Rendering|^$" | tail -60
+          STORY=${{ inputs.story }} xvfb-run -a -s "-screen 0 1280x1024x24" ~/blender/blender -b -noaudio --factory-startup -P blocky/${{ inputs.scene }} -- out/timing.json $ARGS 2>&1 | grep -vE "^Fra:|Rendering|^$" | tail -60
           ls -la r | head
       - uses: actions/upload-artifact@v4
         with:
@@ -116,11 +116,11 @@ jobs:
         run: |
           python blocky/upload.py out "${{ inputs.publish_at }}"
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add history.json && git commit -qm "history: ${{ inputs.story }}" && git push -q || true
+          git add history.json && git commit -qm "history: ${{ inputs.story }}" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done || true
       - name: Publish to branch blocky-out
         run: |
           cd pub
-          git init -q -b blocky-out
+          ID=$(basename "${{ inputs.story }}" .json); git init -q -b "v/$ID"
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add -A; git commit -qm "blocky ${{ inputs.mode }} $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" blocky-out
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "v/$ID"
