@@ -285,7 +285,7 @@ for lk in ("AgX - Punchy", "Punchy", "AgX - Medium High Contrast"):
     except Exception:
         pass
 print("look", scene.view_settings.look, flush=True)
-scene.view_settings.exposure = 0.0
+scene.view_settings.exposure = 0.45
 
 # ------------------------------------------------------------------ cameras / shots
 cams = {}
@@ -401,8 +401,10 @@ for (cx_, cy_, h_) in ((-12, 9, 1.4), (-10.5, 9, 1.4), (-11.2, 9, 2.8), (11, 8.5
 for xx in (-10, -3, 4, 11):
     box("ha_cord", (0.04, 0.04, 3.5), (HA + xx, 1.0, 7.25), (0.1, 0.1, 0.1))
     box("ha_shade", (1.2, 1.2, 0.35), (HA + xx, 1.0, 5.4), (0.2, 0.22, 0.2), bevel=0.05, kind="metal")
-    light("ha_lamp", "SPOT", (HA + xx, 1.0, 5.2), 900, (1, 0.85, 0.6), 0.3, rot=(0, 0, 0))
-light("ha_fill", "AREA", (HA, 10, 8.5), 600, (0.5, 0.6, 1.0), 10, rot=(math.radians(20), 0, 0))
+    hl = light("ha_lamp", "SPOT", (HA + xx, 1.0, 5.2), 2600, (1, 0.85, 0.6), 0.3, rot=(0, 0, 0))
+    hl.data.spot_size = math.radians(75)
+light("ha_fill", "AREA", (HA, 10, 8.0), 2600, (0.55, 0.65, 1.0), 12, rot=(math.radians(-50), 0, 0), size_y=6)
+light("ha_front", "AREA", (HA, -11, 7.0), 2600, (0.75, 0.8, 1.0), 12, rot=(math.radians(50), 0, 0), size_y=6)
 for mx in (-15.2, 15.2):   # machines swallowing the belt at both ends
     box("ha_mach", (2.5, 3.2, 3.2), (HA + mx, BELT_Y, 1.6), (0.55, 0.15, 0.12), bevel=0.05, kind="metal")
 belt_boxes = []
@@ -418,7 +420,8 @@ for r_ in range(4):
 box("ct_desk", (7.0, 1.0, 0.1), (CT, -2.0, 1.0), (0.18, 0.18, 0.2), bevel=0.02)
 box("ct_kb", (0.8, 0.3, 0.04), (CT - 0.3, -1.9, 1.07), (0.05, 0.05, 0.06))
 box("ct_chair", (0.8, 0.8, 0.12), (CT - 0.3, -0.6, 0.6), (0.1, 0.1, 0.12))
-light("ct_glow", "AREA", (CT, -2.5, 2.0), 160, (0.55, 0.7, 1.0), 4.0, rot=(math.radians(90), 0, 0))
+light("ct_glow", "AREA", (CT, -2.5, 2.0), 260, (0.55, 0.7, 1.0), 4.0, rot=(math.radians(-90), 0, 0))
+light("ct_top", "POINT", (CT, 0.5, 3.1), 90, (0.8, 0.85, 1.0), 0.5)
 ct_red = light("ct_red", "POINT", (CT, -1.0, 3.0), 0, (1, 0.1, 0.08), 0.5)
 
 # ---- locker room (x = 400): rows of lockers; the hero hides in locker L3
@@ -446,8 +449,8 @@ box("lk_tube", (1.6, 0.2, 0.06), (LK, 0, 3.55), (1, 1, 1), emit=5)
 HIDE = 3
 hx_ = LK + LOCKX[HIDE]
 slit = empty("slit_view", (hx_, LY - 0.3, 0))
-for zz in [z / 100 for z in range(150, 290, 9)]:
-    box("sv_bar", (1.2, 0.03, 0.06), (0, 0, zz), (0.06, 0.07, 0.08), slit, kind="metal")
+for zz in [z / 100 for z in range(150, 290, 17)]:
+    box("sv_bar", (1.2, 0.03, 0.045), (0, 0, zz), (0.06, 0.07, 0.08), slit, kind="metal")
 box("sv_low", (1.2, 0.03, 1.5), (0, 0, 0.74), (0.12, 0.14, 0.17), slit, kind="metal")
 key(slit, "location", 1, (hx_, -80, 0), "CONSTANT")   # only there during the 'slits' shot (moved in below)
 
@@ -518,7 +521,8 @@ hero.place(F(s), (OF + 0.4, -0.2, 0), 0); hero.face(F(s), "n")
 talk(boss, F(s, 0.1), F(s, 0.9))
 arm(boss, 1, F(s, 0.35), 0); arm(boss, 1, F(s, 0.45), -1.6); arm(boss, 1, F(s, 0.9), -1.6); arm(boss, 1, E(s), 0)
 key(boss.head, "rotation_euler", F(s, 0.5), (0.12, 0, 0)); key(boss.head, "rotation_euler", F(s, 0.7), (0, 0, 0))
-cam(s, 35, [(0.0, (OF + 1.3, 0.6, 3.0), (OF, -2.2, 2.6)), (1.0, (OF + 1.0, 0.1, 2.9), (OF, -2.2, 2.6))])
+hero.place(F(s), (OF - 0.9, -0.3, 0), math.radians(-25))
+cam(s, 35, [(0.0, (OF + 1.7, 0.4, 2.55), (OF, -2.2, 2.35)), (1.0, (OF + 1.4, 0.0, 2.5), (OF, -2.2, 2.4))])
 
 # ---- 3. corridor patrol: camera follows behind the hero, flashlight on
 s = "patrol"
@@ -548,6 +552,8 @@ s = "smile"
 w = workers[3]
 wl = Vector((HA - 10.5 + 3 * 3.0, BELT_Y - 1.75, 0))
 cam(s, 40, [(0.0, (wl.x + 0.3, wl.y - 4.2, 2.6), (wl.x, wl.y, 2.35)), (1.0, (wl.x + 0.2, wl.y - 2.4, 2.5), (wl.x, wl.y, 2.4))])
+sk = light("smile_key", "POINT", (wl.x + 0.6, wl.y - 1.7, 3.0), 0, (0.85, 0.9, 1.0), 0.3)
+key(sk.data, "energy", 1, 0, "CONSTANT"); key(sk.data, "energy", F(s), 160, "CONSTANT"); key(sk.data, "energy", E(s) + 1, 0, "CONSTANT")
 # for the close-up the worker looks at the camera, still smiling
 key(w.head, "rotation_euler", F(s), (0, 0, PI), "CONSTANT")
 key(w.head, "rotation_euler", E(s) + 1, (0, 0, 0), "CONSTANT")
@@ -569,6 +575,7 @@ for m in monitors:
     try:
         node = mm.node_tree.nodes["Principled BSDF"]
         node.inputs["Emission Color"].keyframe_insert("default_value", frame=1)
+        node.inputs["Emission Color"].keyframe_insert("default_value", frame=F(s, 0.29))
         node.inputs["Emission Color"].default_value = (1, 0.08, 0.05, 1)
         node.inputs["Emission Color"].keyframe_insert("default_value", frame=F(s, 0.3))
     except Exception:
@@ -594,7 +601,7 @@ for k, l in enumerate(co_lights):   # flicker
 s = "hide"
 stalker.place(F(s), (0, 0, -60), 0)
 key(fl.data, "energy", F(s), 0, "CONSTANT")
-walk(hero, F(s), F(s, 0.45), (LK - 4.5, -3.8, 0), (hx_, LY - 1.0, 0), math.radians(146), step=10)
+walk(hero, F(s), F(s, 0.45), (LK - 2.6, -2.4, 0), (hx_, LY - 1.0, 0), math.radians(150), step=10)
 key(lk_doors[HIDE], "rotation_euler", 1, (0, 0, 0), "CONSTANT")
 key(lk_doors[HIDE], "rotation_euler", F(s, 0.2), (0, 0, 0))
 key(lk_doors[HIDE], "rotation_euler", F(s, 0.35), (0, 0, -1.9))
@@ -620,6 +627,8 @@ key(stalker.root, "rotation_euler", F(s, 0.55), (0, 0, PI), "CONSTANT")
 key(stalker.root, "location", F(s, 0.6), (hx_, LY - 2.6, 0), "LINEAR")
 key(stalker.root, "location", F(s, 0.85), (hx_, LY - 1.15, -0.15), "CONSTANT")
 talk(stalker, F(s, 0.55), F(s, 0.95), 4)
+sl_ = light("slit_key", "POINT", (hx_ + 0.4, LY - 2.0, 3.0), 0, (0.8, 0.9, 1.0), 0.3)
+key(sl_.data, "energy", 1, 0, "CONSTANT"); key(sl_.data, "energy", F(s), 140, "CONSTANT"); key(sl_.data, "energy", E(s) + 1, 0, "CONSTANT")
 cam(s, 30, [(0.0, (hx_, LY + 0.05, 2.25), (hx_, LY - 3, 2.1)), (1.0, (hx_, LY + 0.05, 2.25), (hx_, LY - 3, 2.2))])
 
 # ---- 11. back in the hall: every worker turns their head round at once
