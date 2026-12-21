@@ -1,0 +1,43 @@
+name: Daily - 4 stories for tomorrow (write if missing, render, schedule)
+on:
+  schedule:
+    - cron: "30 14 * * *"   # 22:30 Malaysia, renders tomorrow's 4 videos
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Malaysia date YYYY-MM-DD (empty = tomorrow)
+        default: ''
+      slots:
+        description: which slots 1-4 (comma list)
+        default: '1,2,3,4'
+permissions:
+  contents: write
+  actions: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stories (Claude writes them; Gemini fills any missing one)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=Asia/Kuala_Lumpur date -d tomorrow +%F)
+          SLOTS="${{ inputs.slots }}"; [ -z "$SLOTS" ] && SLOTS="1,2,3,4"
+          declare -A T=( [1]="00:00" [2]="03:00" [3]="10:00" [4]="12:00" )   # UTC = 8 AM, 11 AM, 6 PM, 8 PM Malaysia
+          for n in ${SLOTS//,/ }; do
+            id="$D-$n"
+            if [ -f history.json ] && grep -q "\"$id\"" history.json && grep -A2 "\"$id\"" history.json | grep -q '"videoId": "'; then echo "$id already uploaded"; continue; fi
+            python blocky/writer.py "$id" || { echo "no story for $id"; continue; }
+            git add "stories/$id.json" || true
+            echo "$id ${T[$n]}" >> plan.txt
+          done
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git commit -qm "stories for $D (backup writer)" && git push -q || true
+          cat plan.txt 2>/dev/null || true
+          while read id t; do
+            d=${id%-*}
+            gh workflow run render.yml -f mode=full -f scene=kit_build.py -f story="stories/$id.json" -f upload=true -f publish_at="${d}T${t}:00Z"
+            sleep 20
+          done < <(cat plan.txt 2>/dev/null)
