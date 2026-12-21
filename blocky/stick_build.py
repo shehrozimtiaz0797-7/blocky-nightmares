@@ -506,16 +506,19 @@ class Bill:
             f += period // 2; up = not up
 
 
-kid = Bill("kid", {"sit": ("kid_sit", 1.05), "sit_scared": ("kid_sit_scared", 1.05),
+kid = Bill("kid", {"sit": ("kid_sit", 1.3), "sit_scared": ("kid_sit_scared", 1.3),
                    "up": ("kid_scared_up", 1.8), "worried": ("kid_worried", 1.75)})
-thing = Bill("thing", {"tall": ("thing", 2.95)}, glow=0.12)
+thing = Bill("thing", {"tall": ("thing", 2.95)}, glow=0.3)
+# light the far wall so the thing stands out as a silhouette
+light("st_backwash", "AREA", (SX2, -7.6, -0.2), 260, (0.45, 0.55, 0.9), 3.0, rot=(math.radians(-90), 0, 0))
+light("st_floorwash", "POINT", (SX2 + 0.6, -5.2, -2.6), 18, (0.5, 0.6, 1.0), 0.5)
 for k, o in kid.poses.items():
     o.hide_render = k != "sit"
 for sx in (-1, 1):   # glowing eyes in front of the cut-out
     e = box("thing_eye", (0.035, 0.01, 0.04), (sx * 0.084, -0.02, 2.95 * 0.876), (1, 1, 1), thing.poses["tall"], emit=18)
 light("thing_eye_l", "POINT", (0, -0.35, 2.95 * 0.87), 4, (0.9, 0.95, 1.0), 0.05).parent = thing.poses["tall"]
 # phone glow on the kid's face while he sits in bed
-light("kphone_l", "POINT", (0, -0.3, 0.55), 5, (0.6, 0.75, 1.0), 0.08).parent = kid.poses["sit"]
+light("kphone_l", "POINT", (0, -0.3, 0.7), 5, (0.6, 0.75, 1.0), 0.08).parent = kid.poses["sit"]
 
 # ------------------------------------------------------------------ shots
 CAM = {}
@@ -528,8 +531,8 @@ def shot(sid, lens, keys):
 
 shot("ext_house", 30, [(0.0, (HX - 1, -24, 3.2), (HX + 1.2, 0, 4.0)), (1.0, (HX + 0.5, -15.5, 4.2), (HX + 2.0, -3.5, 4.5))])
 
-shot("bed", 30, [(0.0, (BX - 0.3, 1.3, 1.45), (BX - 1.8, -1.45, 1.15)), (1.0, (BX - 0.75, 0.75, 1.4), (BX - 1.8, -1.45, 1.2))])
-kid.place(fr("bed"), (BX - 1.8, -1.45, 0.5), CAM["bed"], "sit")
+shot("bed", 32, [(0.0, (BX - 0.9, 1.0, 1.95), (BX - 1.8, -1.45, 1.45)), (1.0, (BX - 1.2, 0.5, 1.85), (BX - 1.8, -1.45, 1.5))])
+kid.place(fr("bed"), (BX - 1.8, -1.55, 0.62), CAM["bed"], "sit")
 kid.show(fr("bed", 0.6), "sit_scared")
 kid.breathe(fr("bed"), fend("bed"))
 
