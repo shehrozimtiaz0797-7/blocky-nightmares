@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-22-1",
+ "title": "Never Look in Grandma's Mirror After 3 AM 😨 #shorts",
+ "hook": "Grandma had one rule: never look in the bathroom mirror after 3 AM. Last night, I broke it. 😨",
+ "hero": "girl",
+ "clock": "3:07",
+ "keywords": [
+  "rule",
+  "mirror",
+  "3",
+  "reflection",
+  "smiled",
+  "grandma",
+  "look",
+  "bed",
+  "part",
+  "two"
+ ],
+ "shots": [
+  {
+   "set": "bathroom",
+   "cam": "wide",
+   "hero": {
+    "spot": "mirror",
+    "pose": "stand",
+    "mood": "neutral"
+   },
+   "text": "My grandma had one rule in her house. Never look in the bathroom mirror after 3 AM.",
+   "fx": [],
+   "id": "s1",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "bedroom",
+   "cam": "bed",
+   "hero": {
+    "spot": "bed",
+    "pose": "sit_phone",
+    "mood": "worried"
+   },
+   "text": "Last night, I woke up thirsty. It was 3:07.",
+   "id": "s2",
+   "fx": [],
+   "voice_role": "narrator"
+  },
+  {
+   "set": "hallway",
+   "cam": "pov",
+   "text": "The hallway was dark. But the bathroom light was on.",
+   "fx": [
+    "creak@0.3"
+   ],
+   "id": "s3",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "bathroom",
+   "cam": "mirror",
+   "hero": {
+    "spot": "mirror",
+    "pose": "back",
+    "mood": "neutral"
+   },
+   "creature": {
+    "type": "twin",
+    "spot": "reflection"
+   },
+   "text": "I tried not to look. But my reflection was already looking at me.",
+   "fx": [
+    "sting@0.55"
+   ],
+   "id": "s4",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "bathroom",
+   "cam": "hero",
+   "hero": {
+    "spot": "mirror",
+    "pose": "stand",
+    "mood": "scared"
+   },
+   "text": "Then it smiled. And I wasn't smiling.",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s5",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "bathroom",
+   "cam": "mirror",
+   "hero": {
+    "spot": "mirror",
+    "pose": "back",
+    "mood": "scared"
+   },
+   "creature": {
+    "type": "twin",
+    "spot": "reflection"
+   },
+   "voice_role": "whisper",
+   "text": "Go back to bed. I'll take it from here.",
+   "id": "s6",
+   "fx": []
+  },
+  {
+   "set": "hallway",
+   "cam": "hero",
+   "hero": {
+    "spot": "near",
+    "pose": "arms_up",
+    "mood": "scared"
+   },
+   "text": "I ran back to my room and hid under the blanket.",
+   "id": "s7",
+   "fx": [],
+   "voice_role": "narrator"
+  },
+  {
+   "set": "phone",
+   "cam": "screen",
+   "phone": {
+    "from": "Grandma",
+    "text": "Did you look in the mirror? Don't let it out."
+   },
+   "text": "Then my phone buzzed. It was Grandma. Did you look in the mirror? Don't let it out.",
+   "fx": [
+    "buzz"
+   ],
+   "id": "s8",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "bedroom",
+   "cam": "door",
+   "hero": {
+    "spot": "door",
+    "pose": "arms_up",
+    "mood": "scared"
+   },
+   "text": "Down the hall, the bathroom light turned off. Follow for part two.",
+   "fx": [
+    "knock@0.4"
+   ],
+   "id": "s9",
+   "voice_role": "narrator"
+  }
+ ]
+}
