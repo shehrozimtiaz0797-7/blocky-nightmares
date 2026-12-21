@@ -5,8 +5,9 @@ Shared by kit_build.py (Blender) and the writer (prompt + validation).
 
 ORIGIN = {"house_ext": (-200, 0, 0), "bedroom": (0, 0, 0), "stairs": (200, 0, 0), "phone": (400, 0, 0),
           "hallway": (600, 0, 0), "kitchen": (800, 0, 0), "bathroom": (1000, 0, 0), "basement": (1200, 0, 0),
-          "forest": (1400, 0, 0), "school": (1600, 0, 0)}
-CEIL = {"bedroom": 3.0, "bathroom": 2.8, "basement": 2.6, "kitchen": 3.0, "hallway": 3.0, "school": 3.2}
+          "forest": (1400, 0, 0), "school": (1600, 0, 0),
+          "living_room": (1800, 0, 0), "attic": (2000, 0, 0)}
+CEIL = {"bedroom": 3.0, "bathroom": 2.8, "basement": 2.6, "kitchen": 3.0, "hallway": 3.0, "school": 3.2, "living_room": 2.8, "attic": 2.4}
 
 SETS = {
     "house_ext": {
@@ -75,6 +76,22 @@ SETS = {
         "cams": {"wide": ((1.5, 6.0, 2.5), (0, -10, 1.0)), "hero": ((0.6, -3.2, 1.5), (0, 0, 1.3)),
                  "pov": ((0.2, 1.5, 1.6), (0, -20, 1.4)), "creature_low": ((0.5, -1.8, 0.5), (0.8, -4.0, 2.1))},
     },
+    "living_room": {
+        "about": "dark living room lit only by a TV showing static, a couch, a window with curtains",
+        "hero": {"center": (0, 0.2, 0), "tv": (0.9, -1.6, 0)},
+        "creature": {"window": (-2.93, 0.6, 1.45), "behind_couch": (0.2, 2.6, 0), "corner": (-2.3, -2.3, 0)},
+        "cams": {"wide": ((2.6, 2.6, 2.2), (-0.5, -0.8, 1.0)), "hero": ((0.6, -1.9, 1.5), (0, 0.2, 1.25)),
+                 "tv": ((-0.6, 1.0, 1.3), (0.3, -2.8, 0.9)), "behind_couch": ((0.7, -1.9, 1.5), (0.2, 2.6, 1.5)),
+                 "corner": ((1.6, 1.4, 1.5), (-2.3, -2.3, 1.4)), "window": ((1.2, 0.2, 1.45), (-2.95, 0.6, 1.5))},
+    },
+    "attic": {
+        "about": "low dusty attic with wooden beams, boxes, furniture under white sheets and a small round window",
+        "hero": {"center": (0, 0.5, 0), "hatch": (1.8, 2.8, 0)},
+        "creature": {"sheet": (-1.8, -2.6, 0), "window": (0, -3.85, 1.35), "corner": (2.2, -3.2, 0)},
+        "cams": {"wide": ((2.4, 3.6, 1.9), (-0.5, -2, 1.0)), "hero": ((0.5, -2.0, 1.4), (0, 0.5, 1.15)),
+                 "sheet": ((1.1, 0.8, 1.3), (-1.8, -2.6, 1.1)), "corner": ((-0.4, 1.2, 1.3), (2.2, -3.2, 1.2)),
+                 "window": ((0.2, 0.9, 1.3), (0, -3.9, 1.4))},
+    },
 }
 
 HEROES = ["boy", "girl", "man", "woman"]
@@ -84,7 +101,13 @@ CREATURES = {"thing": "very tall woman-like thing in a pink dress, long arms, gl
              "shadow": "tall black shadow figure with a hat and two white eyes",
              "doll": "small creepy doll with button eyes and a stitched smile",
              "eyes": "only a pair of glowing red eyes in the dark",
-             "twin": "an exact copy of the hero with black eyes and a huge grin"}
+             "twin": "an exact copy of the hero with black eyes and a huge grin",
+             "granny": "Grandma with grey hair, glasses and a cardigan, but with black eyes and a long grin (use for the twist)",
+             "smiler": "only a pale floating face with a huge grin and two long hands in the dark",
+             "crawler": "pale thin figure crawling on all fours with very long limbs"}
+MOVES = ["", "walk", "run", "back_away", "turn"]   # hero movement in a shot ("turn" = from behind to facing camera)
+SERIES = {"grandmas_rules": "Grandma's Rules: Grandma leaves strange rules for the house; each episode one rule is broken"}
+LIMITS = {"shots": (5, 8), "words": (50, 75), "shot_words": 16}   # 22 Dec: 25-32 second videos
 VOICE_ROLES = ["narrator", "creature", "whisper", "man", "child"]
 FX = ["knock", "buzz", "sting", "slam", "heartbeat", "creak", "ding", "click"]
 
@@ -95,8 +118,9 @@ def validate(story):
     if story.get("hero") not in HEROES:
         story["hero"] = "boy"
     shots = story.get("shots") or []
-    if not (5 <= len(shots) <= 11):
-        probs.append(f"{len(shots)} shots (need 5-11)")
+    lo, hi = LIMITS["shots"]
+    if not (lo <= len(shots) <= hi):
+        probs.append(f"{len(shots)} shots (need {lo}-{hi})")
     for i, s in enumerate(shots):
         s["id"] = f"s{i + 1}"
         st = s.get("set")
@@ -115,6 +139,8 @@ def validate(story):
                     s["hero"]["pose"] = "phone"
                 if st == "bedroom" and s["hero"]["spot"] == "bed":
                     s["hero"]["pose"] = "sit_phone"
+                if s["hero"].get("move") not in MOVES or s["hero"]["pose"] == "sit_phone":
+                    s["hero"]["move"] = ""
         c = s.get("creature")
         if c:
             if c.get("type") not in CREATURES or c.get("spot") not in SETS[st]["creature"]:
@@ -124,9 +150,16 @@ def validate(story):
         s["fx"] = [f for f in (s.get("fx") or []) if f.split("@")[0] in FX]
         if s.get("voice_role") not in VOICE_ROLES:
             s["voice_role"] = "narrator"
-        if len(s.get("text", "").split()) > 26:
+        if len(s.get("text", "").split()) > LIMITS["shot_words"]:
             probs.append(f"shot {i + 1}: narration too long")
     words = sum(len(s.get("text", "").split()) for s in shots)
-    if not (60 <= words <= 150):
-        probs.append(f"{words} words (need 60-150)")
+    lo, hi = LIMITS["words"]
+    if not (lo <= words <= hi):
+        probs.append(f"{words} words (need {lo}-{hi})")
+    if story.get("series") and story["series"] not in SERIES:
+        story["series"] = ""
+    ids = [s["id"] for s in shots]
+    if story.get("cold_open") not in ids:
+        cre = [s["id"] for s in shots if s.get("creature")]
+        story["cold_open"] = cre[-1] if cre else (ids[-1] if ids else "")
     return story, probs
