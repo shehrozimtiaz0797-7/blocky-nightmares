@@ -17,6 +17,9 @@ on:
       publish_at:
         description: publish time ISO UTC, e.g. 2026-12-22T01:00:00Z (empty = stays private)
         default: ''
+      parallel:
+        description: how many render parts run at once (4 for daily videos; up to 16 for a single test at night)
+        default: '4'
 permissions:
   contents: write
 jobs:
@@ -40,7 +43,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 4   # 22 Dec: 4 videos x 4 jobs = 16 of the 20 free runners, so the other channels' uploads never wait
+      max-parallel: ${{ fromJSON(inputs.parallel || '4') }}   # 22 Dec: daily 4 videos x 4 = 16 of the 20 free runners
       matrix:
         part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
