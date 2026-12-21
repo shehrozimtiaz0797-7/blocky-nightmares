@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-23-1",
+ "series": "grandmas_rules",
+ "title": "Grandma's Rule #2: Never Watch TV After Midnight 😨 #shorts",
+ "hook": "Grandma's second rule: never watch TV after midnight. At 12:03, the TV turned on by itself. 😨",
+ "hero": "boy",
+ "clock": "12:03 AM",
+ "cold_open": "s7",
+ "keywords": [
+  "rule",
+  "tv",
+  "midnight",
+  "smiling",
+  "couch",
+  "grandma",
+  "attic",
+  "empty",
+  "part",
+  "two"
+ ],
+ "shots": [
+  {
+   "set": "living_room",
+   "cam": "hero",
+   "hero": {
+    "spot": "center",
+    "pose": "stand",
+    "mood": "worried",
+    "move": "turn"
+   },
+   "text": "Grandma's second rule: never watch TV after midnight.",
+   "fx": [],
+   "id": "s1",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "living_room",
+   "cam": "wide",
+   "hero": {
+    "spot": "tv",
+    "pose": "stand",
+    "mood": "neutral",
+    "move": "walk"
+   },
+   "text": "At 12:03, the TV turned on by itself.",
+   "fx": [
+    "buzz@0.4"
+   ],
+   "id": "s2",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "phone",
+   "cam": "screen",
+   "phone": {
+    "from": "Grandma",
+    "text": "Don't look at the screen. Turn around slowly."
+   },
+   "text": "Then Grandma texted me.",
+   "fx": [
+    "ding@0.35"
+   ],
+   "id": "s3",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "living_room",
+   "cam": "behind_couch",
+   "creature": {
+    "type": "smiler",
+    "spot": "behind_couch",
+    "approach": true
+   },
+   "text": "Something was smiling at me from behind the couch.",
+   "fx": [
+    "sting@0.2"
+   ],
+   "id": "s4",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "hallway",
+   "cam": "hero",
+   "hero": {
+    "spot": "near",
+    "pose": "stand",
+    "mood": "scared",
+    "move": "run"
+   },
+   "text": "I ran to Grandma's room. Her bed was empty.",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s5",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "attic",
+   "cam": "hero",
+   "hero": {
+    "spot": "center",
+    "pose": "stand",
+    "mood": "scared",
+    "move": "back_away"
+   },
+   "text": "Then her voice came from the attic.",
+   "fx": [
+    "creak@0.3"
+   ],
+   "id": "s6",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "attic",
+   "cam": "sheet",
+   "creature": {
+    "type": "granny",
+    "spot": "sheet",
+    "approach": true
+   },
+   "voice_role": "creature",
+   "text": "You broke the rule, sweetie.",
+   "fx": [
+    "sting@0.1"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "attic",
+   "cam": "window",
+   "creature": {
+    "type": "eyes",
+    "spot": "window"
+   },
+   "text": "Grandma's third rule is worse. Follow for part two.",
+   "fx": [],
+   "id": "s8",
+   "voice_role": "narrator"
+  }
+ ]
+}
