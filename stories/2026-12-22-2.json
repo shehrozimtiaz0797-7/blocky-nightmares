@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-22-2",
+ "title": "Never Answer a Voice From the Forest 😨 #shorts",
+ "hook": "If someone calls your name from the trees, don't answer. Last night, it sounded exactly like my mom... 😨",
+ "hero": "boy",
+ "clock": "11:48",
+ "keywords": [
+  "rule",
+  "trees",
+  "answer",
+  "mom",
+  "home",
+  "window",
+  "ran",
+  "part",
+  "two",
+  "hurt"
+ ],
+ "shots": [
+  {
+   "set": "forest",
+   "cam": "wide",
+   "hero": {
+    "spot": "road",
+    "pose": "stand",
+    "mood": "neutral"
+   },
+   "text": "Every night I walk home from practice on the forest road.",
+   "fx": [],
+   "id": "s1",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "forest",
+   "cam": "hero",
+   "hero": {
+    "spot": "road",
+    "pose": "stand",
+    "mood": "worried"
+   },
+   "text": "There's one rule here. If someone calls your name from the trees, don't answer.",
+   "id": "s2",
+   "fx": [],
+   "voice_role": "narrator"
+  },
+  {
+   "set": "forest",
+   "cam": "pov",
+   "creature": {
+    "type": "eyes",
+    "spot": "treeline"
+   },
+   "text": "Last night, a voice called my name. It sounded exactly like my mom.",
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s3",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "forest",
+   "cam": "pov",
+   "creature": {
+    "type": "eyes",
+    "spot": "treeline"
+   },
+   "voice_role": "creature",
+   "text": "Sweetie, come here. I'm hurt.",
+   "id": "s4",
+   "fx": []
+  },
+  {
+   "set": "phone",
+   "cam": "screen",
+   "phone": {
+    "from": "Mom",
+    "text": "I'm home. Are you almost here?"
+   },
+   "text": "Then my phone buzzed. A text from Mom. I'm home. Are you almost here?",
+   "fx": [
+    "buzz"
+   ],
+   "id": "s5",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "forest",
+   "cam": "hero",
+   "hero": {
+    "spot": "road",
+    "pose": "phone",
+    "mood": "scared"
+   },
+   "text": "Mom was at home. So who was in the trees?",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s6",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "forest",
+   "cam": "creature_low",
+   "creature": {
+    "type": "thing",
+    "spot": "close",
+    "approach": true
+   },
+   "text": "I didn't answer. I just ran.",
+   "fx": [
+    "sting"
+   ],
+   "id": "s7",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "house_ext",
+   "cam": "wide",
+   "text": "When I got home, every light was off. Except one.",
+   "fx": [
+    "creak@0.5"
+   ],
+   "id": "s8",
+   "voice_role": "narrator"
+  },
+  {
+   "set": "house_ext",
+   "cam": "window",
+   "creature": {
+    "type": "eyes",
+    "spot": "window"
+   },
+   "text": "Something was watching me from my bedroom window. Follow for part two.",
+   "id": "s9",
+   "fx": [],
+   "voice_role": "narrator"
+  }
+ ]
+}
