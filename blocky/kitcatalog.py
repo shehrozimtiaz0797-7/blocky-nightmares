@@ -12,9 +12,9 @@ SETS = {
     "house_ext": {
         "about": "outside the family house at night, one lit window upstairs",
         "hero": {"yard": (-1.2, -6.5, 0)},
-        "creature": {"window": (2.4, -3.45, 4.15), "yard_far": (7.0, -6.0, 0)},
+        "creature": {"window": (-1.0, -3.42, 4.3), "yard_far": (7.0, -6.0, 0)},
         "cams": {"wide": ((-1, -24, 3.2), (1.2, 0, 4.0)), "hero": ((-0.6, -10.5, 1.6), (-1.2, -6.5, 1.3)),
-                 "window": ((1.4, -12, 2.2), (2.4, -3.5, 4.4)), "yard_far": ((-2.5, -11, 1.6), (7.0, -6.0, 1.4))},
+                 "window": ((-0.4, -11, 2.4), (-1.0, -3.5, 4.5)), "yard_far": ((-2.5, -11, 1.6), (7.0, -6.0, 1.4))},
     },
     "bedroom": {
         "about": "kid's bedroom at night, bed, desk, window, a door with light under it",
@@ -58,7 +58,7 @@ SETS = {
         "about": "small tiled bathroom with a mirror over the sink",
         "hero": {"mirror": (0, -0.4, 0)},
         "creature": {"reflection": (0, -2.7, 0), "behind": (0.2, 1.2, 0)},
-        "cams": {"mirror": ((0.3, 0.95, 1.75), (0, -2.7, 1.6)), "hero": ((0.9, -1.45, 1.7), (0, -0.4, 1.4)),
+        "cams": {"mirror": ((0.35, 1.62, 1.8), (0, -2.7, 1.65)), "hero": ((0.9, -1.45, 1.7), (0, -0.4, 1.4)),
                  "wide": ((1.4, 1.5, 2.3), (-0.3, -1.0, 1.0))},
     },
     "basement": {
@@ -71,7 +71,7 @@ SETS = {
     "forest": {
         "about": "empty road through a dark forest at night",
         "hero": {"road": (0, 0, 0)},
-        "creature": {"treeline": (4.5, -12, 0), "road_far": (0, -22, 0), "close": (0.8, -4.0, 0)},
+        "creature": {"treeline": (2.4, -11, 0), "road_far": (0, -22, 0), "close": (0.8, -4.0, 0)},
         "cams": {"wide": ((1.5, 6.0, 2.5), (0, -10, 1.0)), "hero": ((0.6, -3.2, 1.5), (0, 0, 1.3)),
                  "pov": ((0.2, 1.5, 1.6), (0, -20, 1.4)), "creature_low": ((0.5, -1.8, 0.5), (0.8, -4.0, 2.1))},
     },
