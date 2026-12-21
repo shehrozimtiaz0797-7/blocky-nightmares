@@ -3,7 +3,8 @@
 VOICE = "en-US-AndrewMultilingualNeural"
 RATE = "+0%"
 PITCH = "-4Hz"
-TITLE = "Mom Called Me Downstairs at 2 AM... 😨"
+TITLE = "Mom Called Me Downstairs at 2 AM... 😨 #shorts"
+HOOK = "At 2 AM, Mom called me downstairs. Then she texted: \"I'm still at work. Don't go downstairs.\" 😨"
 
 # "voice"/"rate"/"pitch"/"fx" per shot are optional (fx "far" = distant echo)
 THING = {"voice": "en-US-AriaNeural", "rate": "-12%", "pitch": "-10Hz", "fx": "far"}
