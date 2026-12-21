@@ -112,7 +112,12 @@ def person(kind, mood, pose, twin=False):
     hair_back(d, cx, hy, r, k["hair"], k["hcol"])
     body_bot = 620 if pose == "sit_phone" else (700 if tall else 610)
     leg_top, foot = (body_bot + 20, H - 40)
-    if pose != "sit_phone":
+    if pose in ("walk", "run"):
+        lift = 90 if pose == "walk" else 170
+        line(d, [(cx - 40, leg_top), (cx - 70, foot), (cx - 110, foot + 18)], 11)
+        knee = (cx + 95, leg_top + (foot - leg_top) * 0.5 - lift * 0.4)
+        line(d, [(cx + 40, leg_top), knee, (cx + 70, foot - lift), (cx + 115, foot - lift + 14)], 11)
+    elif pose != "sit_phone":
         line(d, [(cx - 40, leg_top), (cx - 55, foot), (cx - 95, foot + 18)], 11)
         line(d, [(cx + 40, leg_top), (cx + 55, foot), (cx + 95, foot + 18)], 11)
         if k["bottom"] == "shorts":
@@ -130,6 +135,12 @@ def person(kind, mood, pose, twin=False):
         line(d, [(cx + 82, hy + 180), (cx + 65, py + 20), (cx + 18, py + 50)], 12)
         poly(d, [(cx - 45, py - 10), (cx + 45, py - 10), (cx + 45, py + 105), (cx - 45, py + 105)], (20, 20, 26, 255), INK, 5)
         poly(d, [(cx - 36, py - 2), (cx + 36, py - 2), (cx + 36, py + 95), (cx - 36, py + 95)], (160, 210, 255, 255), None)
+    elif pose in ("walk", "run"):
+        sw = 1.0 if pose == "walk" else 1.6
+        line(d, [(cx - 88, hy + 175), (cx - 150 - 40 * sw, hy + 240 - 60 * sw), (cx - 170 - 60 * sw, hy + 200 - 120 * sw)], 11)
+        ell(d, cx - 170 - 60 * sw, hy + 190 - 120 * sw, 20, 20, SKIN, INK, 5)
+        line(d, [(cx + 88, hy + 175), (cx + 140, hy + 270), (cx + 150 + 30 * sw, body_bot + 10 * sw)], 11)
+        ell(d, cx + 150 + 30 * sw, body_bot + 20 * sw, 20, 20, SKIN, INK, 5)
     elif pose == "arms_up":
         for sx in (-1, 1):
             line(d, [(cx + sx * 88, hy + 175), (cx + sx * 200, hy + 110), (cx + sx * 215, hy + 10)], 11)
@@ -219,8 +230,79 @@ def eyes():
     return im
 
 
+def granny():
+    """Grandma for the 'Grandma's Rules' series: grey bun, glasses, cardigan; creepy black eyes and a long grin."""
+    W, H = 600, 1150
+    im = canvas(W, H); d = ImageDraw.Draw(im)
+    cx, hy, r = W / 2, 210, 140
+    for sx in (-1, 1):
+        line(d, [(cx + sx * 40, 760), (cx + sx * 50, 1100), (cx + sx * 90, 1115)], 11)
+    poly(d, [(cx - 110, 640), (cx + 110, 640), (cx + 150, 900), (cx - 150, 900)], (90, 70, 95, 255))
+    poly(d, [(cx - 100, hy + 125), (cx + 100, hy + 125), (cx + 125, 680), (cx - 125, 680)], (150, 60, 55, 255))
+    for k in range(4):
+        ell(d, cx, hy + 190 + k * 110, 9, 9, (240, 220, 170, 255), INK, 3)
+    for sx in (-1, 1):
+        line(d, [(cx + sx * 92, hy + 165), (cx + sx * 170, hy + 330), (cx + sx * 185, 720)], 11)
+        for k in range(3):
+            line(d, [(cx + sx * 185, 720), (cx + sx * (192 + k * 10), 790 + k * 6)], 5)
+    ell(d, cx, hy - r * 1.0, 72, 60, (205, 205, 210, 255), INK, 6)
+    ell(d, cx, hy, r, r * 0.98, (214, 216, 212, 255), INK, 7)
+    poly(d, [(cx - r * 1.02, hy - 10), (cx - r * 0.9, hy - r * 0.72), (cx, hy - r * 1.0), (cx + r * 0.9, hy - r * 0.72), (cx + r * 1.02, hy - 10),
+             (cx + r * 0.55, hy - r * 0.5), (cx - r * 0.55, hy - r * 0.5)], (205, 205, 210, 255), INK, 5)
+    for sx in (-1, 1):
+        ell(d, cx + sx * 52, hy + 5, 40, 34, (20, 20, 22, 255), INK, 5)
+        ell(d, cx + sx * 52, hy + 5, 9, 10, (255, 255, 255, 255), None)
+    line(d, [(cx - 12, hy + 5), (cx + 12, hy + 5)], 5)
+    d.chord([(cx - 110) * S, (hy + 30) * S, (cx + 110) * S, (hy + 115) * S], 0, 180, fill=(250, 250, 240, 255), outline=INK, width=6 * S)
+    for k in range(-4, 5):
+        line(d, [(cx + k * 22, hy + 74), (cx + k * 22, hy + 104 - abs(k) * 5)], 3)
+    return im
+
+
+def smiler():
+    """Only a pale face with a huge grin and two long hands, floating in the dark."""
+    W, H = 700, 760
+    im = canvas(W, H); d = ImageDraw.Draw(im)
+    cx, hy = W / 2, 300
+    ell(d, cx, hy, 190, 230, (238, 236, 228, 255), INK, 7)
+    for sx in (-1, 1):
+        ell(d, cx + sx * 72, hy - 50, 30, 44, (5, 5, 6, 255), None)
+        ell(d, cx + sx * 72, hy - 44, 7, 9, (255, 255, 255, 255), None)
+    d.chord([(cx - 150) * S, (hy - 10) * S, (cx + 150) * S, (hy + 170) * S], 0, 180, fill=(250, 250, 240, 255), outline=INK, width=7 * S)
+    for k in range(-6, 7):
+        line(d, [(cx + k * 22, hy + 80), (cx + k * 22, hy + 160 - abs(k) * 9)], 3)
+    for sx in (-1, 1):
+        bx = cx + sx * 250
+        for k in range(4):
+            line(d, [(bx, 640), (bx + sx * (k - 1.5) * 22, 540 - abs(k - 1.5) * 10)], 9, (230, 228, 220, 255))
+        ell(d, bx, 660, 46, 40, (230, 228, 220, 255), INK, 5)
+    return im
+
+
+def crawler():
+    """Pale, thin figure crawling on all fours with long limbs and a turned-up head."""
+    W, H = 1300, 700
+    im = canvas(W, H); d = ImageDraw.Draw(im)
+    pale, gy = (222, 224, 218, 255), 660
+    line(d, [(330, 330), (900, 360)], 30, pale)
+    line(d, [(330, 330), (900, 360)], 4)
+    for x0, y0, kx, ky, fx in ((360, 340, 240, 180, 200), (420, 345, 560, 160, 470), (860, 360, 760, 170, 700), (900, 365, 1080, 190, 1130)):
+        line(d, [(x0, y0), (kx, ky), (fx, gy)], 11)
+        for k in range(3):
+            line(d, [(fx, gy), (fx + (k - 1) * 22, gy + 18)], 5)
+    for k in range(6):
+        line(d, [(150 + k * 40, 200), (120 + k * 50, 430 + (k % 2) * 40)], 7, (14, 12, 14, 255))
+    ell(d, 250, 270, 120, 115, pale, INK, 7)
+    poly(d, [(140, 230), (170, 130), (250, 100), (330, 130), (365, 230), (320, 175), (190, 180)], (14, 12, 14, 255), None)
+    for sx in (-1, 1):
+        ell(d, 250 + sx * 42, 265, 22, 28, (0, 0, 0, 255), None)
+        ell(d, 250 + sx * 42, 265, 7, 8, (255, 255, 255, 255), None)
+    d.chord([170 * S, 280 * S, 330 * S, 360 * S], 0, 180, fill=(250, 250, 240, 255), outline=INK, width=5 * S)
+    return im
+
+
 for kind in KINDS:
-    for pose in ("stand", "arms_up", "phone", "sit_phone"):
+    for pose in ("stand", "arms_up", "phone", "sit_phone", "walk", "run"):
         for mood in ("neutral", "worried", "scared"):
             done(person(kind, mood, pose), f"{kind}_{pose}_{mood}")
     for mood in ("neutral", "worried", "scared"):
@@ -230,4 +312,7 @@ done(thing(), "thing")
 done(shadow(), "shadow")
 done(doll(), "doll")
 done(eyes(), "eyes")
+done(granny(), "granny")
+done(smiler(), "smiler")
+done(crawler(), "crawler")
 print("art ok", len(os.listdir(OUT)), "files")
