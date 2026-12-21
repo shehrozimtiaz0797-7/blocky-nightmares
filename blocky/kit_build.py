@@ -582,6 +582,9 @@ light("lr_tv_l", "AREA", (ox + 0.3, -2.4, 0.95), 70, (0.6, 0.75, 1.0), 1.1, rot=
 box("lr_rug", (2.6, 2.0, 0.015), (ox + 0.2, -0.4, 0.008), (0.45, 0.2, 0.15), kind="rough")
 box("lr_table", (1.1, 0.6, 0.05), (ox + 0.2, 0.5, 0.42), (0.35, 0.23, 0.15))
 light("lr_moon", "AREA", (ox - 2.8, 0.6, 1.5), 12, (0.5, 0.6, 1.0), 1.0, rot=(0, math.radians(90), 0))
+box("lr_lamp_pole", (0.05, 0.05, 1.5), (ox + 2.4, -2.2, 0.75), (0.15, 0.15, 0.15), kind="metal")
+box("lr_lamp_shade", (0.4, 0.4, 0.3), (ox + 2.4, -2.2, 1.6), (1, 0.85, 0.6), emit=2.5)
+light("lr_lamp_l", "POINT", (ox + 2.2, -2.0, 1.5), 45, (1, 0.75, 0.45), 0.3)
 
 # ---- attic (low beams, sheets over furniture, round window)
 ox = KC.ORIGIN["attic"][0]
@@ -768,12 +771,14 @@ for si, s in enumerate(STORYJ["shots"]):
             gait = "run" if run else "walk"
             gk = f"{gait}_{mood}"
             hero.pose(gk, f"{HERO_KIND}_{gait}_{mood}", hh)
+            along = st in ("hallway", "school", "stairs")   # narrow places: move toward the camera, not sideways
+            d_ = view if along else perp
             if mv == "walk":
-                p0, p1 = base - perp * L, base
+                p0, p1 = base - d_ * L, base
             elif run:
-                p0, p1 = base - perp * L * 1.6, base + perp * L * 0.5
+                p0, p1 = base - d_ * L * 1.6, base + d_ * L * 0.5
             else:
-                p0, p1 = base - view * 0.3, base + view * 0.9
+                p0, p1 = base - view * 0.25, base + view * 0.5
             step = 6 if run else 9
             bob = 0.07 if run else 0.035
             f = fa
