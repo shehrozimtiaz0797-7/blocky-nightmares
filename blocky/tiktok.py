@@ -1,0 +1,79 @@
+"""TikTok for Blocky Nightmares through Buffer (the owner's second Buffer account).
+  python blocky/tiktok.py list                       -> prints Buffer channels (service | name | id)
+  python blocky/tiktok.py schedule <mp4_url> <dueAt> -> schedules the current STORY on the Blocky TikTok channel
+Secret: BUFFER_API_KEY. The channel is matched by name ("blocky"), never "the first one".
+"""
+import json, os, re, sys, urllib.error, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+API = "https://api.buffer.com"
+KEY = os.environ.get("BUFFER_API_KEY", "").strip()
+TAGS = "#horror #scarystories #horrortok #creepy #animation #scary #fyp #foryou"
+
+
+def gql(query):
+    req = urllib.request.Request(API, data=json.dumps({"query": query}).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + KEY})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            out = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Buffer HTTP {e.code}: {e.read().decode()[:400]}")
+    if out.get("errors"):
+        raise RuntimeError("Buffer error: " + json.dumps(out["errors"])[:600])
+    return out["data"]
+
+
+def q(t):
+    return json.dumps(t, ensure_ascii=False)
+
+
+def channels():
+    out = []
+    for o in gql("query { account { organizations { id name } } }")["account"]["organizations"]:
+        out += gql("query { channels(input: { organizationId: %s }) { id name service } }" % q(o["id"]))["channels"]
+    return out
+
+
+def blocky(chs):
+    for c in chs:
+        if str(c.get("service", "")).lower() == "tiktok" and "blocky" in re.sub(r"[^a-z]", "", str(c.get("name", "")).lower()):
+            return c
+    return None
+
+
+def main():
+    if not KEY:
+        sys.exit("Missing secret BUFFER_API_KEY.")
+    mode = sys.argv[1] if len(sys.argv) > 1 else "list"
+    chs = channels()
+    if mode == "list":
+        for c in chs:
+            print(c.get("service"), "|", c.get("name"), "|", c.get("id"))
+        print("blocky tiktok:", (blocky(chs) or {}).get("name"))
+        return
+    import storyload
+    st = storyload.load()
+    url, due = sys.argv[2], sys.argv[3]
+    tt = blocky(chs)
+    if not tt:
+        sys.exit("No Blocky TikTok channel in Buffer")
+    title = re.sub(r"\s*#shorts\s*$", "", st.TITLE, flags=re.I).strip()
+    text = f"{title}\n\n{TAGS}"
+    base = "text: %s, channelId: %s, schedulingType: automatic, assets: [ { video: { url: %s } } ]" % (q(text), q(tt["id"]), q(url))
+    tries = [f"mode: customScheduled, dueAt: {q(due)}", "mode: addToQueue"]
+    for extra in tries:
+        mq = "mutation { createPost(input: { %s, %s }) { ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }" % (base, extra)
+        try:
+            res = gql(mq)["createPost"]
+        except Exception as e:
+            print("Buffer:", str(e)[:300]); continue
+        if res.get("message"):
+            print("Buffer refused:", res["message"]); continue
+        print("TikTok scheduled:", res.get("post"), "|", extra.split(",")[0])
+        return
+    sys.exit("TikTok scheduling failed")
+
+
+if __name__ == "__main__":
+    main()
