@@ -1,0 +1,17 @@
+name: Delete one TikTok post in Buffer (owner request only)
+on:
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: Buffer post id on the Blocky TikTok channel
+        required: true
+permissions:
+  contents: read
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python blocky/tiktok.py delete "${{ inputs.post_id }}"
