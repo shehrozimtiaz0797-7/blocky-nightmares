@@ -100,7 +100,7 @@
   },
   {
    "set": "office",
-   "cam": "desk",
+   "cam": "wide",
    "actors": [
     {
      "who": "hero",
