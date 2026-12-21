@@ -7,8 +7,9 @@ python blocky/upload.py out <publish_at_iso_utc or ''>
 import importlib, json, os, sys, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-STORY = os.environ.get("STORY", "story")
-story = importlib.import_module(STORY)
+import storyload
+story = storyload.load()
+STORY = getattr(story, "STORY_ID", os.environ.get("STORY", "story"))
 D = sys.argv[1]
 PUBLISH_AT = sys.argv[2] if len(sys.argv) > 2 else ""
 CHANNEL_ID = "UC95WlWMspzSHq_1D3vmsnHg"   # Blocky Nightmares
