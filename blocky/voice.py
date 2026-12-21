@@ -5,8 +5,8 @@ Usage: python blocky/voice.py
 """
 import asyncio, json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import importlib
-story = importlib.import_module(os.environ.get("STORY", "story"))
+import storyload
+story = storyload.load()
 import edge_tts
 
 OUT = "out"
