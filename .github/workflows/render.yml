@@ -11,6 +11,12 @@ on:
       story:
         description: story module in blocky/
         default: story
+      upload:
+        description: upload to YouTube (true/false)
+        default: 'false'
+      publish_at:
+        description: publish time ISO UTC, e.g. 2026-12-22T01:00:00Z (empty = stays private)
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -91,6 +97,17 @@ jobs:
             STORY=${{ inputs.story }} python blocky/finish.py out
             cp out/final.mp4 pub/
           fi
+      - name: Upload to YouTube
+        if: inputs.mode == 'full' && inputs.upload == 'true'
+        env:
+          STORY: ${{ inputs.story }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+        run: |
+          python blocky/upload.py out "${{ inputs.publish_at }}"
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add history.json && git commit -qm "history: ${{ inputs.story }}" && git push -q || true
       - name: Publish to branch blocky-out
         run: |
           cd pub
