@@ -1,0 +1,201 @@
+{
+ "id": "lockdown1",
+ "title": "The School Went Into Lockdown… But That Wasn't the Principal 😨 #shorts",
+ "hook": "The alarm said lockdown. The voice on the speaker wasn't the principal.",
+ "cast": {
+  "hero": "girl",
+  "leo": "boy",
+  "thing": "shadow"
+ },
+ "cold_open": "s8",
+ "choice": {
+  "a": "Open the locker",
+  "b": "Stay hidden",
+  "shot": "s10"
+ },
+ "keywords": [
+  "lockdown",
+  "hide",
+  "locker",
+  "principal",
+  "never",
+  "closer",
+  "mia",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "corridor",
+   "cam": "follow_actor",
+   "on": "hero",
+   "light": "red",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "mid",
+     "mood": "scared"
+    }
+   ],
+   "text": "The school alarm went off. A voice said: lockdown, hide now.",
+   "fx": [
+    "buzz@0.1"
+   ]
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "light": "flicker",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "to": "middle",
+     "mood": "scared"
+    },
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "bench",
+     "face": "middle",
+     "mood": "scared"
+    }
+   ],
+   "text": "I ran into the locker room. Leo was already there.",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "on": "leo",
+   "actors": [
+    {
+     "who": "leo",
+     "act": "talk",
+     "at": "bench",
+     "face": "middle",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "man",
+   "text": "Get inside a locker. Don't make a sound.",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "actors": [
+    {
+     "who": "leo",
+     "act": "hide",
+     "at": "bench",
+     "to": "locker_7",
+     "mood": "scared"
+    }
+   ],
+   "text": "We hid. Then the speaker said my name.",
+   "fx": [
+    "click@0.2"
+   ]
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "light": "red",
+   "actors": [],
+   "voice_role": "man",
+   "text": "Mia, the danger is over. Come out to the hallway.",
+   "fx": [
+    "buzz@0.0"
+   ]
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "light": "flicker",
+   "actors": [],
+   "text": "Then the principal texted me: I never said that. Stay hidden.",
+   "fx": [
+    "ding@0.2"
+   ]
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "light": "flicker",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "walk",
+     "at": "entrance",
+     "to": "middle",
+     "mood": "neutral"
+    }
+   ],
+   "text": "Footsteps came into the room. Slow. Getting closer.",
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "on": "thing",
+   "light": "dark",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "talk",
+     "at": "middle",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "voice_role": "creature",
+   "text": "I know you're in here, Mia.",
+   "fx": [
+    "sting@0.0"
+   ]
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "light": "dark",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "stand",
+     "at": "locker_4",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "It stopped right in front of my locker.",
+   "fx": [
+    "slam@0.6"
+   ]
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "light": "red",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "stand",
+     "at": "mid",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "What would you do? Open the locker, or stay hidden? Comment for part two.",
+   "fx": []
+  }
+ ]
+}
