@@ -34,6 +34,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
           WYS_YT_REFRESH_TOKEN: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          WYS_YT_CLIENT_ID: ${{ secrets.WYS_YT_CLIENT_ID }}
+          WYS_YT_CLIENT_SECRET: ${{ secrets.WYS_YT_CLIENT_SECRET }}
           CHANNEL: ${{ inputs.channel }}
         run: python blocky/upload.py out "${{ inputs.publish_at }}"
       - name: Save to history.json (safe when several videos finish together)
