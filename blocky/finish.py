@@ -58,7 +58,11 @@ open(f"{D}/cap.ass", "w").write("\n".join(ass) + "\n")
 CARD = None
 ch = DATA.get("choice") if isinstance(DATA.get("choice"), dict) else None
 if ch:
-    from PIL import Image, ImageDraw, ImageFont
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:   # the finish runner has no Pillow by default
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pillow"], check=True)
+        from PIL import Image, ImageDraw, ImageFont
     F = lambda z: ImageFont.truetype("fonts/Poppins-ExtraBold.ttf", z)
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rectangle((0, 0, 1080, 1920), fill=(0, 0, 0, 120))
