@@ -12,6 +12,9 @@ on:
       publish_at:
         description: publish time ISO UTC (scheduled, private until then)
         required: true
+      channel:
+        description: empty = Blocky Nightmares, wys = Would You Survive?
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -30,18 +33,21 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+          WYS_YT_REFRESH_TOKEN: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          CHANNEL: ${{ inputs.channel }}
         run: python blocky/upload.py out "${{ inputs.publish_at }}"
       - name: Save to history.json (safe when several videos finish together)
         env:
           GH_TOKEN: ${{ github.token }}
           STORY_ID_IN: ${{ inputs.story }}
+          HIST: ${{ inputs.channel == 'wys' && 'history-wys.json' || 'history.json' }}
         run: |
           python3 - <<'PY'
           import base64, json, os, time, urllib.request, urllib.error
           sid = os.path.basename(os.environ["STORY_ID_IN"]).rsplit(".json", 1)[0]
-          mine = [h for h in json.load(open("history.json")) if h.get("story") == sid and h.get("videoId")]
+          mine = [h for h in json.load(open(os.environ["HIST"])) if h.get("story") == sid and h.get("videoId")]
           if not mine: raise SystemExit("nothing new to save")
-          u = "https://api.github.com/repos/${{ github.repository }}/contents/history.json"
+          u = "https://api.github.com/repos/${{ github.repository }}/contents/" + os.environ["HIST"]
           H = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"}
           for i in range(8):
               cur = json.load(urllib.request.urlopen(urllib.request.Request(u + "?ref=main", headers=H)))
@@ -62,4 +68,5 @@ jobs:
         env:
           STORY: ${{ inputs.story }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          CHANNEL: ${{ inputs.channel }}
         run: python blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/${{ env.OUT_SHA }}/final.mp4" "${{ inputs.publish_at }}"
