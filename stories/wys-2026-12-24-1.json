@@ -1,0 +1,183 @@
+{
+ "id": "wys-2026-12-24-1",
+ "title": "The Elevator Stopped Between Floors… Someone Else Was Inside 😨 #shorts",
+ "hook": "Dad's office building after midnight. The cleaner said: don't let anyone in after 12.",
+ "cast": {
+  "hero": "girl",
+  "dad": "man",
+  "thing": "shadow"
+ },
+ "choice": {
+  "a": "Open the door",
+  "b": "Hide under the desk",
+  "shot": "s9"
+ },
+ "keywords": [
+  "midnight",
+  "dad",
+  "door",
+  "knock",
+  "cleaner",
+  "rule",
+  "hide",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "I waited in Dad's office while he finished a late meeting upstairs.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "center",
+     "face": "desk_front"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "text": "The cleaner stopped at the door. Don't open this door after midnight. For anyone.",
+   "actors": [
+    {
+     "who": "dad",
+     "act": "stand",
+     "at": "door",
+     "face": "center",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "At midnight, every light in the hallway went out. All except one.",
+   "actors": [],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "text": "Then someone knocked. Three slow knocks.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "knock@0.5",
+    "knock@0.8"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "Sweetie, it's Dad. Open the door. My meeting is done.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "man",
+   "id": "s5"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "But Dad's phone was still on his desk. And it just lit up with a text.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "center",
+     "to": "desk_front",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.5"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "Meeting is running late. Do NOT open the door for anyone.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "whisper",
+   "light": "dark",
+   "id": "s7"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "The knocking stopped. And the door handle started to turn.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "stand",
+     "at": "start",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "creak@0.3",
+    "heartbeat"
+   ],
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "What would you do? Open the door, or hide under the desk? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
