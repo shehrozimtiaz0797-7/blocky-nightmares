@@ -350,7 +350,7 @@ tc = N.new("ShaderNodeTexCoord")
 nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 1.6; nz.inputs["Detail"].default_value = 9; nz.inputs["Roughness"].default_value = 0.62
 L.new(tc.outputs["Object"], nz.inputs["Vector"])
 rp = N.new("ShaderNodeValToRGB"); el = rp.color_ramp.elements
-el[0].position, el[0].color = 0.50, (0.01, 0.07, 0.25, 1)
+el[0].position, el[0].color = 0.50, (0.02, 0.12, 0.38, 1)
 el[1].position, el[1].color = 0.70, (0.36, 0.30, 0.17, 1)
 e2 = el.new(0.535); e2.color = (0.09, 0.27, 0.07, 1)
 e3 = el.new(0.515); e3.color = (0.03, 0.14, 0.38, 1)
@@ -397,7 +397,7 @@ mxm = N.new("ShaderNodeMath"); mxm.operation = "MULTIPLY"; L.new(nz.outputs["Fac
 add = N.new("ShaderNodeMath"); add.operation = "ADD"; add.inputs[1].default_value = 0.25; L.new(mxm.outputs[0], add.inputs[0])
 L.new(add.outputs[0], rp.inputs["Fac"]); L.new(rp.outputs["Color"], b.inputs["Base Color"]); b.inputs["Roughness"].default_value = 0.95
 orbit = empty("moon_orbit", (0, 0, 0))
-MR, MD = 0.55, 7.5
+MR, MD = 0.8, 6.2
 moon = sphere("moon", MR, (MD, 0, 0.6), mm, parent=orbit)
 for f, a in ((1, 0.2), (FT, 0.2 + 0.9)):
     key(orbit, "rotation_euler", f, (0, 0, a), "LINEAR")
@@ -408,8 +408,9 @@ flash = sphere("flash", MR * 0.5, (MD, 0, 0.6), fm, seg=32, parent=orbit)
 key(flash, "scale", 1, (0.001,) * 3, "CONSTANT")
 
 # ---- Sun and stars
-sun = bpy.data.lights.new("sun", "SUN"); sun.energy = 4.2; sun.color = (1, 0.96, 0.9); sun.angle = math.radians(0.6)
-so = bpy.data.objects.new("sun", sun); col.objects.link(so); so.rotation_euler = (math.radians(70), 0, math.radians(-115))
+sun = bpy.data.lights.new("sun", "SUN"); sun.energy = 5.5; sun.color = (1, 0.96, 0.9); sun.angle = math.radians(0.6)
+so = bpy.data.objects.new("sun", sun); col.objects.link(so)
+so.rotation_mode = "QUATERNION"; so.rotation_quaternion = Vector((0.55, 0.78, -0.22)).to_track_quat("-Z", "Y")   # light from the camera's left-front
 fill = bpy.data.lights.new("fill", "SUN"); fill.energy = 0.08; fill.color = (0.5, 0.6, 1.0)
 fo = bpy.data.objects.new("fill", fill); col.objects.link(fo); fo.rotation_euler = (math.radians(-60), 0, math.radians(70))
 stm = bpy.data.materials.new("star"); stm.use_nodes = True
@@ -430,7 +431,7 @@ for n in list(N):
         N.remove(n)
 out = [n for n in N if n.type == "OUTPUT_MATERIAL"][0]
 em = N.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (0.2, 0.75, 1.0, 1); em.inputs["Strength"].default_value = 1.6
-tr = N.new("ShaderNodeBsdfTransparent"); ms = N.new("ShaderNodeMixShader"); ms.inputs[0].default_value = 0.28
+tr = N.new("ShaderNodeBsdfTransparent"); ms = N.new("ShaderNodeMixShader"); ms.inputs[0].default_value = 0.13
 L.new(tr.outputs[0], ms.inputs[1]); L.new(em.outputs[0], ms.inputs[2]); L.new(ms.outputs[0], out.inputs["Surface"])
 tide = sphere("tide", ER * 1.01, (0, 0, 0), tm, seg=64)
 key(tide, "scale", 1, (0.001,) * 3, "CONSTANT")
@@ -460,7 +461,7 @@ key(mdisc, "location", 1, (OX, 120, 22), "CONSTANT")
 # ================================================================== shots
 # 1. the Moon vanishes in a flash
 s = "vanish"
-cam(s, 30, [(0.0, (3.5, -15.5, 3.2), (2.4, 0, 0.3)), (1.0, (3.0, -13.5, 2.8), (2.2, 0, 0.3))])
+cam(s, 30, [(0.0, (3.2, -13.5, 2.6), (3.0, 0.6, 0.3)), (1.0, (3.0, -11.8, 2.3), (3.0, 0.6, 0.3))])
 fv = F(s, 0.6)
 key(moon, "scale", 1, (1, 1, 1), "CONSTANT")
 key(moon, "scale", fv - 2, (1, 1, 1)); key(moon, "scale", fv + 3, (0.001,) * 3, "CONSTANT")
