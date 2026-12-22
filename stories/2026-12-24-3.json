@@ -1,212 +1,201 @@
 {
  "id": "2026-12-24-3",
- "title": "The Night Shift: The Manager Lied 😨 (Part 2) #shorts",
- "hook": "I survived the locker whisper, but the manager's office had a nasty surprise.",
+ "series": "night_shift",
+ "part": 7,
+ "title": "The Night Shift: Put On the Yellow Cap 😨 (Part 7) #shorts",
+ "hook": "A worker whispered: put on the cap and they stop seeing you.",
  "cast": {
   "hero": "boy",
   "boss": "old_man",
-  "w": "worker"
+  "w": "worker",
+  "guard": "guard"
  },
- "cold_open": "s7",
+ "cold_open": "s6",
  "keywords": [
-  "locker",
+  "shift",
   "manager",
-  "list",
-  "name",
-  "control",
-  "voice",
   "worker",
-  "follow"
+  "list",
+  "cap",
+  "max",
+  "six",
+  "exit",
+  "run",
+  "part"
  ],
  "shots": [
   {
    "set": "lockers",
-   "cam": "slits",
-   "locker": 4,
-   "light": "flicker",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "locker_4",
-     "face": "camera",
-     "mood": "scared"
-    }
-   ],
-   "text": "I stayed inside the locker until the footsteps went quiet.",
-   "fx": [
-    "creak@0.2"
-   ],
-   "id": "s1"
-  },
-  {
-   "set": "corridor",
-   "cam": "follow_actor",
-   "on": "hero",
-   "light": "flicker",
+   "cam": "wide",
+   "text": "I ran back to the locker room. The worker with the yellow cap was waiting.",
    "actors": [
     {
      "who": "hero",
      "act": "run",
-     "at": "start",
-     "to": "mid",
-     "flashlight": true,
+     "at": "entrance",
+     "to": "middle",
      "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
+     "mood": "happy"
     }
    ],
-   "text": "Then I slipped out and ran for the manager's office.",
-   "fx": [
-    "drone@0.0"
+   "fx": [],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "Put it on. Then they can't tell you apart from us.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "talk",
+     "at": "bench",
+     "face": "middle",
+     "mood": "happy"
+    }
    ],
+   "fx": [],
+   "on": "w",
+   "voice_role": "whisper",
    "id": "s2"
   },
   {
-   "set": "corridor",
-   "cam": "low",
-   "light": "flicker",
-   "actors": [],
-   "text": "Every light in the hallway started flickering behind me.",
-   "fx": [
-    "buzz@0.1"
-   ],
-   "id": "s3"
-  },
-  {
-   "set": "office",
-   "cam": "wide",
-   "light": "normal",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "walk",
-     "at": "door",
-     "to": "desk_front",
-     "flashlight": true,
-     "mood": "scared"
-    }
-   ],
-   "text": "The office door was open. But the manager was gone.",
-   "fx": [],
-   "id": "s4"
-  },
-  {
-   "set": "office",
-   "cam": "desk",
-   "light": "normal",
+   "set": "lockers",
+   "cam": "bench",
+   "text": "His voice cracked. For a second, he sounded like a normal kid.",
    "actors": [
     {
      "who": "hero",
      "act": "stand",
-     "at": "desk_front",
-     "face": "desk_front",
-     "flashlight": true,
+     "at": "middle",
+     "face": "bench",
      "mood": "scared"
-    }
-   ],
-   "text": "On his desk, there was a list of names. Twelve workers.",
-   "fx": [],
-   "id": "s5"
-  },
-  {
-   "set": "office",
-   "cam": "close",
-   "on": "hero",
-   "light": "normal",
-   "actors": [
+    },
     {
-     "who": "hero",
-     "act": "talk",
-     "at": "desk_front",
-     "face": "desk_front",
-     "flashlight": true,
-     "mood": "scared"
-    }
-   ],
-   "voice_role": "narrator",
-   "text": "And the thirteenth name, written in fresh ink, was mine.",
-   "fx": [
-    "sting@0.0"
-   ],
-   "id": "s6"
-  },
-  {
-   "set": "control",
-   "cam": "screens",
-   "light": "red",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "walk",
-     "at": "door",
-     "to": "monitors",
-     "flashlight": true,
-     "mood": "scared"
-    }
-   ],
-   "text": "I ran to the control room to call for help.",
-   "fx": [
-    "heartbeat"
-   ],
-   "id": "s7"
-  },
-  {
-   "set": "control",
-   "cam": "back",
-   "light": "red",
-   "actors": [
-    {
-     "who": "boss",
-     "act": "stand",
-     "at": "door",
-     "face": "monitors",
+     "who": "w",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
      "mood": "neutral"
     }
    ],
-   "voice_role": "man",
-   "text": "Then a calm voice behind me said, you're early for your shift.",
-   "fx": [
-    "knock@0.5"
-   ],
-   "id": "s8"
+   "fx": [],
+   "id": "s3"
   },
   {
-   "set": "control",
-   "cam": "screens",
-   "light": "red",
+   "set": "hall",
+   "cam": "wide",
+   "text": "So I put on the cap and walked to the belt. Head down. Smiling.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "entrance",
+     "to": "floor",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "crowd": {},
+   "id": "s4"
+  },
+  {
+   "set": "hall",
+   "cam": "belt",
+   "text": "I stood between two workers. Their hands never stopped moving.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "work",
+     "at": "belt_4",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "crowd": {},
+   "id": "s5"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "Then the manager walked the line. Checking every face.",
    "actors": [
     {
      "who": "boss",
-     "act": "turn_head",
-     "at": "door",
+     "act": "walk",
+     "at": "entrance",
+     "to": "floor",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "crowd": {
+    "look": false
+   },
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "text": "He stopped right in front of me.",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "floor",
      "face": "camera",
      "mood": "happy"
     }
    ],
-   "text": "The manager smiled. And his eyes were just like theirs.",
    "fx": [
     "sting@0.2"
    ],
-   "id": "s9"
+   "on": "boss",
+   "light": "dark",
+   "id": "s7"
   },
   {
-   "set": "control",
-   "cam": "screens",
-   "light": "red",
+   "set": "hall",
+   "cam": "close",
+   "text": "Nice smile, Max. But real workers don't sweat.",
    "actors": [
     {
      "who": "boss",
      "act": "talk",
-     "at": "door",
+     "at": "floor",
      "face": "camera",
      "mood": "happy"
     }
    ],
-   "voice_role": "man",
-   "text": "Tonight, the night shift gets a new worker. Follow for part 3.",
    "fx": [],
-   "id": "s10"
+   "on": "boss",
+   "voice_role": "creature",
+   "id": "s8"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "Every worker on the belt turned to look at me. Follow for part eight.",
+   "actors": [],
+   "fx": [
+    "slam@0.5"
+   ],
+   "crowd": {
+    "look": true
+   },
+   "light": "red",
+   "id": "s9"
   }
- ],
- "series": "night_shift",
- "part": 2
+ ]
 }
