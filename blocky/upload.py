@@ -12,14 +12,15 @@ story = storyload.load()
 STORY = getattr(story, "STORY_ID", os.environ.get("STORY", "story"))
 D = sys.argv[1]
 PUBLISH_AT = sys.argv[2] if len(sys.argv) > 2 else ""
+WYS = os.environ.get("CHANNEL", "") == "wys"   # Would You Survive? (owner 23 Dec): own token, own history file
 CHANNEL_ID = "UC95WlWMspzSHq_1D3vmsnHg"   # Blocky Nightmares
-HIST = "history.json"
+HIST = "history-wys.json" if WYS else "history.json"
 
 
 def token():
     data = urllib.parse.urlencode({
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+        "refresh_token": os.environ["WYS_YT_REFRESH_TOKEN" if WYS else "BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
     return json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=30))["access_token"]
 
 
@@ -37,17 +38,26 @@ if any(x.get("story") == STORY and x.get("videoId") for x in hist):
 tok = token()
 me = json.load(api("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", tok))
 cid = me["items"][0]["id"] if me.get("items") else None
-if cid != CHANNEL_ID:
+cname = me["items"][0]["snippet"]["title"] if me.get("items") else ""
+if WYS:
+    if "survive" not in cname.lower() or cid == CHANNEL_ID:
+        sys.exit(f"REFUSING: token belongs to {cid} ({cname}), not Would You Survive?")
+elif cid != CHANNEL_ID:
     sys.exit(f"REFUSING: token belongs to {cid}, not Blocky Nightmares")
 
 title = story.TITLE if "#shorts" in story.TITLE.lower() else story.TITLE + " #shorts"
 hook = getattr(story, "HOOK", story.SHOTS[0]["text"])
 desc = (f"{hook}\n\n"
+        "What would YOU do? Comment your choice below and follow for Part 2. 😨\n"
+        "A new animated horror story every day, and you decide what happens next.\n\n"
+        "This story is fiction. Narration uses an AI voice.\n\n"
+        "#wouldyousurvive #whatwouldyoudo #horror #scarystories #horrorstory #animation #shorts") if WYS else (f"{hook}\n\n"
         "A short original 3D horror story from Blocky Nightmares. New scary stories every day.\n"
         "🔔 Subscribe so you don't miss the next part!\n\n"
         "This story is fiction. Narration uses an AI voice.\n\n"
         "#horror #scarystories #horrorstory #animation #3danimation #creepy #shorts")
-tags = getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
+tags = ["would you survive", "what would you do", "horror story", "scary story", "animated horror", "horror shorts",
+        "choose your fate", "interactive story", "creepy story", "survival story"] if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
                                "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
 if PUBLISH_AT:
