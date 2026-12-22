@@ -69,6 +69,6 @@ jobs:
         continue-on-error: true
         env:
           STORY: ${{ inputs.story }}
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY: ${{ inputs.channel == 'wys' && secrets.WYS_BUFFER_API_KEY || secrets.BUFFER_API_KEY }}
           CHANNEL: ${{ inputs.channel }}
         run: python blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/${{ env.OUT_SHA }}/final.mp4" "${{ inputs.publish_at }}"
