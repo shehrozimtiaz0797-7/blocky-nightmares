@@ -19,7 +19,7 @@ HIST = "history-wys.json" if WYS else "history.json"
 
 def token():
     data = urllib.parse.urlencode({
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "client_id": os.environ["WYS_YT_CLIENT_ID" if WYS else "YT_CLIENT_ID"], "client_secret": os.environ["WYS_YT_CLIENT_SECRET" if WYS else "YT_CLIENT_SECRET"],
         "refresh_token": os.environ["WYS_YT_REFRESH_TOKEN" if WYS else "BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
     return json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=30))["access_token"]
 
