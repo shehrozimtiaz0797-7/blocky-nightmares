@@ -1,0 +1,193 @@
+{
+ "id": "wys-2026-12-24-3",
+ "title": "My Friend Locked Me in the Gym Locker as a Prank… Then the Lights Went Out 😨 #shorts",
+ "hook": "It was supposed to be a joke. Then my friend stopped laughing.",
+ "cast": {
+  "hero": "boy",
+  "sam": "girl",
+  "thing": "worker"
+ },
+ "choice": {
+  "a": "Shout for help",
+  "b": "Stay silent",
+  "shot": "s9"
+ },
+ "keywords": [
+  "prank",
+  "locker",
+  "friend",
+  "lights",
+  "smile",
+  "silent",
+  "help",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "After practice, my friend Sam pushed me into a locker as a prank.",
+   "actors": [
+    {
+     "who": "sam",
+     "act": "point",
+     "at": "middle",
+     "face": "bench",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "act": "hide",
+     "at": "middle",
+     "to": "locker_4",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "She was laughing. Then she suddenly stopped.",
+   "actors": [
+    {
+     "who": "sam",
+     "act": "stand",
+     "at": "middle",
+     "face": "entrance",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "locker": 4,
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "The lights went out. Someone else walked into the room.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "walk",
+     "at": "entrance",
+     "to": "bench",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "slam@0.2"
+   ],
+   "locker": 4,
+   "light": "dark",
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "Sam whispered: don't make a sound. He can't see you in there.",
+   "actors": [
+    {
+     "who": "sam",
+     "act": "talk",
+     "at": "middle",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "sam",
+   "voice_role": "whisper",
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "He was smiling. A frozen smile. And he was counting the lockers.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "walk",
+     "at": "bench",
+     "to": "locker_2",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "locker": 4,
+   "light": "dark",
+   "id": "s5"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "One. Two. Three.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "talk",
+     "at": "locker_2",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "on": "thing",
+   "voice_role": "creature",
+   "id": "s6"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "He stopped right in front of my locker. And then Sam was gone.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "stand",
+     "at": "locker_4",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "locker": 4,
+   "light": "red",
+   "id": "s7"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "Then I heard Sam's voice outside. It's safe now. You can come out.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_4",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "whisper",
+   "light": "dark",
+   "id": "s8"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "What would you do? Shout for help, or stay silent? Comment for part two.",
+   "actors": [],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
