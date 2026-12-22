@@ -24,9 +24,18 @@ jobs:
           BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
         run: |
           mkdir -p /tmp/s && cd /tmp/s && python3 $GITHUB_WORKSPACE/blocky/stats.py
+      - name: Read YouTube numbers (Would You Survive?)
+        continue-on-error: true
+        env:
+          CHANNEL: wys
+          WYS_YT_CLIENT_ID: ${{ secrets.WYS_YT_CLIENT_ID }}
+          WYS_YT_CLIENT_SECRET: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          WYS_YT_REFRESH_TOKEN: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p /tmp/s && cd /tmp/s && python3 $GITHUB_WORKSPACE/blocky/stats.py
       - name: Save to stats branch
         run: |
           cd /tmp/s
           git init -q -b stats && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.json && git commit -qm "stats $(date -u +%FT%TZ)"
+          git add stats.json $(ls stats-wys.json 2>/dev/null) && git commit -qm "stats $(date -u +%FT%TZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
