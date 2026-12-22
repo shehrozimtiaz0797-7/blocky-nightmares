@@ -5,13 +5,14 @@ python blocky/stats.py
 import json, os, sys, datetime as dt, urllib.parse, urllib.request
 
 CHANNEL_ID = "UC95WlWMspzSHq_1D3vmsnHg"
+WYS = os.environ.get("CHANNEL", "") == "wys"   # 23 Dec: Would You Survive? -> stats-wys.json
 API = "https://www.googleapis.com/youtube/v3/"
 
 
 def token():
     data = urllib.parse.urlencode({
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+        "client_id": os.environ["WYS_YT_CLIENT_ID" if WYS else "YT_CLIENT_ID"], "client_secret": os.environ["WYS_YT_CLIENT_SECRET" if WYS else "YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["WYS_YT_REFRESH_TOKEN" if WYS else "BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
     return json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=30))["access_token"]
 
 
@@ -24,7 +25,10 @@ def get(path, **q):
 
 
 ch = get("channels", part="statistics,contentDetails,snippet", mine="true")["items"][0]
-if ch["id"] != CHANNEL_ID:
+if WYS:
+    if ch["id"] == CHANNEL_ID or "survive" not in ch["snippet"]["title"].lower():
+        sys.exit("REFUSING: token is not Would You Survive?")
+elif ch["id"] != CHANNEL_ID:
     sys.exit("REFUSING: token is not Blocky Nightmares")
 st = ch["statistics"]
 uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
@@ -63,8 +67,8 @@ soon = sorted([x for x in latest if x.get("scheduled")], key=lambda x: x["schedu
 pub = sorted([x for x in latest if not x.get("scheduled")], key=lambda x: x["published"], reverse=True)
 latest = soon + pub
 
-out = {"channel": ch["snippet"]["title"], "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+out = {"channel": ch["snippet"]["title"], "channelId": ch["id"], "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "subscribers": int(st.get("subscriberCount", 0)), "views": max(int(st.get("viewCount", 0)), views),
        "videos": public, "likes": likes, "comments": comments, "latest": latest[:12]}
-json.dump(out, open("stats.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open("stats-wys.json" if WYS else "stats.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k != "latest"}, len(latest), "listed")
