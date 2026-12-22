@@ -1,0 +1,22 @@
+{
+ "id": "test_stick1",
+ "title": "Don't Answer If Mom Calls After 3 AM 😨 #shorts",
+ "hook": "Mom called me at 3 AM.",
+ "hero": "girl",
+ "clock": "3:00 AM",
+ "cold_open": "s4",
+ "rate": "+8%",
+ "keywords": ["mom", "3", "am", "door", "kitchen", "smiling", "run"],
+ "shots": [
+  {"id": "s1", "set": "bedroom", "cam": "bed", "hero": {"spot": "bed", "pose": "sit_phone", "mood": "worried", "move": ""},
+   "text": "Mom called me at 3 AM.", "fx": ["buzz@0.2"], "voice_role": "narrator"},
+  {"id": "s2", "set": "phone", "cam": "screen", "phone": {"from": "Mom", "text": "Come to the kitchen. Quickly."},
+   "text": "But Mom was asleep in the next room.", "fx": ["ding@0.3"], "voice_role": "narrator"},
+  {"id": "s3", "set": "hallway", "cam": "hero", "hero": {"spot": "near", "pose": "stand", "mood": "scared", "move": "walk"},
+   "text": "Then I heard her voice from the kitchen.", "fx": ["heartbeat"], "voice_role": "narrator"},
+  {"id": "s4", "set": "kitchen", "cam": "doorway", "creature": {"type": "thing", "spot": "doorway", "approach": true},
+   "text": "Sweetie, come here.", "fx": ["sting@0.1"], "voice_role": "creature"},
+  {"id": "s5", "set": "hallway", "cam": "pov", "creature": {"type": "eyes", "spot": "end"},
+   "text": "Follow for part two.", "fx": ["slam@0.1"], "voice_role": "narrator"}
+ ]
+}
