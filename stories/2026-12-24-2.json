@@ -1,67 +1,51 @@
 {
  "id": "2026-12-24-2",
- "title": "The Night Shift: The Manager Lied 😨 (Part 2) #shorts",
- "hook": "I left the locker and ran for the office. The manager was gone.",
+ "series": "night_shift",
+ "part": 6,
+ "title": "The Night Shift: The List of Names 😨 (Part 6) #shorts",
+ "hook": "The manager's list had forty names. Every single one was crossed out.",
  "cast": {
   "hero": "boy",
   "boss": "old_man",
-  "w": "worker"
+  "w": "worker",
+  "guard": "guard"
  },
  "cold_open": "s8",
  "keywords": [
-  "locker",
-  "manager",
-  "office",
-  "desk",
-  "names",
-  "control",
   "shift",
-  "follow"
+  "manager",
+  "worker",
+  "list",
+  "cap",
+  "max",
+  "six",
+  "exit",
+  "run",
+  "part"
  ],
  "shots": [
   {
    "set": "corridor",
    "cam": "follow_actor",
-   "on": "hero",
-   "light": "flicker",
+   "text": "While the workers sang at the belt, I sneaked into the manager's office.",
    "actors": [
     {
      "who": "hero",
-     "act": "run",
+     "act": "walk",
      "at": "start",
-     "to": "far",
+     "to": "mid",
      "mood": "scared"
     }
    ],
-   "text": "I stayed inside the locker until the footsteps went quiet.",
-   "fx": [
-    "creak@0.2"
-   ],
+   "fx": [],
+   "on": "hero",
+   "light": "flicker",
    "id": "s1"
   },
   {
-   "set": "corridor",
-   "cam": "toward",
-   "light": "flicker",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "run",
-     "at": "far",
-     "to": "end",
-     "mood": "scared"
-    }
-   ],
-   "text": "Then I slipped out and ran for the manager's office.",
-   "fx": [
-    "rumble@0.0"
-   ],
-   "id": "s2"
-  },
-  {
    "set": "office",
-   "cam": "door",
-   "light": "normal",
+   "cam": "wide",
+   "text": "On his desk was the list. The one he crossed my name off.",
    "actors": [
     {
      "who": "hero",
@@ -71,136 +55,137 @@
      "mood": "scared"
     }
    ],
-   "text": "Every light in the hallway started flickering behind me. The office door was open. But the manager was gone.",
    "fx": [
-    "click@0.5"
+    "creak@0.2"
    ],
+   "id": "s2"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "Forty names. Every one crossed out. Every one a night worker.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "behind_desk",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
    "id": "s3"
   },
   {
    "set": "office",
-   "cam": "desk",
-   "light": "normal",
+   "cam": "close",
+   "text": "Next to each name was a school photo. They were all teenagers. Like me.",
    "actors": [
     {
      "who": "hero",
      "act": "stand",
      "at": "desk_front",
-     "face": "desk_front",
+     "face": "camera",
      "mood": "scared"
     }
    ],
-   "text": "On his desk, there was a list of names. Twelve workers.",
    "fx": [],
+   "on": "hero",
+   "light": "dark",
    "id": "s4"
   },
   {
-   "set": "office",
-   "cam": "desk",
-   "light": "normal",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "desk_front",
-     "face": "desk_front",
-     "mood": "scared"
-    }
-   ],
-   "text": "And the thirteenth name, written in fresh ink, was mine.",
-   "fx": [
-    "sting@0.2"
-   ],
+   "set": "hall",
+   "cam": "workers_back",
+   "text": "The workers at the belt weren't monsters. They were the kids who took this job before me.",
+   "actors": [],
+   "fx": [],
+   "crowd": {
+    "look": true
+   },
+   "light": "red",
    "id": "s5"
   },
   {
-   "set": "control",
+   "set": "office",
    "cam": "door",
-   "light": "red",
+   "text": "Then the door handle turned.",
    "actors": [
     {
      "who": "hero",
-     "act": "run",
-     "at": "door",
-     "to": "corner",
+     "act": "turn_head",
+     "at": "desk_front",
+     "face": "door",
      "mood": "scared"
     }
    ],
-   "text": "I ran to the control room to call for help.",
    "fx": [
-    "buzz@0.1"
+    "creak@0.1"
    ],
    "id": "s6"
   },
   {
-   "set": "control",
-   "cam": "back",
-   "light": "red",
+   "set": "office",
+   "cam": "wide",
+   "text": "I hid behind the shelf and stopped breathing.",
    "actors": [
     {
-     "who": "boss",
-     "act": "stand",
-     "at": "corner",
-     "face": "hero",
-     "mood": "neutral"
+     "who": "hero",
+     "act": "walk",
+     "at": "desk_front",
+     "to": "shelf",
+     "mood": "scared"
     },
     {
-     "who": "hero",
-     "act": "stand",
-     "at": "corner",
-     "face": "boss",
-     "mood": "scared"
+     "who": "boss",
+     "act": "walk",
+     "at": "door",
+     "to": "behind_desk",
+     "mood": "happy"
     }
    ],
-   "voice_role": "man",
-   "text": "Then a calm voice behind me said, you're early for your shift.",
-   "fx": [],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "dark",
    "id": "s7"
   },
   {
-   "set": "control",
-   "cam": "screens",
-   "light": "red",
+   "set": "office",
+   "cam": "close",
+   "text": "Forty one. Almost done.",
    "actors": [
     {
      "who": "boss",
-     "act": "stand",
-     "at": "corner",
+     "act": "talk",
+     "at": "behind_desk",
      "face": "camera",
      "mood": "happy"
     }
    ],
-   "text": "The manager smiled. And his eyes were just like theirs.",
    "fx": [
-    "heartbeat@0.0"
+    "sting@0.0"
    ],
+   "on": "boss",
+   "voice_role": "creature",
    "id": "s8"
   },
   {
-   "set": "control",
-   "cam": "back",
-   "light": "red",
+   "set": "office",
+   "cam": "desk",
+   "text": "He was writing a new name at the bottom of the list. Mine. Follow for part seven.",
    "actors": [
     {
      "who": "boss",
-     "act": "stand",
-     "at": "corner",
-     "face": "camera",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "desk_front",
      "mood": "happy"
-    },
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "corner",
-     "face": "boss",
-     "mood": "scared"
     }
    ],
-   "text": "Tonight, the night shift gets a new worker. Follow for part three.",
    "fx": [],
+   "light": "red",
    "id": "s9"
   }
- ],
- "series": "night_shift",
- "part": 2
+ ]
 }
