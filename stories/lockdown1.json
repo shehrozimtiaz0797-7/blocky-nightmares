@@ -7,7 +7,7 @@
   "leo": "boy",
   "thing": "shadow"
  },
- "cold_open": "s8",
+ "cold_open": "none",
  "choice": {
   "a": "Open the locker",
   "b": "Stay hidden",
