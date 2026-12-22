@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-24-2",
+ "title": "The Night Shift: The Manager Lied 😨 (Part 2) #shorts",
+ "hook": "I left the locker and ran for the office. The manager was gone.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker"
+ },
+ "cold_open": "s8",
+ "keywords": [
+  "locker",
+  "manager",
+  "office",
+  "desk",
+  "names",
+  "control",
+  "shift",
+  "follow"
+ ],
+ "shots": [
+  {
+   "set": "corridor",
+   "cam": "follow_actor",
+   "on": "hero",
+   "light": "flicker",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "far",
+     "mood": "scared"
+    }
+   ],
+   "text": "I stayed inside the locker until the footsteps went quiet.",
+   "fx": [
+    "creak@0.2"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "light": "flicker",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "far",
+     "to": "end",
+     "mood": "scared"
+    }
+   ],
+   "text": "Then I slipped out and ran for the manager's office.",
+   "fx": [
+    "rumble@0.0"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "light": "normal",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "door",
+     "to": "desk_front",
+     "mood": "scared"
+    }
+   ],
+   "text": "Every light in the hallway started flickering behind me. The office door was open. But the manager was gone.",
+   "fx": [
+    "click@0.5"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "light": "normal",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "desk_front",
+     "mood": "scared"
+    }
+   ],
+   "text": "On his desk, there was a list of names. Twelve workers.",
+   "fx": [],
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "light": "normal",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "desk_front",
+     "mood": "scared"
+    }
+   ],
+   "text": "And the thirteenth name, written in fresh ink, was mine.",
+   "fx": [
+    "sting@0.2"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "light": "red",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "door",
+     "to": "corner",
+     "mood": "scared"
+    }
+   ],
+   "text": "I ran to the control room to call for help.",
+   "fx": [
+    "buzz@0.1"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "light": "red",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "corner",
+     "face": "hero",
+     "mood": "neutral"
+    },
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "corner",
+     "face": "boss",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "man",
+   "text": "Then a calm voice behind me said, you're early for your shift.",
+   "fx": [],
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "light": "red",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "corner",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "The manager smiled. And his eyes were just like theirs.",
+   "fx": [
+    "heartbeat@0.0"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "light": "red",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "corner",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "corner",
+     "face": "boss",
+     "mood": "scared"
+    }
+   ],
+   "text": "Tonight, the night shift gets a new worker. Follow for part three.",
+   "fx": [],
+   "id": "s9"
+  }
+ ],
+ "series": "night_shift",
+ "part": 2
+}
