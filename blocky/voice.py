@@ -43,7 +43,7 @@ def one(text, path, shot=None):
     else:
         order = [PICK["v"]] if "v" in PICK else VOICES
     for v in order:
-        for attempt in range(3):
+        for attempt in range(7):  # 23 Dec: edge closes with code 1006 for a minute or two at a time; wait it out
             try:
                 w = asyncio.run(one_try(text, path, v, shot.get("rate"), shot.get("pitch")))
                 if os.path.getsize(path) > 1000:
@@ -52,7 +52,7 @@ def one(text, path, shot=None):
                     return w
             except Exception as e:
                 print("voice fail", v, attempt, str(e)[:120])
-                time.sleep(3 + 4 * attempt)
+                time.sleep(5 + 10 * attempt)
     raise SystemExit("no voice worked")
 
 
