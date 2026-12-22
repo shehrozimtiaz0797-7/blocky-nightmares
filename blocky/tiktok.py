@@ -36,9 +36,12 @@ def channels():
     return out
 
 
+WANT = "survive" if os.environ.get("CHANNEL", "") == "wys" else "blocky"   # which TikTok account (by name)
+
+
 def blocky(chs):
     for c in chs:
-        if str(c.get("service", "")).lower() == "tiktok" and "blocky" in re.sub(r"[^a-z]", "", str(c.get("name", "")).lower()):
+        if str(c.get("service", "")).lower() == "tiktok" and WANT in re.sub(r"[^a-z]", "", str(c.get("name", "")).lower()):
             return c
     return None
 
