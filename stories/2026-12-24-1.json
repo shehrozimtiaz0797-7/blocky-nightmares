@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-24-1",
+ "series": "night_shift",
+ "part": 5,
+ "title": "The Night Shift: Six O'Clock Never Came 😨 (Part 5) #shorts",
+ "hook": "At six, the sun should have come up. It didn't.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s7",
+ "keywords": [
+  "shift",
+  "manager",
+  "worker",
+  "list",
+  "cap",
+  "max",
+  "six",
+  "exit",
+  "run",
+  "part"
+ ],
+ "shots": [
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "Five fifty nine became six. I grabbed my bag. My shift was finally over.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away"
+    }
+   ],
+   "fx": [
+    "ding@0.6"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "But outside the window, it was still pitch black.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "light": "dark",
+   "id": "s2"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "Then the shift bell rang again. Every worker went back to the belt.",
+   "actors": [],
+   "fx": [
+    "buzz@0.1"
+   ],
+   "crowd": {},
+   "id": "s3"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "Good morning, Max. The night shift starts now.",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "talk",
+     "at": "floor",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "id": "s4"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow_actor",
+   "text": "I ran for the exit. The red sign was right there.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "far",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "on": "hero",
+   "light": "flicker",
+   "id": "s5"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "The door was locked. Chained from the outside.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "far",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.3"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "corridor",
+   "cam": "close",
+   "text": "Nobody leaves before the shift ends.",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "talk",
+     "at": "mid",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.0"
+   ],
+   "on": "guard",
+   "voice_role": "creature",
+   "id": "s7"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "The guard was standing behind me. I never heard him walk.",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "stand",
+     "at": "mid",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "act": "look_back",
+     "at": "far",
+     "face": "mid",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "I ran back to the only place I knew. The lockers.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "to": "middle",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "flicker",
+   "id": "s9"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "And the clock on the wall started counting backwards. Follow for part six.",
+   "actors": [],
+   "fx": [
+    "click@0.4"
+   ],
+   "locker": 4,
+   "light": "dark",
+   "id": "s10"
+  }
+ ]
+}
