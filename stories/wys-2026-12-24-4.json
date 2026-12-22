@@ -1,0 +1,190 @@
+{
+ "id": "wys-2026-12-24-4",
+ "title": "The Security Cameras Showed Me Sleeping… But I Was Awake 😨 #shorts",
+ "hook": "I watched myself on camera four. I was asleep. I was also standing right here.",
+ "cast": {
+  "hero": "man",
+  "guard": "guard"
+ },
+ "choice": {
+  "a": "Go check the room",
+  "b": "Turn off the cameras",
+  "shot": "s9"
+ },
+ "keywords": [
+  "camera",
+  "asleep",
+  "myself",
+  "guard",
+  "room",
+  "copy",
+  "awake",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "Night shift, 3 AM. I was watching the security cameras.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s1"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "On camera four, someone was sleeping in the locker room. It was me.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.4"
+   ],
+   "on": "hero",
+   "light": "red",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Same jacket. Same face. Lying on the bench, not moving.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "I called the other guard on the radio.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "click@0.2"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "Relax. I can see you on camera. You're asleep in the locker room.",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "talk",
+     "at": "door",
+     "face": "monitors",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "on": "guard",
+   "voice_role": "man",
+   "id": "s5"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "Then the me on camera opened his eyes. And looked straight at the camera.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "bench",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.1"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "Footsteps came down the hallway. Toward the control room.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "mid",
+     "to": "start",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "flicker",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "Hey. Why are you in my chair?",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "creature",
+   "light": "dark",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "What would you do? Go check the room, or turn off the cameras? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "red",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
