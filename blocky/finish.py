@@ -53,6 +53,29 @@ if co is not None:
     ass.append("Dialogue: 1,0:00:00.00,0:00:01.60,E,,0,0,0,,{\\pos(540,300)\\fad(150,250)}EARLIER THAT NIGHT...")
 open(f"{D}/cap.ass", "w").write("\n".join(ass) + "\n")
 
+
+# ---------- "WHAT WOULD YOU DO?" choice card (new channel format): DATA["choice"] = {"a":..,"b":..,"shot":id}
+CARD = None
+ch = DATA.get("choice") if isinstance(DATA.get("choice"), dict) else None
+if ch:
+    from PIL import Image, ImageDraw, ImageFont
+    F = lambda z: ImageFont.truetype("fonts/Poppins-ExtraBold.ttf", z)
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, 1080, 1920), fill=(0, 0, 0, 120))
+    def ctext(y, txt, f, fill=(255, 255, 255, 255)):
+        w = d.textlength(txt, font=f); d.text(((1080 - w) / 2, y), txt, font=f, fill=fill, stroke_width=6, stroke_fill=(10, 10, 10, 255))
+    ctext(360, "WHAT WOULD", F(104)); ctext(480, "YOU DO?", F(104))
+    for y, col, txt in ((660, (46, 170, 80, 255), ch["a"]), (900, (214, 48, 49, 255), ch["b"])):
+        d.rounded_rectangle((150, y, 930, y + 150), 30, fill=col, outline=(255, 255, 255, 255), width=6)
+        f = F(64)
+        while d.textlength(txt.upper(), font=f) > 720: f = F(f.size - 4)
+        d.text((540, y + 75), txt.upper(), font=f, fill=(255, 255, 255, 255), anchor="mm")
+    ctext(830, "OR", F(60))
+    ctext(1090, "Comment for Part 2", F(62), (255, 215, 0, 255))
+    im.save(f"{D}/card.png")
+    ids = [x["id"] for x in T["shots"]]
+    cs = next((x for x in T["shots"] if x["id"] == ch.get("shot")), T["shots"][-1])
+    CARD = (cs["start"], cs["start"] + cs["dur"] + 0.6)
 # ---------- sound design (made with math: no outside music)
 rng = np.random.default_rng(3)
 t = np.arange(n) / SR
@@ -126,12 +149,17 @@ with wave.open(f"{D}/sfx.wav", "wb") as wf:
     wf.writeframes((bed * 32767).astype(np.int16).tobytes())
 
 AF = "aformat=sample_rates=48000:channel_layouts=stereo"
+OV1 = OV2 = ""
+if CARD:
+    OV1 = f"[cv0];[cv0][3:v]overlay=0:0:enable='between(t,{CARD[0]:.2f},{CARD[1]:.2f})'"
+    OV2 = f"[cv0];[cv0][4:v]overlay=0:0:enable='between(t,{CARD[0]:.2f},{CARD[1]:.2f})'"
+
 if co is None:
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
-           "-filter_complex",
+           *(["-i", f"{D}/card.png"] if CARD else []), "-filter_complex",
            "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
            "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a];"
-           f"[0:v]scale=1080:1920:flags=lanczos,subtitles={D}/cap.ass:fontsdir=fonts[vv]",
+           f"[0:v]scale=1080:1920:flags=lanczos{OV1},subtitles={D}/cap.ass:fontsdir=fonts[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
            "-shortest", f"{D}/final.mp4"]
@@ -147,14 +175,14 @@ else:
     pdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                  f"{D}/picture.mp4"], capture_output=True, text=True).stdout.strip())
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
-           "-i", f"{D}/co.wav", "-filter_complex",
+           "-i", f"{D}/co.wav", *(["-i", f"{D}/card.png"] if CARD else []), "-filter_complex",
            "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
            f"[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,{AF},apad,atrim=0:{pdur:.3f}[ma];"
            f"[3:a]{AF}[ca];"
            "[0:v]split[p1][p2];"
            f"[p1]trim=start={co:.3f}:duration={CO_LEN},setpts=PTS-STARTPTS,scale=1188:2112:flags=lanczos,crop=1080:1920,"
            f"eq=contrast=1.12:saturation=0.85,fade=t=out:st={CO_LEN - 0.12:.2f}:d=0.12:color=white,setsar=1[cv];"
-           f"[p2]scale=1080:1920:flags=lanczos,subtitles={D}/cap.ass:fontsdir=fonts,fade=t=in:st=0:d=0.18:color=white,setsar=1[mv];"
+           f"[p2]scale=1080:1920:flags=lanczos{OV2},subtitles={D}/cap.ass:fontsdir=fonts,fade=t=in:st=0:d=0.18:color=white,setsar=1[mv];"
            "[cv][ca][mv][ma]concat=n=2:v=1:a=1[vv][a]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{D}/final.mp4"]
