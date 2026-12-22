@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-24-4",
+ "series": "night_shift",
+ "part": 8,
+ "title": "The Night Shift: Clocking Out 😨 (Part 8) #shorts",
+ "hook": "Forty kids took this job. I was going to be the first one to leave.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s8",
+ "keywords": [
+  "shift",
+  "manager",
+  "worker",
+  "list",
+  "cap",
+  "max",
+  "six",
+  "exit",
+  "run",
+  "part"
+ ],
+ "shots": [
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "The workers walked toward me. But they walked past me. Toward the manager.",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "floor",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": true
+   },
+   "light": "red",
+   "id": "s1"
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "text": "Forty names. Forty kids. They remembered.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "talk",
+     "at": "floor",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "on": "w",
+   "voice_role": "whisper",
+   "id": "s2"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "The worker with the yellow cap pushed me toward the door. Run, Max.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "point",
+     "at": "floor",
+     "face": "entrance",
+     "mood": "neutral"
+    },
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "floor",
+     "to": "entrance",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "I hit every switch in the control room. The factory went dark.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.3"
+   ],
+   "light": "dark",
+   "id": "s4"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "The camera monitors flickered. The clock read six oh one.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "door",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "ding@0.5"
+   ],
+   "on": "hero",
+   "light": "flicker",
+   "id": "s5"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow_actor",
+   "text": "The chains on the exit fell to the floor.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "far",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "on": "hero",
+   "light": "flicker",
+   "id": "s6"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "Behind me, forty workers stood in the hallway. They weren't smiling anymore. They were waving goodbye.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "mid",
+     "face": "camera",
+     "mood": "neutral"
+    },
+    {
+     "who": "guard",
+     "act": "stand",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "light": "normal",
+   "id": "s7"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "In the office, the list was blank. Every name was gone. Even mine.",
+   "actors": [],
+   "fx": [
+    "sting@0.3"
+   ],
+   "light": "dark",
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "Except one. A new one. The manager's.",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "boss",
+   "light": "red",
+   "id": "s9"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "I survived the night shift. Follow for a brand new story tomorrow.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "start",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "light": "normal",
+   "id": "s10"
+  }
+ ]
+}
