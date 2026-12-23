@@ -1,0 +1,198 @@
+{
+ "id": "wys-2026-12-25-2",
+ "title": "Hide and Seek at Uncle's Toy Factory… The Counting Never Stopped 😨 #shorts",
+ "hook": "My cousin was it. He counted to twenty. Then he kept counting.",
+ "cast": {
+  "hero": "girl",
+  "cousin": "boy",
+  "thing": "worker"
+ },
+ "choice": {
+  "a": "Answer him",
+  "b": "Stay hidden",
+  "shot": "s9"
+ },
+ "keywords": [
+  "hide",
+  "seek",
+  "cousin",
+  "factory",
+  "counting",
+  "belt",
+  "uncle",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "Christmas Eve at my uncle's toy factory. My cousin and I played hide and seek.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "mood": "happy",
+     "to": "crates"
+    },
+    {
+     "who": "cousin",
+     "act": "stand",
+     "at": "center",
+     "face": "camera"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "He covered his eyes and started counting. One, two, three.",
+   "actors": [
+    {
+     "who": "cousin",
+     "act": "stand",
+     "at": "center",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "id": "s2"
+  },
+  {
+   "set": "hall",
+   "cam": "belt",
+   "text": "I hid behind the crates. The belt was supposed to be switched off.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "peek",
+     "at": "crates",
+     "face": "center",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "rumble@0.4"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "He reached twenty. Then twenty one. Then forty. He never stopped counting.",
+   "actors": [
+    {
+     "who": "cousin",
+     "act": "stand",
+     "at": "center",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "text": "Then my phone lit up. My cousin was calling. From the car outside.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "crates",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.2"
+   ],
+   "on": "hero",
+   "id": "s5"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "text": "The workers at the belt all turned around at once.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "turn_head",
+     "at": "belt_3",
+     "face": "crates",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "crowd": true,
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "Ready or not, here I come, said the voice. It sounded almost like him.",
+   "actors": [
+    {
+     "who": "cousin",
+     "act": "walk",
+     "at": "center",
+     "mood": "happy",
+     "to": "crates"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "creature",
+   "id": "s7"
+  },
+  {
+   "set": "hall",
+   "cam": "close",
+   "text": "Found you? he asked. I held my breath.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "peek",
+     "at": "crates",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "whisper",
+   "light": "dark",
+   "id": "s8"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "What would you do? Answer him, or stay hidden? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "crates",
+     "face": "center",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
