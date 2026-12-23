@@ -10,9 +10,10 @@ ROLE_VOICES = {
     "whisper": {"voice": "en-US-JennyNeural", "rate": "-15%", "pitch": "-6Hz", "fx": "far"},
     "man": {"voice": "en-US-GuyNeural", "rate": "-5%", "pitch": "-6Hz", "fx": "far"},
     "child": {"voice": "en-US-AnaNeural", "rate": "-10%", "pitch": "-2Hz", "fx": "far"},
+    "mom": {"voice": "en-US-JennyNeural", "rate": "-4%", "pitch": "+0Hz", "fx": "far"},   # 24 Dec town stories
 }
 FX_KIND = {"knock": "knock", "buzz": "buzz", "sting": "sting", "slam": "slam", "heartbeat": "heartbeat",
-           "creak": "slide", "drone": "drone", "musicbox": "musicbox", "ding": "ding", "click": "click"}
+           "creak": "slide", "drone": "drone", "musicbox": "musicbox", "ding": "ding", "click": "click", "bgm": "bgm"}
 
 
 def load(name=None):
