@@ -286,7 +286,7 @@
    "actors": [
     {
      "who": "hero",
-     "at": "window",
+     "at": "center",
      "face": "camera",
      "mood": "scared"
     }
@@ -437,8 +437,7 @@
      "door_6",
      "door_7"
     ],
-    "face": "doors",
-    "act": "knock"
+    "face": "camera"
    },
    "fx": [
     "knock@0.2",
