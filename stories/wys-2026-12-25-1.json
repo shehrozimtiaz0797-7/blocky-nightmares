@@ -189,5 +189,9 @@
    "id": "s9"
   }
  ],
- "cold_open": "none"
+ "cold_open": "none",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz"
 }
