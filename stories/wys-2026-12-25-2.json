@@ -134,7 +134,9 @@
    "fx": [
     "sting@0.3"
    ],
-   "crowd": true,
+   "crowd": {
+    "heads": true
+   },
    "light": "red",
    "id": "s6"
   },
