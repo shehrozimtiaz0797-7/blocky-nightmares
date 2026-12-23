@@ -1,5 +1,16 @@
 name: Buffer TikTok channels (read-only list)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "'' = Blocky, wys = Would You Survive"
+        default: ''
+      mode:
+        description: list or status
+        default: list
+      args:
+        description: post ids for status
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -8,5 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python blocky/tiktok.py list
+          BUFFER_API_KEY: ${{ inputs.channel == 'wys' && secrets.WYS_BUFFER_API_KEY || secrets.BUFFER_API_KEY }}
+          CHANNEL: ${{ inputs.channel }}
+        run: python blocky/tiktok.py ${{ inputs.mode }} ${{ inputs.args }}
