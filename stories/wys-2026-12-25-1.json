@@ -1,0 +1,193 @@
+{
+ "id": "wys-2026-12-25-1",
+ "title": "The Coach Said Leave Before Six… One Locker Was Still Knocking 😨 #shorts",
+ "hook": "Swim practice ended. The coach said: be out of the locker room before six.",
+ "cast": {
+  "hero": "boy",
+  "coach": "man",
+  "thing": "shadow"
+ },
+ "choice": {
+  "a": "Open locker seven",
+  "b": "Run for the exit",
+  "shot": "s9"
+ },
+ "keywords": [
+  "locker",
+  "coach",
+  "six",
+  "knock",
+  "friend",
+  "text",
+  "exit",
+  "run",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Swim practice ended late. I was the last one still in the locker room.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "bench",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Be out before six, the coach said. After six, the lights don't come back on.",
+   "actors": [
+    {
+     "who": "coach",
+     "act": "talk",
+     "at": "entrance",
+     "face": "bench"
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "At five fifty nine, the tube light started to flicker.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "bench",
+     "face": "locker_7",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Then locker seven knocked. From the inside.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "middle",
+     "face": "locker_7",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "knock@0.5",
+    "knock@0.8"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "text": "Hey, it's Sam. Someone locked me in here. Please open it.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_7",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "locker": 7,
+   "voice_role": "child",
+   "id": "s5"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "But my phone buzzed. A text from Sam. Already home. Where are you?",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "middle",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.3"
+   ],
+   "on": "hero",
+   "id": "s6"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "The exit was at the end of the hall. The clock hit six.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "mood": "scared",
+     "to": "mid"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "dark",
+   "id": "s7"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "text": "Behind me, locker seven creaked open by itself.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "stand",
+     "at": "locker_7",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "creak@0.3",
+    "sting@0.6"
+   ],
+   "on": "thing",
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "What would you do? Open locker seven, or run for the exit? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "entrance",
+     "face": "locker_7",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
