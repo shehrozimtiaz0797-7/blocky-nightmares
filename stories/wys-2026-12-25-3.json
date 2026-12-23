@@ -1,0 +1,187 @@
+{
+ "id": "wys-2026-12-25-3",
+ "title": "Mom's Night Shift… The Cameras Showed Someone in Her Office 😨 #shorts",
+ "hook": "Mom works nights in the factory control room. I wasn't allowed to leave her chair.",
+ "cast": {
+  "hero": "boy",
+  "mom": "woman",
+  "thing": "shadow"
+ },
+ "choice": {
+  "a": "Go to the office",
+  "b": "Lock the door",
+  "shot": "s9"
+ },
+ "keywords": [
+  "mom",
+  "night",
+  "shift",
+  "camera",
+  "office",
+  "guard",
+  "door",
+  "lock",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "Mom works the night shift. Tonight I had to come with her.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "monitors",
+     "mood": "neutral"
+    },
+    {
+     "who": "mom",
+     "act": "stand",
+     "at": "corner",
+     "face": "monitors"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "I'll check the hall. Stay here. Don't open this door for anyone.",
+   "actors": [
+    {
+     "who": "mom",
+     "act": "talk",
+     "at": "door",
+     "face": "monitors"
+    }
+   ],
+   "fx": [],
+   "voice_role": "narrator",
+   "id": "s2"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "I watched her walk past camera nine. Then camera ten.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "monitors",
+     "face": "monitors",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "Then every corridor camera went dark. All except one.",
+   "actors": [],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "Camera twenty showed the manager's office. Someone was sitting in the chair.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s5"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "It slowly turned toward the camera. And waved at me.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.2",
+    "heartbeat"
+   ],
+   "on": "hero",
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "Then a knock. Mom's voice. Open up, sweetie, I forgot my key card.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "knock@0.5"
+   ],
+   "voice_role": "whisper",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "text": "But her key card was right there on the desk. Next to her phone.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "What would you do? Go to the office, or lock the door? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "corner",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
