@@ -49,6 +49,16 @@ if DATA.get("cold_open", "") != "none":
     if cid:
         sh = next(x for x in T["shots"] if x["id"] == cid)
         co = max(sh["start"], min(sh["start"] + sh["dur"] - CO_LEN, sh["start"] + sh["dur"] * 0.45))
+# ---------- 23 Dec: "Would You Survive?" must not look like a copy of Blocky Nightmares (YouTube held its reach back):
+# own colour grade, captions lower with a different highlight colour, and the channel name always on top.
+WYS = DATA.get("style") == "wys"
+GRADE = ""
+if WYS:
+    ass[:] = [l.replace("\\pos(540,1250)", "\\pos(540,1430)").replace("\\c&H00D7FF&", "\\c&H7CFF3A&") for l in ass]
+    tot = T.get("total") or (words[-1][1] + 2 if words else 60)
+    ass.append(f"Dialogue: 2,0:00:00.00,{ts(tot + 3)},E,,0,0,0,,{{\\pos(540,175)\\fs62\\c&H35D7FF&\\fad(300,0)}}WOULD YOU SURVIVE?")
+    GRADE = (",colorbalance=rs=0.06:gs=-0.01:bs=-0.07:rm=0.04:bm=-0.04:rh=0.03:bh=-0.05,"
+             "eq=saturation=1.22:contrast=1.05:gamma=1.04,vignette=angle=PI/5")
 if co is not None:
     ass.append("Dialogue: 1,0:00:00.00,0:00:01.60,E,,0,0,0,,{\\pos(540,300)\\fad(150,250)}EARLIER THAT NIGHT...")
 open(f"{D}/cap.ass", "w").write("\n".join(ass) + "\n")
@@ -163,7 +173,7 @@ if co is None:
            *(["-i", f"{D}/card.png"] if CARD else []), "-filter_complex",
            "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
            "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a];"
-           f"[0:v]scale=1080:1920:flags=lanczos{OV1},subtitles={D}/cap.ass:fontsdir=fonts[vv]",
+           f"[0:v]scale=1080:1920:flags=lanczos{GRADE}{OV1},subtitles={D}/cap.ass:fontsdir=fonts[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
            "-shortest", f"{D}/final.mp4"]
@@ -186,7 +196,7 @@ else:
            "[0:v]split[p1][p2];"
            f"[p1]trim=start={co:.3f}:duration={CO_LEN},setpts=PTS-STARTPTS,scale=1188:2112:flags=lanczos,crop=1080:1920,"
            f"eq=contrast=1.12:saturation=0.85,fade=t=out:st={CO_LEN - 0.12:.2f}:d=0.12:color=white,setsar=1[cv];"
-           f"[p2]scale=1080:1920:flags=lanczos{OV2},subtitles={D}/cap.ass:fontsdir=fonts,fade=t=in:st=0:d=0.18:color=white,setsar=1[mv];"
+           f"[p2]scale=1080:1920:flags=lanczos{GRADE}{OV2},subtitles={D}/cap.ass:fontsdir=fonts,fade=t=in:st=0:d=0.18:color=white,setsar=1[mv];"
            "[cv][ca][mv][ma]concat=n=2:v=1:a=1[vv][a]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{D}/final.mp4"]
