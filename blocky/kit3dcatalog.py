@@ -117,6 +117,9 @@ def validate(story):
             if a.get("mood", "neutral") not in MOODS:
                 a["mood"] = "neutral"
         cr = s.get("crowd")
+        if cr is True or (cr is not None and not isinstance(cr, dict)):
+            s["crowd"] = cr = {"heads": True} if cr else None  # 23 Dec: crowd: true crashed the 3D build
+            if cr is None: s.pop("crowd", None)
         if cr and st != "hall":
             P.append(f"shot {i + 1}: crowd (belt workers) only in the hall")
         if s.get("light", "normal") not in LIGHTS:
