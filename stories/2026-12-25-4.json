@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-25-4",
+ "title": "The Night Shift: The Locker Door Clicked Open 😨 (Part 2) #shorts",
+ "hook": "Never make a sound when the night workers stop smiling. I was trapped inside locker four.",
+ "cast": {
+  "hero": "boy",
+  "w": "worker"
+ },
+ "choice": {
+  "a": "Answer the intercom",
+  "b": "Break the vent",
+  "shot": "s10"
+ },
+ "keywords": [
+  "sound",
+  "workers",
+  "smiling",
+  "fingers",
+  "metal",
+  "lock",
+  "hallway",
+  "conveyor",
+  "monitors",
+  "shift",
+  "intercom",
+  "vent"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "text": "Never make a sound when the night workers stop smiling.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_4",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_4",
+     "face": "locker_4"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 4,
+   "text": "His pale fingers gripped the metal vents as he stared right into my eyes.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_4",
+     "face": "locker_4"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "light": "flicker",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Then the locker latch clicked open by itself.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "locker_4",
+     "face": "hero"
+    },
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_4",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "click@0.1",
+    "sting@0.4"
+   ],
+   "light": "dark",
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "I shoved past him and sprinted into the hallway.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "locker_4",
+     "to": "entrance",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "turn_head",
+     "at": "locker_4",
+     "face": "entrance"
+    }
+   ],
+   "fx": [
+    "slam@0.2"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "hall",
+   "cam": "belt",
+   "text": "Out by the conveyor belt, every smiling worker had completely vanished.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "entrance",
+     "to": "crates",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s5"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "I scrambled into the security control room and slammed the lock.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.3",
+    "click@0.6"
+   ],
+   "light": "normal",
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "text": "The monitors flared on. All twenty four screens showed the corridor.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "monitors",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.2",
+    "sting@0.5"
+   ],
+   "light": "red",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "The workers were pressed against my door, smiling wider than before.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "look_back",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "door",
+     "face": "monitors"
+    }
+   ],
+   "fx": [
+    "knock@0.4"
+   ],
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "on": "hero",
+   "text": "The intercom crackled: Max, your shift is just beginning.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "creature",
+   "fx": [
+    "buzz@0.1"
+   ],
+   "light": "red",
+   "id": "s9"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "text": "What would you do? Answer the intercom, or break the vent? Follow for part 3.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "corner",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "red",
+   "id": "s10"
+  }
+ ],
+ "cold_open": "s2",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "series": "night_shift",
+ "part": 2
+}

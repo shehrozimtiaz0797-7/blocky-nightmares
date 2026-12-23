@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-25-3",
+ "title": "The Night Shift: Don't Look at the Monitors 😨 (Part 2) #shorts",
+ "hook": "Rule number two of the night shift: never breathe when a smiling worker peers through the locker vents.",
+ "cast": {
+  "hero": "boy",
+  "w": "worker"
+ },
+ "keywords": [
+  "shift",
+  "smiling",
+  "worker",
+  "vents",
+  "corridor",
+  "door",
+  "monitors",
+  "screen",
+  "glass"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "Rule number two of the night shift: never breathe when a smiling worker peers through the locker vents.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "His yellow cap pressed against the steel. His smile didn't move.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "light": "flicker",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "Then heavy boots dragged across the floor. He was walking away toward the hall.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "walk",
+     "at": "locker_3",
+     "to": "entrance",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "I shoved the locker door open and dashed into the dark corridor.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "locker_3",
+     "to": "entrance",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.1"
+   ],
+   "light": "dark",
+   "id": "s4"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "text": "The emergency lights pulsed red. The rule book said the security office was safe.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "mid",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "red",
+   "id": "s5"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "I reached the heavy steel door of the control room and threw the deadbolt shut.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "end",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "text": "Twenty-four monitors glowed in the dark. Every single screen showed an empty hallway.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "monitors",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "Then camera four flickered on. All eight smiling workers were standing right outside my door.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "monitors",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.2",
+    "sting@0.5"
+   ],
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "on": "hero",
+   "text": "A soft tap echoed behind me. Not on the door. On the monitor glass. Follow for part 3.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.2"
+   ],
+   "light": "red",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "s8",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "series": "night_shift",
+ "part": 2
+}

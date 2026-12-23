@@ -1,0 +1,213 @@
+{
+ "id": "2026-12-25-1",
+ "title": "The Night Shift: They Found My Locker 😨 (Part 2) #shorts",
+ "hook": "You broke the first rule of the night shift. Now the workers know where you hide.",
+ "cast": {
+  "hero": "boy",
+  "w": "worker"
+ },
+ "choice": {
+  "a": "Run for the exit",
+  "b": "Hide behind the desk",
+  "shot": "s9"
+ },
+ "keywords": [
+  "locker",
+  "slits",
+  "workers",
+  "corridor",
+  "control",
+  "monitors",
+  "radio",
+  "flashlight",
+  "shadows"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "Through the locker slits, I saw them. The smiling workers were gathered in front of me.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "Their heads tilted at sharp angles, stiff grins frozen under the buzzing tube light.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "turn_head",
+     "at": "middle",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "light": "flicker",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "A pale hand reached forward. Cold fingers tapped against the thin metal grating.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "point",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "knock@0.4",
+    "creak@0.8"
+   ],
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "text": "I kicked the locker door open and sprinted down the corridor toward the control room.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "mid",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.1",
+    "heartbeat"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "Rule two echoed in my mind: never let them corner you in the dark.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "end",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s5"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "I slammed the control room door shut and locked both heavy deadbolts.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.2",
+    "click@0.6"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "text": "Dozens of camera monitors glowed red. Every single hallway on screen was empty.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.3"
+   ],
+   "light": "red",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "Then the radio on the desk hissed: Max, don't look behind the chair.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.2"
+   ],
+   "voice_role": "whisper",
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "on": "hero",
+   "text": "I aimed my flashlight into the shadows. A yellow cap slowly emerged. Follow for part 3.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "corner",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "light": "red",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "s3",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "series": "night_shift",
+ "part": 2
+}

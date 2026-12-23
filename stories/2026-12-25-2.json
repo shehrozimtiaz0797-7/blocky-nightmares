@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-25-2",
+ "title": "The Night Shift: They Found My Locker 😨 (Part 2) #shorts",
+ "hook": "The smiling workers were outside my locker. Through the metal slits, eight pale faces stared straight at me.",
+ "cast": {
+  "hero": "boy",
+  "w": "worker",
+  "shadow": "shadow"
+ },
+ "choice": {
+  "a": "Climb into the vent",
+  "b": "Run back out",
+  "shot": "s9"
+ },
+ "keywords": [
+  "locker",
+  "metal",
+  "slits",
+  "faces",
+  "intercom",
+  "monitors",
+  "corridor",
+  "worker",
+  "vent"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "The smiling workers were outside my locker. Through the metal slits, eight pale faces stared straight at me.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "text": "Nobody moved. Nobody blinked. They just stood pressed against the cold metal.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_3",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "locker": 3,
+   "text": "Then the factory intercom clicked on. Max, whispered the manager's voice. Check the monitors in control.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "click@0.2"
+   ],
+   "light": "flicker",
+   "voice_role": "whisper",
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "text": "Suddenly, the locker door rattled violently. Someone was twisting the handle from outside.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "point",
+     "at": "locker_3",
+     "face": "locker_3",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "sting@0.4"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "text": "I kicked the door open and dashed into the dark corridor.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "mid",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "fx": [
+    "slam@0.1"
+   ],
+   "light": "flicker",
+   "id": "s5"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "Behind me, every worker stepped in unison, fast and completely silent.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "walk",
+     "at": "start",
+     "to": "mid",
+     "mood": "happy",
+     "face": "camera"
+    }
+   ],
+   "fx": [
+    "rumble@0.3"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "text": "I reached the control room and slammed the heavy door shut.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "mood": "scared",
+     "face": "monitors"
+    }
+   ],
+   "fx": [
+    "slam@0.2",
+    "heartbeat"
+   ],
+   "light": "red",
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "text": "On camera four, I saw the room. But someone was already sitting in the chair.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "mood": "scared",
+     "face": "monitors"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "text": "It pointed up toward the dark vent above me. Climb inside, or fight? Follow for part 3.",
+   "actors": [
+    {
+     "who": "shadow",
+     "act": "point",
+     "at": "corner",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "red",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "s4",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "series": "night_shift",
+ "part": 2
+}
