@@ -56,6 +56,26 @@ def main():
             print(c.get("service"), "|", c.get("name"), "|", c.get("id"))
         print("blocky tiktok:", (blocky(chs) or {}).get("name"))
         return
+    if mode == "status":   # read-only: what happened to scheduled posts (23 Dec: owner asked why WYS TikTok was not posted)
+        tt = blocky(chs)
+        print("channel:", (tt or {}).get("name"), (tt or {}).get("id"))
+        fields = "id status dueAt sentAt text error { message } "
+        for pid in sys.argv[2:]:
+            for sh in ["query { post(input: { id: %s }) { " + fields + "} }", "query { post(id: %s) { " + fields + "} }",
+                       "query { post(input: { id: %s }) { id status dueAt } }"]:
+                try:
+                    print("post", pid, json.dumps(gql(sh % q(pid)))[:600]); break
+                except Exception as e:
+                    print("try failed:", str(e)[:300])
+        orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
+        for o in orgs:
+            for sh in ["query { posts(input: { organizationId: %s, filter: { channelIds: [%s] } }, first: 20) { edges { node { " + fields + "} } } }",
+                       "query { posts(input: { organizationId: %s, filter: { channelIds: [%s] } }) { edges { node { id status dueAt } } } }"]:
+                try:
+                    print("posts", json.dumps(gql(sh % (q(o["id"]), q((tt or {}).get("id", ""))))) [:3000]); break
+                except Exception as e:
+                    print("try failed:", str(e)[:300])
+        return
     if mode == "delete":   # owner asked (22 Dec) to remove the old stickman posts; only posts on the Blocky TikTok channel
         pid = sys.argv[2]
         tt = blocky(chs)
