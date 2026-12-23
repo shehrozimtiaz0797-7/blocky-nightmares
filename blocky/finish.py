@@ -30,11 +30,13 @@ ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920"
        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 KEY = getattr(story, "KEYWORDS", {"b7", "down", "neighbors", "still", "me", "smiled", "five", "new", "button", "turned", "two"})
 words = [w for s in T["shots"] for w in s["words"]]
+TOWN = (getattr(story, "DATA", None) or {}).get("style") == "town"   # 24 Dec: town stories keep the word's own case
 for i, (a, b, w) in enumerate(words):
     end = words[i + 1][0] if i + 1 < len(words) and words[i + 1][0] - a < 1.2 else b + 0.25
     clean = w.strip(".,!?").lower()
     colr = "\\c&H00D7FF&" if clean in KEY else ""
-    txt = "{\\pos(540,1250)\\fscx80\\fscy80\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)" + colr + "}" + clean
+    shown = w.strip(".,!?\"'“”‘’…") if TOWN else clean
+    txt = "{\\pos(540,1250)\\fscx80\\fscy80\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)" + colr + "}" + shown
     ass.append(f"Dialogue: 0,{ts(a)},{ts(end)},W,,0,0,0,,{txt}")
 # ---------- cold open (22 Dec): the scariest moment first, then the story from the start
 DATA = getattr(story, "DATA", None) or {}
@@ -143,6 +145,17 @@ def ev(kind, st):
     elif kind == "slam":
         L = int(0.8 * SR); tt = np.arange(L) / SR
         add(i0, 0.5 * (np.sin(2 * np.pi * 60 * tt) * np.exp(-tt * 9) + 0.4 * rng.standard_normal(L) * np.exp(-tt * 40)))
+    elif kind == "bgm":   # 24 Dec town stories: a quiet minor-key piano arpeggio under the whole story (made with math)
+        chords = [(220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (146.8, 174.6, 220.0), (164.8, 207.7, 246.9)]
+        beat, k = 0.42, 0
+        tt0 = st
+        while tt0 < total - 0.5:
+            ch = chords[(k // 8) % 4]
+            f0 = ch[[0, 1, 2, 1, 0, 2, 1, 2][k % 8]] * (2 if k % 8 in (5, 7) else 1)
+            L = int(1.6 * SR); tt = np.arange(L) / SR
+            tone = (np.sin(2 * np.pi * f0 * tt) + 0.35 * np.sin(2 * np.pi * 2 * f0 * tt) + 0.12 * np.sin(2 * np.pi * 3 * f0 * tt)) * np.exp(-tt * 2.6)
+            add(int(tt0 * SR), 0.03 * tone * min(1.0, (tt0 - st) / 3 + 0.2))
+            tt0 += beat; k += 1
     elif kind == "heartbeat":
         for k in range(8):
             for d, a in ((0.0, 1.0), (0.22, 0.7)):
