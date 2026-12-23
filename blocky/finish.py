@@ -61,6 +61,8 @@ if WYS:
     ass.append(f"Dialogue: 2,0:00:00.00,{ts(tot + 3)},E,,0,0,0,,{{\\pos(540,175)\\fs62\\c&H35D7FF&\\fad(300,0)}}WOULD YOU SURVIVE?")
     GRADE = (",colorbalance=rs=0.06:gs=-0.01:bs=-0.07:rm=0.04:bm=-0.04:rh=0.03:bh=-0.05,"
              "eq=saturation=1.22:contrast=1.05:gamma=1.04,vignette=angle=PI/5")
+if TOWN:   # 24 Dec town stories: brighter, punchier colour like the blocky-town videos
+    GRADE = ",eq=saturation=1.28:contrast=1.06:gamma=1.03"
 if co is not None:
     ass.append("Dialogue: 1,0:00:00.00,0:00:01.60,E,,0,0,0,,{\\pos(540,300)\\fad(150,250)}EARLIER THAT NIGHT...")
 open(f"{D}/cap.ass", "w").write("\n".join(ass) + "\n")
