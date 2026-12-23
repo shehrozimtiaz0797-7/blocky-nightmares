@@ -405,6 +405,7 @@ HOUSE_COLS = [(0.85, 0.8, 0.66), (0.62, 0.72, 0.8), (0.82, 0.62, 0.55), (0.7, 0.
               (0.7, 0.62, 0.78), (0.86, 0.74, 0.5)]
 ROOF_COLS = [(0.3, 0.2, 0.18), (0.22, 0.24, 0.3), (0.35, 0.18, 0.15), (0.25, 0.25, 0.26)]
 DOORS = {}
+PORCH_L = []
 for k, yy in enumerate(K3.HOUSE_Y):
     for sg in (1, -1):
         cx = SX + sg * 13
@@ -414,9 +415,8 @@ for k, yy in enumerate(K3.HOUSE_Y):
         prism("st_roof", 9.2, 11.0, 2.8, (cx, yy, 5.6), ROOF_COLS[(k + (sg > 0)) % len(ROOF_COLS)], kind="rough")
         box("st_trim", (8.2, 10.2, 0.18), (cx, yy, 5.62), WHITE)
         box("st_porch", (1.9, 3.4, 0.12), (xf - sg * 0.95, yy + 0.8, 0.06), (0.5, 0.36, 0.24))
-        for py in (yy - 0.75, yy + 2.35):
-            box("st_post", (0.14, 0.14, 2.6), (xf - sg * 1.75, py, 1.3), WHITE)
-        box("st_awn", (2.0, 3.6, 0.12), (xf - sg * 0.95, yy + 0.8, 2.65), ROOF_COLS[k % len(ROOF_COLS)])
+        box("st_plamp", (0.12, 0.22, 0.3), (xf - sg * 0.08, yy - 0.2, 2.5), (1, 0.86, 0.6)).data.materials[0] = LAMP_MAT
+        PORCH_L.append(light("st_pl", "POINT", (xf - sg * 0.9, yy + 0.4, 2.6), 0, (1, 0.8, 0.55), 0.25))
         d = box("st_door", (0.1, 1.15, 2.25), (xf - sg * 0.04, yy + 0.8, 1.24), random.choice([(0.55, 0.12, 0.1), (0.2, 0.3, 0.45), (0.35, 0.24, 0.14)]))
         box("st_knob", (0.06, 0.08, 0.08), (xf - sg * 0.1, yy + 1.2, 1.2), (0.85, 0.7, 0.3), kind="metal")
         DOORS[(sg, yy)] = d
@@ -447,11 +447,17 @@ for (pz, py, tilt) in ((2.05, PY, 0.03), (1.4, PY - 0.08, -0.06), (2.6, PY + 0.0
     pv = empty("st_poster", (PX - 0.17, py, pz))
     pv.rotation_euler = (tilt, 0, 0)
     box("st_paper", (0.02, 0.52, 0.66), (0, 0, 0), (0.95, 0.94, 0.88), pv)
-    text("st_ptxt", "MISSING", (-0.02, 0, 0.24), (math.radians(90), 0, math.radians(90)), 0.1, (0.1, 0.1, 0.1), pv)
+    text("st_ptxt", "MISSING", (-0.02, 0, 0.24), (math.radians(90), 0, math.radians(-90)), 0.1, (0.1, 0.1, 0.1), pv)
     box("st_pface", (0.02, 0.26, 0.24), (-0.012, 0, 0.02), (0.55, 0.6, 0.75), pv)
-    text("st_ptxt2", "LAST SEEN AT 9 PM", (-0.02, 0, -0.22), (math.radians(90), 0, math.radians(90)), 0.045, (0.1, 0.1, 0.1), pv)
+    text("st_ptxt2", "LAST SEEN AT 9 PM", (-0.02, 0, -0.22), (math.radians(90), 0, math.radians(-90)), 0.045, (0.1, 0.1, 0.1), pv)
 for k in range(3):
     box("st_wire", (0.03, 160, 0.03), (PX, 0, 6.6 - k * 0.25), (0.08, 0.08, 0.08))
+SCRATCH = []
+for k_ in range(4):
+    sc_ = box("st_scratch", (0.03, 0.05, 1.1), (SX + 8.94, 0.45 + k_ * 0.2, 1.25), (0.08, 0.05, 0.04))
+    sc_.rotation_euler = (0.25 - k_ * 0.05, 0, 0)
+    show(sc_, 1, False)
+    SCRATCH.append(sc_)
 moon = ico("moon", 4.0, (SX - 40, 140, 45), (0.95, 0.95, 1.0), sub=2, emit=6.0)
 
 # ---- school hallway (x = SC)
@@ -478,8 +484,8 @@ for k, yy in enumerate(range(0, -30, -4)):
         light("sc_l", "AREA", (SC, yy - 2, SCH - 0.1), 260, (1, 0.97, 0.9), 2.2)
 for (bx, bc) in ((-1.6, (0.75, 0.15, 0.15)), (1.6, (0.15, 0.3, 0.65))):
     box("sc_banner", (1.1, 0.05, 1.5), (SC + bx, -30.9, 2.2), bc)
-    text("sc_btxt", "PINECREST", (SC + bx, -30.85, 2.45), (math.radians(90), 0, 0), 0.17, (1, 1, 1))
-    text("sc_btxt2", "HAWKS", (SC + bx, -30.85, 2.1), (math.radians(90), 0, 0), 0.22, (1, 0.85, 0.2))
+    text("sc_btxt", "PINECREST", (SC + bx, -30.85, 2.45), (math.radians(90), 0, math.radians(180)), 0.17, (1, 1, 1))
+    text("sc_btxt2", "HAWKS", (SC + bx, -30.85, 2.1), (math.radians(90), 0, math.radians(180)), 0.22, (1, 0.85, 0.2))
 box("sc_trophy", (1.6, 0.4, 1.8), (SC, -30.75, 0.9), (0.35, 0.25, 0.15))
 for tx in (-0.5, 0, 0.5):
     box("sc_cup", (0.18, 0.18, 0.35), (SC + tx, -30.6, 1.5), (0.95, 0.75, 0.2), kind="metal")
@@ -496,7 +502,7 @@ for cx in (-6, -3.6, -1.2, 1.2, 3.6, 6):
     box("th_col", (0.7, 0.7, 6.0), (TH + cx, -8.3, 4.0), WHITE, bevel=0.06)
     box("th_cap", (0.95, 0.95, 0.25), (TH + cx, -8.3, 7.1), WHITE)
 box("th_slab", (14.5, 2.6, 0.6), (TH, -8.4, 7.5), WHITE)
-text("th_name", "PINECREST TOWN HALL", (TH, -7.08, 7.5), (math.radians(90), 0, 0), 0.42, (0.25, 0.2, 0.15))
+text("th_name", "PINECREST TOWN HALL", (TH, -7.08, 7.5), (math.radians(90), 0, math.radians(180)), 0.42, (0.25, 0.2, 0.15))
 prism("th_ped", 14.5, 2.6, 2.4, (TH, -8.4, 7.8), WHITE, along="y")
 pv = empty("th_clockp", (TH, -7.05, 8.75))
 box("th_clock", (1.1, 0.06, 1.1), (0, 0, 0), (0.95, 0.93, 0.85), pv, bevel=0.2)
@@ -542,9 +548,9 @@ for dy in (0.7, 2.1):
     box("br_dleg", (0.08, 0.08, 0.8), (BR + 2.35, dy, 0.4), (0.3, 0.2, 0.12))
     box("br_dleg", (0.08, 0.08, 0.8), (BR + 1.65, dy, 0.4), (0.3, 0.2, 0.12))
 box("br_clock", (0.42, 0.14, 0.2), (BR + 2.0, 1.55, 0.94), (0.05, 0.05, 0.06), bevel=0.02)
-CLK = [text("br_c859", "8:59", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, math.radians(180)), 0.12, (1, 0.15, 0.1), emit=8),
-       text("br_c900", "9:00", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, math.radians(180)), 0.12, (1, 0.15, 0.1), emit=8),
-       text("br_c1200", "12:00", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, math.radians(180)), 0.11, (1, 0.15, 0.1), emit=8)]
+CLK = [text("br_c859", "8:59", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, 0), 0.12, (1, 0.15, 0.1), emit=8),
+       text("br_c900", "9:00", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, 0), 0.12, (1, 0.15, 0.1), emit=8),
+       text("br_c1200", "12:00", (BR + 2.0, 1.475, 0.94), (math.radians(90), 0, 0), 0.11, (1, 0.15, 0.1), emit=8)]
 for i, c_ in enumerate(CLK):
     show(c_, 1, i == 0)
 box("br_dlamp", (0.2, 0.2, 0.32), (BR + 2.15, 2.0, 1.0), (1, 0.85, 0.55), emit=3)
@@ -579,7 +585,7 @@ OLD = box("gy_old", (1.5, 0.32, 1.8), (GY, -5.0, 0.9), (0.68, 0.67, 0.64), bevel
 box("gy_oldbase", (1.8, 0.5, 0.2), (GY, -5.0, 0.1), (0.5, 0.5, 0.5))
 for (t_, z_, s_) in (("WHOEVER OPENS", 1.48, 0.12), ("THE DOOR", 1.3, 0.12), ("TAKES ITS PLACE", 1.12, 0.11),
                      ("E. CROWE", 0.8, 0.16), ("1931 - 1976", 0.58, 0.12)):
-    text("gy_txt", t_, (GY, -4.82, z_), (math.radians(90), 0, 0), s_, (0.15, 0.14, 0.13))
+    text("gy_txt", t_, (GY, -4.82, z_), (math.radians(90), 0, math.radians(180)), s_, (0.15, 0.14, 0.13))
 for (tx, ty) in ((-7, 8), (8, -4), (-9, -9), (6, 8.5)):
     box("gy_dtrunk", (0.35, 0.35, 4.5), (GY + tx, ty, 2.25), (0.18, 0.13, 0.1), kind="rough")
     for k in range(4):
@@ -694,9 +700,9 @@ def cam_keys(s, st, cl0, lk0, cl1, lk1, lens):
     cam(s["id"], lens, [(0.0, tuple(cl0), tuple(lk0)), (1.0, tuple(cl1), tuple(lk1))])
 
 
-LENS = {"wide": 22, "doors": 24, "grave": 42, "name": 46, "clock": 48, "pole": 36, "porch_high": 26, "front": 24}
+LENS = {"wide": 22, "doors": 24, "grave": 42, "name": 38, "clock": 48, "pole": 36, "porch_high": 26, "front": 24}
 TIME_LOOK = {   # sky colour, sky strength, sun energy, sun colour, window glow, lamps
-    "day": ((0.42, 0.64, 0.95), 1.0, 3.2, (1, 0.95, 0.88), 0.4, 0),
+    "day": ((0.22, 0.48, 0.95), 0.75, 4.2, (1, 0.94, 0.84), 0.4, 0),
     "dusk": ((0.85, 0.48, 0.35), 0.7, 1.4, (1, 0.6, 0.38), 2.5, 220),
     "night": ((0.012, 0.02, 0.055), 1.0, 0.22, (0.55, 0.65, 1.0), 4.0, 380),
 }
@@ -718,6 +724,8 @@ def set_time(f, tm):
     sp.default_value = (*[min(1, v * (1.0 if tm != "night" else 3)) for v in sky], 1); sp.keyframe_insert("default_value", frame=f)
     for l in LAMPS:
         l.data.energy = lp; l.data.keyframe_insert("energy", frame=f)
+    for l in PORCH_L:
+        l.data.energy = lp * 0.35; l.data.keyframe_insert("energy", frame=f)
     for l, dv, nv in ((BR_L, 160, 45), (BR_DL, 15, 55)):
         l.data.energy = dv if tm == "day" else nv; l.data.keyframe_insert("energy", frame=f)
     moon.hide_render = gmoon.hide_render = tm != "night"
@@ -756,7 +764,10 @@ for si, s in enumerate(STORYJ["shots"]):
     used = set()
     pos = {}
     cam_def = K3.SETS[st]["cams"].get(s.get("cam"))
-    cam_loc0 = O(st, cam_def[0][0]) if cam_def else None
+    cam_loc0 = O(st, (cam_def or next(iter(K3.SETS[st]["cams"].values())))[0][0])
+    if s.get("scratches"):
+        for sc_ in SCRATCH:
+            show(sc_, f0, True)
     for a in s.get("actors", []):
         who = a["who"]
         if who not in ACTORS:
@@ -790,9 +801,10 @@ for si, s in enumerate(STORYJ["shots"]):
         p0, p1, rot = pos[s["on"]]
         fwd = Vector((math.sin(rot), -math.cos(rot), 0))
         if cm == "close":
-            hp = p1 + Vector((0, 0, 2.35))
-            side = Vector((math.cos(rot), math.sin(rot), 0)) * 0.3
-            cam_keys(s, st, hp + fwd * 3.0 + side + Vector((0, 0, 0.12)), hp, hp + fwd * 2.2 + side * 0.8 + Vector((0, 0, 0.08)), hp + Vector((0, 0, 0.04)), 40)
+            hp = p1 + Vector((0, 0, 2.3))
+            side = Vector((math.cos(rot), math.sin(rot), 0)) * 0.22
+            cam_keys(s, st, hp + fwd * 2.3 + side + Vector((0, 0, 0.1)), hp - Vector((0, 0, 0.12)),
+                     hp + fwd * 1.85 + side * 0.8 + Vector((0, 0, 0.08)), hp - Vector((0, 0, 0.1)), 38)
         else:
             cam_keys(s, st, p0 - fwd * 4.0 + Vector((0.6, 0, 2.6)), p0 + fwd * 5 + Vector((0, 0, 1.6)),
                      p1 - fwd * 4.0 + Vector((0.6, 0, 2.6)), p1 + fwd * 5 + Vector((0, 0, 1.6)), 28)
