@@ -348,12 +348,13 @@
      "mood": "scared"
     }
    ],
-   "text": "In the morning, Mom was home. But on the outside of our door were long, deep scratch marks."
+   "text": "In the morning, Mom was home. But on the outside of our door were long, deep scratch marks.",
+   "scratches": true
   },
   {
    "set": "graveyard",
    "time": "dusk",
-   "cam": "path",
+   "cam": "wide",
    "actors": [
     {
      "who": "lily",
@@ -408,7 +409,7 @@
   {
    "set": "townhall",
    "time": "night",
-   "cam": "front",
+   "cam": "steps",
    "actors": [
     {
      "who": "mayor",
