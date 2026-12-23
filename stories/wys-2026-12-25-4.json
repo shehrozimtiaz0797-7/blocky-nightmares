@@ -1,0 +1,190 @@
+{
+ "id": "wys-2026-12-25-4",
+ "title": "The Factory Tour Ended… But the Exit Kept Moving Away 😨 #shorts",
+ "hook": "Our class tour ended at five. I went back for my bag.",
+ "cast": {
+  "hero": "girl",
+  "guide": "old_man",
+  "thing": "shadow"
+ },
+ "choice": {
+  "a": "Run to the exit",
+  "b": "Follow the guide",
+  "shot": "s9"
+ },
+ "keywords": [
+  "tour",
+  "class",
+  "bag",
+  "exit",
+  "guide",
+  "corridor",
+  "run",
+  "follow",
+  "comment"
+ ],
+ "shots": [
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "Our class toured a toy factory. I left my bag by the belt.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "entrance",
+     "mood": "neutral",
+     "to": "belt_2"
+    }
+   ],
+   "fx": [],
+   "id": "s1"
+  },
+  {
+   "set": "hall",
+   "cam": "floor",
+   "text": "The old guide said: hurry. The corridor gets longer after five.",
+   "actors": [
+    {
+     "who": "guide",
+     "act": "talk",
+     "at": "center",
+     "face": "belt_2"
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "text": "I grabbed my bag and ran toward the red exit sign.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "mood": "scared",
+     "to": "mid"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "But the exit sign looked farther away than before.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "mid",
+     "face": "end",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "light": "flicker",
+   "id": "s4"
+  },
+  {
+   "set": "corridor",
+   "cam": "low",
+   "text": "I ran for a whole minute. I passed the same locker three times.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "mood": "scared",
+     "to": "far"
+    }
+   ],
+   "fx": [
+    "buzz@0.3"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "Then the guide appeared behind me. Smiling.",
+   "actors": [
+    {
+     "who": "guide",
+     "act": "stand",
+     "at": "start",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.2"
+   ],
+   "light": "red",
+   "id": "s6"
+  },
+  {
+   "set": "corridor",
+   "cam": "close",
+   "text": "This way, he said. I know a shortcut. Take my hand.",
+   "actors": [
+    {
+     "who": "guide",
+     "act": "talk",
+     "at": "start",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "on": "guide",
+   "voice_role": "creature",
+   "id": "s7"
+  },
+  {
+   "set": "corridor",
+   "cam": "close",
+   "text": "But my teacher's text said: the guide went home at four.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "far",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.2"
+   ],
+   "on": "hero",
+   "light": "dark",
+   "id": "s8"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "What would you do? Run to the exit, or follow the guide? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "far",
+     "face": "end",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "light": "dark",
+   "id": "s9"
+  }
+ ],
+ "cold_open": "none"
+}
