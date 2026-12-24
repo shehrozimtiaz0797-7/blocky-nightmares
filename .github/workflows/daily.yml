@@ -1,4 +1,4 @@
-name: Daily - 4 stories for tomorrow (3D blocky kit; write if missing, render, schedule)
+name: Daily - Blocky stories for tomorrow (town style from 27 Dec; write if missing, render, schedule)
 on:
   schedule:
     - cron: "30 14 * * *"   # 22:30 Malaysia, renders tomorrow's 4 videos
@@ -41,6 +41,11 @@ jobs:
           cat plan.txt 2>/dev/null || true
           while read id t; do
             d=${id%-*}
-            gh workflow run render.yml -f mode=full -f scene=kit3d_build.py -f story="stories/$id.json" -f upload=true -f publish_at="${d}T${t}:00Z" -f parallel=4
+            # 25 Dec: owner approved the 2-3 min TOWN style (town_build.py, 32 parts); old Night Shift stories stay kit3d
+            if python3 -c "import json,sys; sys.exit(0 if json.load(open('stories/$id.json')).get('style')=='town' else 1)"; then
+              gh workflow run render.yml -f mode=full -f scene=town_build.py -f story="stories/$id.json" -f upload=true -f publish_at="${d}T${t}:00Z" -f parallel=8 -f nparts=32
+            else
+              gh workflow run render.yml -f mode=full -f scene=kit3d_build.py -f story="stories/$id.json" -f upload=true -f publish_at="${d}T${t}:00Z" -f parallel=4
+            fi
             sleep 20
           done < <(cat plan.txt 2>/dev/null)
