@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-26-3",
+ "series": "night_shift",
+ "part": 15,
+ "title": "The Night Shift: Locker Eight 😨 (Part 15) #shorts",
+ "hook": "Inside locker eight, two white eyes open. The first worker knows how to stop the factory. 😨",
+ "cast": {
+  "hero": "boy",
+  "guard": "guard",
+  "first": "shadow",
+  "w": "worker"
+ },
+ "cold_open": "s4",
+ "keywords": [
+  "locker",
+  "guard",
+  "name",
+  "eyes",
+  "factory",
+  "list",
+  "machine",
+  "forever",
+  "workers",
+  "belt",
+  "office"
+ ],
+ "shots": [
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "peek",
+     "at": "locker_8",
+     "face": "locker_8",
+     "mood": "happy"
+    }
+   ],
+   "text": "Max, you're stuck in locker 8, and you lose your name if the guard opens it. But who pulled you in?",
+   "locker": 8,
+   "light": "dark",
+   "fx": [
+    "heartbeat@0.1"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "turn_head",
+     "at": "locker_8",
+     "face": "locker_8",
+     "mood": "happy"
+    }
+   ],
+   "text": "Through the vents, his smile pressed against the metal. I stopped breathing.",
+   "locker": 8,
+   "fx": [
+    "creak@0.3"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "walk",
+     "at": "locker_8",
+     "to": "entrance"
+    }
+   ],
+   "text": "Then the shift bell rang. And he walked away.",
+   "fx": [
+    "ding@0.1"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "first",
+     "act": "stand",
+     "at": "locker_8",
+     "face": "camera"
+    }
+   ],
+   "text": "In the dark beside me, two white eyes opened.",
+   "on": "first",
+   "light": "dark",
+   "fx": [
+    "sting@0.2"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "first",
+     "act": "talk",
+     "at": "locker_8",
+     "face": "camera"
+    }
+   ],
+   "text": "I built this factory, it said. I was the first name on the list.",
+   "on": "first",
+   "voice_role": "creature",
+   "light": "dark",
+   "fx": [
+    "drone@0.1"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "lockers",
+   "cam": "bench",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "bench",
+     "face": "middle",
+     "mood": "scared"
+    },
+    {
+     "who": "first",
+     "act": "stand",
+     "at": "middle",
+     "face": "bench"
+    }
+   ],
+   "text": "Every name keeps the machine running. Every night. Forever.",
+   "light": "flicker",
+   "fx": [
+    "musicbox@0.2"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "talk",
+     "at": "bench",
+     "face": "middle",
+     "mood": "scared"
+    }
+   ],
+   "text": "Then how do I stop it?",
+   "on": "hero",
+   "id": "s7",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "first",
+     "act": "point",
+     "at": "middle",
+     "face": "entrance"
+    }
+   ],
+   "text": "The list takes whatever is written on it. Write the factory's name. Not yours.",
+   "on": "first",
+   "voice_role": "creature",
+   "id": "s8",
+   "fx": []
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "w",
+     "act": "turn_head",
+     "at": "belt_3",
+     "face": "entrance"
+    }
+   ],
+   "text": "Out on the floor, the belt stopped. Forty workers turned toward the lockers.",
+   "crowd": {
+    "heads": true
+   },
+   "light": "red",
+   "fx": [
+    "rumble@0.1"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "bench",
+     "to": "entrance",
+     "mood": "scared"
+    }
+   ],
+   "text": "I ran for the office. Its light was already on. The other Max was at my desk. Follow for part 16.",
+   "fx": [
+    "heartbeat@0.3"
+   ],
+   "id": "s10"
+  }
+ ]
+}
