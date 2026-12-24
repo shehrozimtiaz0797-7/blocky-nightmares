@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-26-2",
+ "series": "night_shift",
+ "part": 14,
+ "title": "The Night Shift: The Other Max 😨 (Part 14) #shorts",
+ "hook": "A copy of Max is about to take his name. A message on the exit says: find the first worker in locker eight. 😨",
+ "cast": {
+  "hero": "boy",
+  "guard": "guard"
+ },
+ "cold_open": "s10",
+ "keywords": [
+  "copy",
+  "bed",
+  "name",
+  "exit",
+  "chains",
+  "locker",
+  "eight",
+  "knocked",
+  "whisper",
+  "guard",
+  "hand"
+ ],
+ "shots": [
+  {
+   "set": "control",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Max, a copy of you sleeps in your bed. You have 50 minutes before he takes your name. How?",
+   "on": "hero",
+   "light": "red",
+   "fx": [
+    "heartbeat@0.2"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "mid",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "text": "I ran for the exit. Maybe the chains were gone again.",
+   "light": "flicker",
+   "fx": [
+    "buzz@0.2"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "end",
+     "mood": "scared"
+    }
+   ],
+   "text": "They weren't. But someone had painted words on the door in yellow.",
+   "fx": [
+    "rumble@0.3"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "corridor",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "end",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Find the first worker. Locker eight.",
+   "on": "hero",
+   "voice_role": "whisper",
+   "fx": [
+    "sting@0.3"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "entrance",
+     "to": "locker_8"
+    }
+   ],
+   "text": "Locker eight had never opened. Not in thirteen nights.",
+   "light": "flicker",
+   "fx": [
+    "creak@0.2"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_8",
+     "face": "locker_8",
+     "mood": "scared"
+    }
+   ],
+   "text": "I knocked once. Something inside knocked back. Three times.",
+   "on": "hero",
+   "fx": [
+    "knock@0.3",
+    "knock@0.6",
+    "knock@0.8",
+    "knock@1.0"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "lockers",
+   "cam": "slits",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "locker_8",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Then a whisper came through the vents. You're standing in the wrong place, Max.",
+   "locker": 8,
+   "voice_role": "whisper",
+   "light": "dark",
+   "fx": [
+    "drone@0.1"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "look_back",
+     "at": "locker_8",
+     "face": "entrance",
+     "mood": "scared"
+    },
+    {
+     "who": "guard",
+     "act": "stand",
+     "at": "entrance",
+     "face": "locker_8",
+     "mood": "happy"
+    }
+   ],
+   "text": "Behind me, the guard filled the doorway. Smiling.",
+   "fx": [
+    "sting@0.2"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "lockers",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "guard",
+     "act": "talk",
+     "at": "entrance",
+     "face": "locker_8",
+     "mood": "happy"
+    }
+   ],
+   "text": "Managers don't visit the lockers, Max. Not after the bell.",
+   "on": "guard",
+   "voice_role": "man",
+   "id": "s9",
+   "fx": []
+  },
+  {
+   "set": "lockers",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "hide",
+     "at": "locker_8",
+     "to": "locker_8",
+     "mood": "scared"
+    },
+    {
+     "who": "guard",
+     "act": "walk",
+     "at": "entrance",
+     "to": "middle"
+    }
+   ],
+   "text": "Then locker eight swung open, and a cold hand pulled me inside. Follow for part 15.",
+   "fx": [
+    "slam@0.4"
+   ],
+   "light": "flicker",
+   "id": "s10"
+  }
+ ]
+}
