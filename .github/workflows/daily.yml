@@ -24,6 +24,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=Asia/Kuala_Lumpur date -d tomorrow +%F)
+          # 24 Dec: GitHub often starts this 22:30 MY job hours late, after midnight; then "tomorrow" is a day too far
+          [ -z "${{ inputs.date }}" ] && [ "$(TZ=Asia/Kuala_Lumpur date +%H)" -lt 12 ] && D=$(TZ=Asia/Kuala_Lumpur date +%F)
           SLOTS="${{ inputs.slots }}"; [ -z "$SLOTS" ] && SLOTS="1,2,3,4"
           declare -A T=( [1]="00:00" [2]="03:00" [3]="10:00" [4]="12:00" )   # UTC = 8 AM, 11 AM, 6 PM, 8 PM Malaysia
           for n in ${SLOTS//,/ }; do
