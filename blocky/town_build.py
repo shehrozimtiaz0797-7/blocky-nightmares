@@ -936,6 +936,9 @@ else:
     per = -(-F // NPARTS)
     scene.frame_start = 1 + PART * per
     scene.frame_end = min(F, (PART + 1) * per)
+    if _os.environ.get("FRAMES"):   # render-fix.yml: only a piece of a part
+        a_, b_ = (int(x) for x in _os.environ["FRAMES"].split("-"))
+        scene.frame_start, scene.frame_end = a_, b_
     R.filepath = f"{OUTDIR}/p{PART}_"
     print("frames", scene.frame_start, scene.frame_end, flush=True)
     bpy.ops.render.render(animation=True)
