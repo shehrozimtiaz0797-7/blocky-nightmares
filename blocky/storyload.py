@@ -38,6 +38,7 @@ def load(name=None):
             sid = s.get("id") or f"s{i + 1}"
             sh = {"id": sid, "text": s["text"]}
             sh.update(ROLE_VOICES.get(s.get("voice_role", "narrator"), {}))
+            sh.update((d.get("roles") or {}).get(s.get("voice_role", "narrator"), {}))   # 24 Dec: per-story voices (Urdu)
             shots.append(sh)
             for fx in (s.get("fx") or []):
                 kind, frac = (fx.split("@") + ["0.1"])[:2] if "@" in fx else (fx, "0.1")
