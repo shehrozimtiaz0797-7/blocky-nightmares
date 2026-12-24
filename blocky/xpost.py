@@ -99,7 +99,13 @@ def post_fb(item):
         "page_id": PAGE, "file_url": item["url"], "title": _clean(item["title"])[:250],
         "description": _caption(item), "video_state": "PUBLISHED", "is_ai_generated": True}, account=FB_ACC)
     if e:
-        print("FB failed:", str(e)[:300]); return None
+        # 25 Dec: Page reels must be <= 90 s; the 2-3 min town videos go up as a normal Page video instead
+        print("FB reel failed:", str(e)[:200])
+        r, e = run_composio_tool("FACEBOOK_CREATE_VIDEO_POST", {
+            "page_id": PAGE, "file_url": item["url"], "title": _clean(item["title"])[:250],
+            "description": _caption(item), "published": True}, account=FB_ACC)
+        if e:
+            print("FB video failed:", str(e)[:300]); return None
     item["fb"] = str(_find(r, "video_id", "id"))
     return item["fb"]
 
