@@ -4,9 +4,9 @@
  "title": "Mere Shehar Ka Ek Hi Rule: 9 Baje Ke Baad Darwaza Mat Kholna 😨 #shorts",
  "hook": "Mere shehar mein raat 9 baje se pehle darwaza band karna zaroori hai. Jo bhi 9 baje ke baad dastak ka jawab deta hai, wo kabhi wapas nahi aata. Aur ab mujhe pata hai kyun.",
  "voice": "ur-PK-AsadNeural",
- "rate": "+16%",
+ "rate": "+22%",
  "pitch": "+0Hz",
- "pad": 0.12,
+ "pad": 0.08,
  "cold_open": "none",
  "cast": {
   "hero": "boy",
@@ -496,7 +496,7 @@
  "roles": {
   "mom": {
    "voice": "ur-PK-UzmaNeural",
-   "rate": "+2%",
+   "rate": "+8%",
    "pitch": "+0Hz",
    "fx": "far"
   }
