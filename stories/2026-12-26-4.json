@@ -1,0 +1,262 @@
+{
+ "id": "2026-12-26-4",
+ "series": "night_shift",
+ "part": 16,
+ "title": "The Night Shift: Two Managers 😨 (Part 16) #shorts",
+ "hook": "A boy with Max's face sits at the manager's desk with one line left on the list. 😨",
+ "cast": {
+  "hero": "boy",
+  "twin": "boy",
+  "w": "worker"
+ },
+ "cold_open": "s9",
+ "keywords": [
+  "double",
+  "stamp",
+  "list",
+  "hoodie",
+  "face",
+  "names",
+  "factory",
+  "building",
+  "belt",
+  "caps",
+  "burned"
+ ],
+ "shots": [
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "twin",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "Max, it's 4 AM. Your double holds the stamp. You have 1 minute before he fills the list. Why?",
+   "on": "twin",
+   "light": "red",
+   "fx": [
+    "heartbeat@0.1"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "corridor",
+   "cam": "follow",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "start",
+     "to": "far",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "text": "I ran. Behind me, the lights died one by one.",
+   "light": "flicker",
+   "fx": [
+    "buzz@0.2"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "end",
+     "face": "far"
+    },
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "mid",
+     "to": "far",
+     "mood": "scared"
+    }
+   ],
+   "text": "At the far end, a worker stood perfectly still. Watching.",
+   "light": "dark",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "door",
+     "to": "center",
+     "mood": "scared"
+    },
+    {
+     "who": "twin",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "door",
+     "mood": "happy"
+    }
+   ],
+   "text": "Behind my desk sat a boy in my red hoodie. With my face.",
+   "fx": [
+    "creak@0.1"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "twin",
+     "act": "talk",
+     "at": "behind_desk",
+     "face": "center",
+     "mood": "happy"
+    }
+   ],
+   "text": "Thirty nine names, he said. One line left. Yours.",
+   "on": "twin",
+   "voice_role": "whisper",
+   "fx": [
+    "drone@0.1"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "center",
+     "to": "desk_front",
+     "mood": "scared"
+    },
+    {
+     "who": "twin",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "desk_front",
+     "mood": "happy"
+    }
+   ],
+   "text": "I grabbed the list before the stamp came down.",
+   "fx": [
+    "slam@0.4"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "work",
+     "at": "desk_front",
+     "face": "behind_desk",
+     "mood": "scared"
+    }
+   ],
+   "text": "On the last line, I wrote the factory's name. In big letters.",
+   "on": "hero",
+   "fx": [
+    "click@0.3"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "look_back",
+     "at": "desk_front",
+     "face": "shelf",
+     "mood": "scared"
+    },
+    {
+     "who": "twin",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "desk_front"
+    }
+   ],
+   "text": "The building shook. Boxes fell. The lamp burst.",
+   "light": "flicker",
+   "fx": [
+    "rumble@0.1",
+    "slam@0.6"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "twin",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "The other me stopped smiling. His face faded, line by line.",
+   "on": "twin",
+   "light": "dark",
+   "fx": [
+    "sting@0.2"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "actors": [],
+   "text": "Down on the floor, the belt ran backwards. Forty caps dropped.",
+   "crowd": {
+    "heads": true
+   },
+   "light": "red",
+   "fx": [
+    "rumble@0.1"
+   ],
+   "id": "s10"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Then the paper burned my fingers. A new line appeared below. Max. Follow for part 17.",
+   "on": "hero",
+   "fx": [
+    "sting@0.5",
+    "heartbeat@0.7"
+   ],
+   "id": "s11"
+  }
+ ]
+}
