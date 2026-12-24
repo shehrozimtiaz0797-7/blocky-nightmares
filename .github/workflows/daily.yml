@@ -9,7 +9,7 @@ on:
         default: ''
       slots:
         description: which slots 1-4 (comma list)
-        default: '1,3'
+        default: ''
 permissions:
   contents: write
   actions: write
@@ -27,6 +27,7 @@ jobs:
           # 24 Dec: GitHub often starts this 22:30 MY job hours late, after midnight; then "tomorrow" is a day too far
           [ -z "${{ inputs.date }}" ] && [ "$(TZ=Asia/Kuala_Lumpur date +%H)" -lt 12 ] && D=$(TZ=Asia/Kuala_Lumpur date +%F)
           SLOTS="${{ inputs.slots }}"; [ -z "$SLOTS" ] && SLOTS="1,3"   # 24 Dec: 2 stronger videos a day (8 AM, 6 PM MY) instead of 4 weak ones
+          [ -z "${{ inputs.slots }}" ] && [[ "$D" < "2026-12-27" ]] && SLOTS="1,2,3,4"   # 26 Dec parts 13-16 were already written
           declare -A T=( [1]="00:00" [2]="03:00" [3]="10:00" [4]="12:00" )   # UTC = 8 AM, 11 AM, 6 PM, 8 PM Malaysia
           for n in ${SLOTS//,/ }; do
             id="$D-$n"
