@@ -1,0 +1,504 @@
+{
+ "id": "town-test-ur-1",
+ "style": "town",
+ "title": "Mere Shehar Ka Ek Hi Rule: 9 Baje Ke Baad Darwaza Mat Kholna 😨 #shorts",
+ "hook": "Mere shehar mein raat 9 baje se pehle darwaza band karna zaroori hai. Jo bhi 9 baje ke baad dastak ka jawab deta hai, wo kabhi wapas nahi aata. Aur ab mujhe pata hai kyun.",
+ "voice": "ur-PK-AsadNeural",
+ "rate": "+16%",
+ "pitch": "+0Hz",
+ "pad": 0.12,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman"
+ },
+ "keywords": [
+  "9",
+  "darwaza",
+  "dastak",
+  "ammi",
+  "missing",
+  "rule",
+  "qabar",
+  "crowe",
+  "12",
+  "chhe",
+  "lily",
+  "kholo",
+  "kholna",
+  "thak",
+  "1976",
+  "chaabi"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "wide",
+   "fx": [
+    "bgm",
+    "knock@0.8"
+   ],
+   "text": "میرے شہر میں رات نو بجے سے پہلے دروازہ بند کرنا ضروری ہے۔ جو بھی نو بجے کے بعد دستک کا جواب دیتا ہے، وہ کبھی واپس نہیں آتا۔ اور اب مجھے پتا ہے کیوں۔",
+   "cap": "Mere shehar mein raat 9 baje se pehle darwaza band karna zaroori hai. Jo bhi 9 baje ke baad dastak ka jawab deta hai, wo kabhi wapas nahi aata. Aur ab mujhe pata hai kyun."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "text": "میرا نام میکس ہے۔ ہم پچھلے سال پائن کریسٹ شفٹ ہوئے، اور پہلے ہی دن مجھے ایک وارننگ ملی۔",
+   "cap": "Mera naam Max hai. Hum pichhle saal Pinecrest shift hue, aur pehle hi din mujhe ek warning mili."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "act": "talk"
+    }
+   ],
+   "text": "پڑوسن نے کہا، نو بجے کے بعد کوئی دستک دے تو دروازہ مت کھولنا۔ چاہے آواز تمہاری امی جیسی ہو۔",
+   "cap": "Padosan ne kaha, 9 baje ke baad koi dastak de to darwaza mat kholna. Chahe awaz tumhari ammi jaisi ho."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "میں ہنس پڑا۔ مجھے لگا یہ چھوٹے شہر کا کوئی عجیب مذاق ہے۔",
+   "cap": "Main hans pada. Mujhe laga ye chhote shehar ka koi ajeeb mazaq hai."
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "mid",
+     "face": "away"
+    }
+   ],
+   "crowd": {
+    "look": [
+     "kid_green",
+     "kid_blue",
+     "kid_orange",
+     "kid_green",
+     "kid_blue",
+     "girl"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_4",
+     "kid_5",
+     "kid_6"
+    ],
+    "heads": true
+   },
+   "text": "لیکن اسکول میں کوئی نہیں ہنسا۔ رول کا نام لیتے ہی پوری ہال وے میں خاموشی چھا گئی۔",
+   "cap": "Lekin school mein koi nahi hansa. Rule ka naam lete hi poori hallway mein khamoshi chha gayi."
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "text": "میری دوست لِلی نے دھیرے سے کہا، پچھلے سال تین بچوں نے دروازہ کھولا تھا۔ وہ کبھی واپس نہیں آئے۔",
+   "cap": "Meri dost Lily ne dheere se kaha, pichhle saal teen bachon ne darwaza khola tha. Wo kabhi wapas nahi aaye."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "pole",
+   "fx": [
+    "sting@0.2"
+   ],
+   "text": "تب میں نے کھمبوں پر پوسٹر دیکھے۔ مسنگ۔ مسنگ۔ مسنگ۔ سب آخری بار رات نو بجے دیکھے گئے۔",
+   "cap": "Tab maine khambon par posters dekhe. Missing. Missing. Missing. Sab aakhri baar raat 9 baje dekhe gaye."
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "away"
+    },
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera"
+    }
+   ],
+   "text": "میں ٹاؤن ہال گیا اور میئر کرو سے پوچھا، نو بجے کے بعد اصل میں ہوتا کیا ہے؟",
+   "cap": "Main town hall gaya aur Mayor Crowe se poocha, 9 baje ke baad asal mein hota kya hai?"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "close",
+   "on": "mayor",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "steps",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "text": "وہ مسکرایا اور بولا، رولز ہمیں محفوظ رکھتے ہیں بیٹا۔ لیکن اس کی مسکراہٹ بالکل نہیں ہلی۔ پلک جھپکتے وقت بھی نہیں۔",
+   "cap": "Wo muskuraya aur bola, rules hamein mehfooz rakhte hain beta. Lekin uski muskurahat bilkul nahi hili. Palak jhapakte waqt bhi nahi."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "clock": "8:59",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "اس رات امی ابو کام پر لیٹ ہو گئے۔ میں گھر پر اکیلا تھا۔",
+   "cap": "Us raat ammi abbu kaam par late ho gaye. Main ghar par akela tha."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "fx": [
+    "click@0.6"
+   ],
+   "text": "آٹھ بج کر انسٹھ منٹ۔ پھر نو۔ اور پوری گلی میں ہر دروازے کا تالا بند ہونے کی آواز آئی۔",
+   "cap": "8 baj kar 59 minute. Phir 9. Aur poori gali mein har darwaze ka tala band hone ki awaz aayi."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "fx": [
+    "knock@0.15",
+    "knock@0.4"
+   ],
+   "text": "پھر نو بج کر ایک منٹ پر... ٹھک۔ ٹھک۔ ٹھک۔",
+   "cap": "Phir 9 baj kar ek minute par... thak. Thak. Thak."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "mom",
+   "text": "میکس، میں امی ہوں۔ چابی بھول گئی۔ جلدی دروازہ کھولو، باہر بہت ٹھنڈ ہے۔",
+   "cap": "Max, main ammi hoon. Chaabi bhool gayi. Jaldi darwaza kholo, bahar bohat thand hai."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "آواز بالکل امی جیسی تھی۔ لیکن میری امی کبھی چابی نہیں بھولتیں۔",
+   "cap": "Awaz bilkul ammi jaisi thi. Lekin meri ammi kabhi chaabi nahi bhooltin."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "text": "میں دبے پاؤں کھڑکی تک گیا اور نیچے پورچ پر دیکھا۔",
+   "cap": "Main dabe paon khidki tak gaya aur neeche porch par dekha."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "text": "وہاں کوئی امی کا پیلا کوٹ پہنے کھڑا تھا۔ لیکن اس کا منہ دروازے کی طرف نہیں تھا۔ وہ سیدھا اوپر مجھے دیکھ رہا تھا۔",
+   "cap": "Wahan koi ammi ka peela coat pehne khara tha. Lekin uska munh darwaze ki taraf nahi tha. Wo seedha upar mujhe dekh raha tha."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "text": "پھر فون بجا۔ امی کا میسج تھا۔ ٹریفک میں پھنسی ہوں۔ کچھ بھی ہو، دروازہ مت کھولنا۔",
+   "cap": "Phir phone baja. Ammi ka message tha. Traffic mein phansi hoon. Kuch bhi ho, darwaza mat kholna."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "porch_side",
+     "act": "knock"
+    }
+   ],
+   "voice_role": "mom",
+   "fx": [
+    "knock@0.1",
+    "knock@0.3",
+    "knock@0.5"
+   ],
+   "text": "میکس۔ مجھے پتا ہے تم گھر پر ہو۔ دروازہ کھولو۔ دروازہ کھولو!",
+   "cap": "Max. Mujhe pata hai tum ghar par ho. Darwaza kholo. Darwaza kholo!"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "clock": "9:00",
+   "clock_to": "12:00",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "میں ہلا تک نہیں۔ دستک چلتی رہی، جب تک گھڑی نے رات کے بارہ نہیں بجا دیے۔ پھر سب اچانک رک گیا۔",
+   "cap": "Main hila tak nahi. Dastak chalti rahi, jab tak ghari ne raat ke 12 nahi baja diye. Phir sab achanak ruk gaya."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "صبح امی گھر آ گئیں۔ لیکن دروازے کے باہر لمبے، گہرے خراش کے نشان تھے۔",
+   "scratches": true,
+   "cap": "Subah ammi ghar aa gayin. Lekin darwaze ke bahar lambe, gehre kharaash ke nishan the."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "gate",
+     "to": "path",
+     "act": "walk"
+    },
+    {
+     "who": "hero",
+     "at": "right",
+     "face": "lily"
+    }
+   ],
+   "fx": [
+    "creak@0.1"
+   ],
+   "text": "لِلی مجھے اسکول کے پیچھے پرانے قبرستان لے گئی۔ اس نے کہا یہ رول سب سے پرانی قبر سے شروع ہوا۔",
+   "cap": "Lily mujhe school ke peeche purane qabristan le gayi. Usne kaha ye rule sab se purani qabar se shuru hua."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "fx": [
+    "sting@0.25"
+   ],
+   "text": "اس پر لکھا تھا: جو دروازہ کھولے گا، وہی اس کی جگہ لے گا۔",
+   "cap": "Us par likha tha: jo darwaza kholega, wohi uski jagah lega."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "fx": [
+    "rumble@0.3"
+   ],
+   "text": "اور نیچے ایک نام تھا۔ ای کرو۔ وفات انیس سو چھہتر۔",
+   "cap": "Aur neeche ek naam tha. E. Crowe. Wafaat 1976."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "کرو۔ بالکل میئر کرو کی طرح۔ وہی آدمی جس کی مسکراہٹ کبھی نہیں ہلتی۔",
+   "cap": "Crowe. Bilkul Mayor Crowe ki tarah. Wohi aadmi jiski muskurahat kabhi nahi hilti."
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "steps",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [],
+   "text": "یعنی جس نے سب سے پہلے دروازہ کھولا تھا... وہ کبھی گیا ہی نہیں۔ نیا چہرہ لے کر، وہی شہر چلا رہا ہے۔",
+   "cap": "Yaani jisne sab se pehle darwaza khola tha... wo kabhi gaya hi nahi. Naya chehra le kar, wohi shehar chala raha hai."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "knock@0.2",
+    "knock@0.5",
+    "knock@0.8"
+   ],
+   "text": "اب ہر رات نو بجے، میں گلی کی دستکیں گنتا ہوں۔ کل رات چھ تھیں۔",
+   "cap": "Ab har raat 9 baje, main gali ki dastakein ginta hoon. Kal raat chhe thin."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "اور آج رات، میں نے لِلی کے گھر پر دستک سنی۔ آپ ہوتے تو کیا کرتے؟ اسے بچانے جاتے، یا دروازہ بند رکھتے؟ پارٹ ٹو کے لیے فالو کریں۔",
+   "cap": "Aur aaj raat, maine Lily ke ghar par dastak suni. Aap hote to kya karte? Usay bachane jaate, ya darwaza band rakhte? Part 2 ke liye follow karein."
+  }
+ ],
+ "roles": {
+  "mom": {
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz",
+   "fx": "far"
+  }
+ }
+}
