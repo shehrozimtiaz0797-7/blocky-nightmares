@@ -1,0 +1,58 @@
+name: Unschedule Blocky videos (keep them private, owner request only)
+
+# 24 Dec 2026: the owner chose to take four wrongly numbered 25 Dec videos off the schedule ("Schedule se hata do"):
+# they stay PRIVATE (nothing is deleted), the history entries are freed so the slots can get the right parts,
+# and the old story files move to stories/old/. Refuses public videos and any channel but Blocky Nightmares.
+on:
+  workflow_dispatch:
+    inputs:
+      stories:
+        description: comma list of story ids, e.g. 2026-12-25-1,2026-12-25-2
+        required: true
+permissions:
+  contents: write
+jobs:
+  unschedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+          STORIES: ${{ inputs.stories }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+          BLOCKY = "UC95WlWMspzSHq_1D3vmsnHg"
+          d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+               "refresh_token": os.environ["BN_YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+          tok = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", d)))["access_token"]
+          H = {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}
+          me = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true", headers=H)))
+          if me["items"][0]["id"] != BLOCKY: sys.exit("REFUSING: not the Blocky Nightmares channel")
+          ids = [s.strip() for s in os.environ["STORIES"].split(",") if s.strip()]
+          hist = json.load(open("history.json"))
+          for h in hist:
+              if h.get("story") not in ids or not h.get("videoId"): continue
+              vid = h["videoId"]
+              v = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/youtube/v3/videos?part=status,snippet&id={vid}", headers=H)))["items"]
+              if not v: print("not found", vid); continue
+              st = v[0]["status"]; sn = v[0]["snippet"]
+              if v[0]["snippet"]["channelId"] != BLOCKY: sys.exit("REFUSING: video of another channel")
+              if st.get("privacyStatus") == "public": print("public already, left as is:", vid); continue
+              body = {"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": st.get("selfDeclaredMadeForKids", False),
+                      "embeddable": st.get("embeddable", True), "license": st.get("license", "youtube"),
+                      "publicStatsViewable": st.get("publicStatsViewable", True)}}
+              if "containsSyntheticMedia" in st: body["status"]["containsSyntheticMedia"] = st["containsSyntheticMedia"]
+              r = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=status",
+                       json.dumps(body).encode(), H, method="PUT")))
+              print("unscheduled", vid, r["status"].get("privacyStatus"), r["status"].get("publishAt"), "|", sn["title"])
+              h["unscheduled"] = vid; h["videoId"] = None
+          json.dump(hist, open("history.json", "w"), indent=1, ensure_ascii=False)
+          PY
+          mkdir -p stories/old
+          for s in ${STORIES//,/ }; do [ -f "stories/$s.json" ] && git mv "stories/$s.json" "stories/old/$s-unscheduled.json"; done
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A history.json stories
+          git commit -qm "unschedule ${STORIES} (owner request: wrong part numbers)" && git push -q
