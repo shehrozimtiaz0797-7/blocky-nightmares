@@ -18,10 +18,14 @@ prev = []
 for f in sorted(glob.glob("stories/*.json")):
     try:
         d = json.load(open(f))
-        if d.get("cast"):          # 3D kit stories only
+        base = os.path.basename(f)
+        # 24 Dec: only the Night Shift series (wys-*/town-* stories also have a cast and no part, which made every
+        # backup story "Part 2"); newest = highest part number
+        if d.get("cast") and d.get("part") and not base.startswith(("wys-", "town-")):
             prev.append(d)
     except Exception:
         pass
+prev.sort(key=lambda d: int(d.get("part", 0)))
 last = prev[-1] if prev else {}
 series = last.get("series", "night_shift")
 part = int(last.get("part", 1)) + 1
