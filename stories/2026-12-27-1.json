@@ -1,0 +1,470 @@
+{
+ "id": "2026-12-27-1",
+ "style": "town",
+ "title": "My Town's Only Rule: Never Open the Door After 9 PM 😨 (Part 1) #shorts",
+ "hook": "In my town, you have until 9 PM to lock your door. Anyone who answers a knock after that never comes back. And now I know why.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman"
+ },
+ "keywords": [
+  "nine",
+  "9",
+  "knock",
+  "door",
+  "missing",
+  "rule",
+  "mom",
+  "midnight",
+  "scratch",
+  "grave",
+  "1976",
+  "three",
+  "lily",
+  "open",
+  "wrong"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "wide",
+   "fx": [
+    "bgm",
+    "knock@0.8"
+   ],
+   "text": "In my town, you have until 9 PM to lock your door. Anyone who answers a knock after that never comes back. And now I know why."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "text": "I'm Max. My family moved to Pinecrest last fall, and on my very first day, I got a warning."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "act": "talk"
+    }
+   ],
+   "text": "Our neighbor leaned over her fence and said, if anyone knocks after nine, don't open. Not even if it sounds like your mom."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "text": "I laughed. I thought it was just a weird small-town joke."
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "mid",
+     "face": "away"
+    }
+   ],
+   "crowd": {
+    "look": [
+     "kid_green",
+     "kid_blue",
+     "kid_orange",
+     "kid_green",
+     "kid_blue",
+     "girl"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_4",
+     "kid_5",
+     "kid_6"
+    ],
+    "heads": true
+   },
+   "text": "But at school, nobody laughed. When I asked about the rule, the whole hallway went quiet."
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "text": "My friend Lily pulled me aside and whispered, three kids opened their doors last year. They never came back."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "pole",
+   "fx": [
+    "sting@0.2"
+   ],
+   "text": "That's when I noticed the posters on every pole. Missing. Missing. Missing. All last seen at 9 PM."
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "away"
+    },
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera"
+    }
+   ],
+   "text": "So I went to the town hall and asked Mayor Crowe what really happens after nine."
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "close",
+   "on": "mayor",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "steps",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "text": "He just smiled and said, rules keep us safe, son. But his smile never moved. Not even when he blinked."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "clock": "8:59",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "That night, my parents were stuck at work late. I was home alone."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "fx": [
+    "click@0.6"
+   ],
+   "text": "Eight fifty-nine. Then nine. And all down the street, I heard every lock click shut."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "fx": [
+    "knock@0.15",
+    "knock@0.4"
+   ],
+   "text": "Then, at nine-oh-one... knock. Knock. Knock."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "mom",
+   "text": "Max, it's Mom. I forgot my keys. Please open up, it's freezing out here."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "It sounded exactly like her. Same voice. Same laugh. But my mom never forgets her keys."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "text": "I crept to the window and looked down at our porch."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "text": "Someone in my mom's yellow coat was standing there. But she wasn't facing the door. She was looking straight up at me."
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.2"
+   ],
+   "text": "Then my phone buzzed. A text from Mom. Stuck in traffic. Whatever you do, don't open the door."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "porch_side",
+     "act": "knock"
+    }
+   ],
+   "voice_role": "mom",
+   "fx": [
+    "knock@0.1",
+    "knock@0.3",
+    "knock@0.5"
+   ],
+   "text": "Max. I know you're home. Open the door. Open the door!"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "clock": "9:00",
+   "clock_to": "12:00",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "I didn't move. I didn't breathe. The knocking went on and on, until the clock hit midnight. Then it just stopped."
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "In the morning, Mom was home. But on the outside of our door were long, deep scratch marks.",
+   "scratches": true
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "gate",
+     "to": "path",
+     "act": "walk"
+    },
+    {
+     "who": "hero",
+     "at": "right",
+     "face": "lily"
+    }
+   ],
+   "fx": [
+    "creak@0.1"
+   ],
+   "text": "Lily took me to the old graveyard behind the school. She said the rule started with the oldest grave."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "fx": [
+    "sting@0.25"
+   ],
+   "text": "It said: Whoever opens the door, takes its place."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "fx": [
+    "rumble@0.3"
+   ],
+   "text": "And under it was a name. E. Crowe. Died nineteen seventy-six."
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Crowe. Like Mayor Crowe. The man whose smile never moves."
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "steps",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [],
+   "text": "So the first person who ever opened the door... never left. He took a new face. And he's been running the town ever since."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "knock@0.2",
+    "knock@0.5",
+    "knock@0.8"
+   ],
+   "text": "Now, every night at nine, I count the knocks on our street. Last night there were six."
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "And tonight, I just heard one at Lily's house. Would you go warn her, or keep your door locked? Follow for part two."
+  }
+ ],
+ "series": "town_rule",
+ "part": 1
+}
