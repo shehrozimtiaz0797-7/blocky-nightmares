@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-25-2",
+ "series": "night_shift",
+ "part": 10,
+ "title": "The Night Shift: The First Order 😨 (Part 10) #shorts",
+ "hook": "The shift bell echoed through the empty halls. It was time to start the machine.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s4",
+ "keywords": [
+  "shift",
+  "bell",
+  "machine",
+  "belt",
+  "manager",
+  "name",
+  "list",
+  "door",
+  "boss",
+  "part"
+ ],
+ "shots": [
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "The shift bell echoed through the empty halls. It was time to start the machine.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.2"
+   ],
+   "light": "flicker",
+   "id": "s1"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "I picked up the heavy red stamp. The ink was dark and wet like fresh paint.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "light": "normal",
+   "id": "s2"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "text": "Through the glass window, forty workers stood motionless by the long conveyor belt.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "belt_1",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": true
+   },
+   "light": "normal",
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "I looked down at the first name on the fresh list. My own handwriting.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.2"
+   ],
+   "on": "hero",
+   "voice_role": "whisper",
+   "light": "red",
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "text": "A soft knock echoed on the heavy wooden office door. Someone wanted in.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.5"
+   ],
+   "light": "dark",
+   "id": "s5"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "The doorknob slowly turned. A tiny yellow cap appeared in the narrow gap.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "walk",
+     "at": "door",
+     "to": "center",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "light": "flicker",
+   "id": "s6"
+  },
+  {
+   "set": "hall",
+   "cam": "belt",
+   "text": "The conveyor belt roared to life. Metal chains rattled in the dark shadows.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "work",
+     "at": "belt_2",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "rumble@0.2"
+   ],
+   "light": "normal",
+   "id": "s7"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "I pushed the fresh list across the desk. The new worker reached for the stamp.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "light": "normal",
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "Only one rule left to learn. Follow for part 11.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat@0.3"
+   ],
+   "on": "hero",
+   "voice_role": "narrator",
+   "light": "red",
+   "id": "s9"
+  }
+ ]
+}

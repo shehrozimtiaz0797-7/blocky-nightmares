@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-25-4",
+ "series": "night_shift",
+ "part": 12,
+ "title": "The Night Shift: The New Shift 😨 (Part 12) #shorts",
+ "hook": "The heavy steel exit doors welded themselves shut with a blinding flash of blue spark.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker"
+ },
+ "cold_open": "s2",
+ "keywords": [
+  "door",
+  "stamp",
+  "worker",
+  "manager",
+  "name",
+  "list",
+  "factory",
+  "belt",
+  "box",
+  "part"
+ ],
+ "shots": [
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "The heavy steel exit doors welded themselves shut with a blinding flash of blue spark.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.2"
+   ],
+   "light": "red",
+   "id": "s1"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "Down on the factory floor, forty workers turned their blank heads toward the office window.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "belt_1",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "rumble@0.1"
+   ],
+   "crowd": {
+    "heads": true
+   },
+   "light": "normal",
+   "id": "s2"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "My own red stamp lay right beside the ledger, wet ink spelling a fresh doom.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "on": "hero",
+   "voice_role": "narrator",
+   "light": "flicker",
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "text": "A soft scratching sound echoed against the thick wooden panels of the door.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "door",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "knock@0.3",
+    "creak@0.6"
+   ],
+   "light": "dark",
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "text": "The new worker pushed the office door open, holding a fresh list of forty names.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "walk",
+     "at": "door",
+     "to": "desk_front",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "light": "normal",
+   "id": "s5"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "He laid the paper down. Forty empty lines waiting for tonight's new victims.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "click@0.4"
+   ],
+   "light": "normal",
+   "id": "s6"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "I picked up the stamp. My hand shook violently in the dim desk lamp light.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat@0.2"
+   ],
+   "on": "hero",
+   "voice_role": "whisper",
+   "light": "red",
+   "id": "s7"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "text": "The factory shift bell rang out across the endless night. Ready or not.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "work",
+     "at": "belt_2",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "ding@0.1"
+   ],
+   "light": "normal",
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "The manager never leaves. Follow for part 13.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.5"
+   ],
+   "light": "dark",
+   "id": "s9"
+  }
+ ]
+}

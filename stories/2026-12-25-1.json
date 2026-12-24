@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-25-1",
+ "series": "night_shift",
+ "part": 9,
+ "title": "The Night Shift: The New Manager 😨 (Part 9) #shorts",
+ "hook": "I stepped outside into the morning light. But the sun wasn't real.",
+ "cast": {
+  "hero": "boy",
+  "boss": "old_man",
+  "w": "worker",
+  "guard": "guard"
+ },
+ "cold_open": "s4",
+ "keywords": [
+  "morning",
+  "sun",
+  "street",
+  "factory",
+  "manager",
+  "name",
+  "desk",
+  "shift",
+  "door",
+  "part"
+ ],
+ "shots": [
+  {
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "I pushed open the heavy front doors and stepped outside. Into the morning light.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "end",
+     "to": "start",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "light": "normal",
+   "id": "s1"
+  },
+  {
+   "set": "corridor",
+   "cam": "toward",
+   "text": "The town square was empty. The sky was painted grey. A flat cardboard cutout.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "mid",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone@0.2"
+   ],
+   "light": "flicker",
+   "id": "s2"
+  },
+  {
+   "set": "corridor",
+   "cam": "low",
+   "text": "My phone buzzed in my pocket. A single new text message from an unknown number.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "start",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "buzz@0.5"
+   ],
+   "light": "normal",
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "It read: Someone has to run the belt, Max. Time to open the factory.",
+   "actors": [
+    {
+     "who": "boss",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.2"
+   ],
+   "on": "boss",
+   "voice_role": "whisper",
+   "light": "red",
+   "id": "s4"
+  },
+  {
+   "set": "hall",
+   "cam": "wide",
+   "text": "I turned around. The front door was locked again. Chained from the outside.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "entrance",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.4"
+   ],
+   "light": "dark",
+   "id": "s5"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "text": "Forty kids in yellow caps stood by the conveyor belt. Waiting for their new boss.",
+   "actors": [
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "belt_1",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": true
+   },
+   "light": "normal",
+   "id": "s6"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "text": "I walked into the manager's office and sat in the big leather chair.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "creak@0.5"
+   ],
+   "light": "normal",
+   "id": "s7"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "text": "Right on the desk was a fresh list of forty names. And mine was at the top.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "click@0.3"
+   ],
+   "on": "hero",
+   "light": "red",
+   "id": "s8"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "text": "The factory shift bell rang. Follow for part 10.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.2"
+   ],
+   "light": "flicker",
+   "id": "s9"
+  }
+ ]
+}
