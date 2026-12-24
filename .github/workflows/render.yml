@@ -20,6 +20,9 @@ on:
       parallel:
         description: how many render parts run at once (4 for daily videos; up to 16 for a single test at night)
         default: '4'
+      nparts:
+        description: render parts (16 normal; 32 for 2-3 min town stories, so no part runs past the job time limit)
+        default: '16'
 permissions:
   contents: write
 jobs:
@@ -45,7 +48,7 @@ jobs:
       fail-fast: false
       max-parallel: ${{ fromJSON(inputs.parallel || '4') }}   # 22 Dec: daily 4 videos x 4 = 16 of the 20 free runners
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        part: ${{ fromJSON(inputs.nparts == '32' && '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]') }}
     steps:
       - uses: actions/checkout@v4
       - name: Cache Blender
@@ -77,7 +80,7 @@ jobs:
           sudo apt-get install -y -qq xvfb libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libgl1-mesa-dri > /dev/null
           mkdir -p r
           pip install -q pillow && python3 blocky/stickart.py out/art
-          ARGS="${{ inputs.mode }} r ${{ matrix.part }} 16"
+          ARGS="${{ inputs.mode }} r ${{ matrix.part }} ${{ inputs.nparts || '16' }}"
           STORY=${{ inputs.story }} xvfb-run -a -s "-screen 0 1280x1024x24" ~/blender/blender -b -noaudio --factory-startup -P blocky/${{ inputs.scene }} -- out/timing.json $ARGS 2>&1 | grep -vE "^Fra:|Rendering|^$" | tail -60
           ls -la r | head
       - uses: actions/upload-artifact@v4
