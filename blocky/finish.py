@@ -30,6 +30,22 @@ ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920"
        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 KEY = getattr(story, "KEYWORDS", {"b7", "down", "neighbors", "still", "me", "smiled", "five", "new", "button", "turned", "two"})
 words = [w for s in T["shots"] for w in s["words"]]
+# 24 Dec: a shot may carry "cap" (e.g. Roman Urdu) while the voice reads "text" in another script: spread the caption
+# words over the spoken words of that shot
+_CAPS = {(x.get("id") or f"s{i + 1}"): x.get("cap") for i, x in enumerate(((getattr(story, "DATA", None) or {}).get("shots") or []))}
+if any(_CAPS.values()):
+    words = []
+    for s_ in T["shots"]:
+        cw = (_CAPS.get(s_["id"]) or "").split()
+        tw = s_["words"] or [[s_["start"], s_["start"] + s_["dur"], ""]]
+        if not cw:
+            words += tw; continue
+        m, n = len(tw), len(cw)
+        for i_, w_ in enumerate(cw):
+            x = i_ * m / n; j = min(m - 1, int(x)); fr_ = x - j
+            t0 = tw[j][0] + fr_ * (tw[j][1] - tw[j][0])
+            words.append([t0, t0 + 0.3, w_])
+        words[-1][1] = tw[-1][1]
 TOWN = (getattr(story, "DATA", None) or {}).get("style") == "town"   # 24 Dec: town stories keep the word's own case
 for i, (a, b, w) in enumerate(words):
     end = words[i + 1][0] if i + 1 < len(words) and words[i + 1][0] - a < 1.2 else b + 0.25
