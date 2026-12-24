@@ -1,0 +1,253 @@
+{
+ "id": "wys-2026-12-26-2",
+ "title": "Dad Said Never Open the Door… Then Someone Knocked 3 Times 😨 #shorts",
+ "hook": "You're babysitting at Dad's office at 9 PM. Dad said never open the door, but your brother keeps waving at it. Why?",
+ "cast": {
+  "hero": "girl",
+  "leo": "boy",
+  "dad": "man",
+  "thing": "shadow"
+ },
+ "choice": {
+  "a": "Open the door",
+  "b": "Hold it shut",
+  "shot": "s10"
+ },
+ "keywords": [
+  "babysitting",
+  "little brother",
+  "dad",
+  "office",
+  "knock",
+  "imaginary friend",
+  "door",
+  "what would you do"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "set": "office",
+   "cam": "wide",
+   "text": "You're babysitting at Dad's office at 9 PM. Dad said never open the door, but your brother keeps waving at it. Why?",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "desk_front",
+     "face": "window",
+     "mood": "neutral"
+    },
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "window",
+     "face": "door",
+     "mood": "happy"
+    }
+   ],
+   "fx": []
+  },
+  {
+   "id": "s2",
+   "set": "office",
+   "cam": "desk",
+   "text": "Dad had a late meeting upstairs. Keep Leo in here, he said.",
+   "actors": [
+    {
+     "who": "dad",
+     "act": "talk",
+     "at": "behind_desk",
+     "face": "desk_front",
+     "mood": "neutral"
+    },
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "behind_desk",
+     "mood": "neutral"
+    }
+   ],
+   "fx": []
+  },
+  {
+   "id": "s3",
+   "set": "office",
+   "cam": "wide",
+   "text": "Leo said his new friend lives in the hallway. He's very tall.",
+   "actors": [
+    {
+     "who": "leo",
+     "act": "talk",
+     "at": "center",
+     "face": "door",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "desk_front",
+     "face": "center",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "musicbox"
+   ]
+  },
+  {
+   "id": "s4",
+   "set": "office",
+   "cam": "close",
+   "on": "leo",
+   "text": "He says you can't see him. Only kids can.",
+   "actors": [
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "center",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "voice_role": "child",
+   "light": "flicker"
+  },
+  {
+   "id": "s5",
+   "set": "office",
+   "cam": "door",
+   "text": "Then three soft knocks. Dad's voice: Open up, kids. Let's go home.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.1"
+   ]
+  },
+  {
+   "id": "s6",
+   "set": "office",
+   "cam": "close",
+   "on": "leo",
+   "text": "Leo grabbed my sleeve. That's not Dad, he whispered. Dad has keys.",
+   "actors": [
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "whisper"
+  },
+  {
+   "id": "s7",
+   "set": "corridor",
+   "cam": "far_end",
+   "text": "Out in the hallway, the lights went off one by one.",
+   "actors": [
+    {
+     "who": "thing",
+     "act": "walk",
+     "at": "far",
+     "to": "start",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "buzz"
+   ],
+   "light": "dark"
+  },
+  {
+   "id": "s8",
+   "set": "office",
+   "cam": "door",
+   "text": "Then the handle started turning. Leo smiled and waved at it.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "face": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "center",
+     "face": "door",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "creak"
+   ],
+   "light": "flicker"
+  },
+  {
+   "id": "s9",
+   "set": "office",
+   "cam": "close",
+   "on": "hero",
+   "text": "But Dad's keys were right here, on his desk.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ]
+  },
+  {
+   "id": "s10",
+   "set": "office",
+   "cam": "wide",
+   "text": "What would you do? Open the door, or hold it shut? Comment for part two.",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    },
+    {
+     "who": "leo",
+     "act": "stand",
+     "at": "center",
+     "face": "door",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "knock@0.5"
+   ],
+   "light": "dark"
+  }
+ ],
+ "cold_open": "none",
+ "style": "wys",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz"
+}
