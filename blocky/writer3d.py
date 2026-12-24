@@ -21,7 +21,7 @@ for f in sorted(glob.glob("stories/*.json")):
         base = os.path.basename(f)
         # 24 Dec: only the Night Shift series (wys-*/town-* stories also have a cast and no part, which made every
         # backup story "Part 2"); newest = highest part number
-        if d.get("cast") and d.get("part") and not base.startswith(("wys-", "town-")):
+        if d.get("cast") and d.get("part") and d.get("style") != "town" and not base.startswith(("wys-", "town-")):
             prev.append(d)
     except Exception:
         pass
