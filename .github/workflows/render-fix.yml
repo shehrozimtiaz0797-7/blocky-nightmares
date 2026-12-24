@@ -1,0 +1,136 @@
+name: Blocky render fix (re-render some parts of a finished run in smaller pieces)
+
+# 24 Dec 2026: a long town story (2.5 min) had render parts that ran past the 150 min job limit. This re-renders only
+# those 16-part slices, each split into smaller frame ranges, reuses the voice and the good parts of the old run,
+# and finishes the video exactly like render.yml (no upload: it only publishes to branch v/<story id>).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: render.yml run whose voice and good parts are reused
+        required: true
+      story:
+        description: story file, e.g. stories/town-test-1.json
+        required: true
+      scene:
+        description: Blender script in blocky/
+        default: town_build.py
+      bad:
+        description: comma list of the 16-part indices to render again, e.g. 6,7
+        required: true
+      split:
+        description: pieces per bad part
+        default: '4'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      items: ${{ steps.p.outputs.items }}
+    steps:
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json
+          bad = [int(x) for x in "${{ inputs.bad }}".split(",") if x.strip()]
+          s = int("${{ inputs.split }}")
+          print("items=" + json.dumps([f"{b}:{k}" for b in bad for k in range(s)]))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.items) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Blender
+        id: bl
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-4.2.3
+      - name: Get Blender
+        if: steps.bl.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/blender
+          F=blender-4.2.3-linux-x64.tar.xz
+          for i in 1 2 3 4 5 6; do
+            for U in https://download.blender.org/release/Blender4.2/$F https://mirrors.ocf.berkeley.edu/blender/release/Blender4.2/$F https://ftp.nluug.nl/pub/graphics/blender/release/Blender4.2/$F; do
+              curl -fsSL --retry 3 -o /tmp/$F "$U" && xz -t /tmp/$F && break 2
+            done
+            sleep $(( RANDOM % 30 + 15 ))
+          done
+          tar -xJf /tmp/$F -C ~/blender --strip-components=1
+      - uses: actions/download-artifact@v4
+        with:
+          name: voice
+          path: out
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Render
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libgl1-mesa-dri > /dev/null
+          mkdir -p r
+          pip install -q pillow && python3 blocky/stickart.py out/art
+          IT="${{ matrix.item }}"; B=${IT%%:*}; K=${IT##*:}
+          RANGE=$(python3 -c "
+          import json, math
+          T = json.load(open('out/timing.json')); F = int(round(T['total'] * T['fps']))
+          per = -(-F // 16); a = 1 + $B * per; b = min(F, ($B + 1) * per); s = int('${{ inputs.split }}')
+          n = b - a + 1; step = -(-n // s); a2 = a + $K * step; b2 = min(b, a2 + step - 1)
+          print(f'{a2}-{b2}')")
+          echo "part $B piece $K frames $RANGE"
+          FRAMES=$RANGE STORY=${{ inputs.story }} xvfb-run -a -s "-screen 0 1280x1024x24" ~/blender/blender -b -noaudio --factory-startup -P blocky/${{ inputs.scene }} -- out/timing.json full r $B 16 2>&1 | grep -vE "^Fra:|Rendering|^$" | tail -40
+          ls -la r
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fix${{ strategy.job-index }}
+          path: r
+          if-no-files-found: error
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: old
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: new
+          pattern: fix*
+      - name: Finish
+        run: |
+          for i in 1 2 3; do timeout 240 sudo apt-get update -qq -o Acquire::Retries=3 && timeout 300 sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg > /dev/null && break; sleep 10; done
+          pip install -q numpy
+          mkdir -p fonts out pub
+          curl -sSL -o fonts/Poppins-ExtraBold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-ExtraBold.ttf
+          cp old/voice/* out/
+          cp out/timing.json pub/
+          for b in $(echo "${{ inputs.bad }}" | tr ',' ' '); do rm -rf "old/part$b"; done
+          python3 - <<'PY'
+          import glob, os, re
+          fs = glob.glob("old/part*/*.mp4") + glob.glob("new/fix*/*.mp4")
+          fs.sort(key=lambda p: int(re.search(r"_(\d+)-(\d+)\.mp4$", p).group(1)))
+          print("\n".join(fs))
+          open("out/parts.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in fs))
+          PY
+          ffmpeg -v error -y -f concat -safe 0 -i out/parts.txt -c copy out/picture.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/picture.mp4
+          STORY=${{ inputs.story }} python blocky/finish.py out
+          cp out/final.mp4 pub/
+      - name: Publish to branch v/<story>
+        run: |
+          cd pub
+          ID=$(basename "${{ inputs.story }}" .json); git init -q -b "v/$ID"
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A; git commit -qm "blocky render-fix $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "v/$ID"
