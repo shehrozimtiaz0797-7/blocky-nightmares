@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-26-1",
+ "series": "night_shift",
+ "part": 13,
+ "title": "The Night Shift: Don't Stamp It 😨 (Part 13) #shorts",
+ "hook": "Max is the new manager and must stamp forty new names. Then a camera shows someone with his face asleep in his bed. 😨",
+ "cast": {
+  "hero": "boy",
+  "w": "worker"
+ },
+ "cold_open": "s7",
+ "keywords": [
+  "stamp",
+  "forty",
+  "names",
+  "factory",
+  "manager",
+  "list",
+  "screen",
+  "bedroom",
+  "face",
+  "smile",
+  "belt"
+ ],
+ "shots": [
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "behind_desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Max, you have 60 minutes before the bell. Stamp forty new names, or you never leave this factory. But whose names?",
+   "on": "hero",
+   "fx": [
+    "heartbeat@0.2"
+   ],
+   "light": "red",
+   "id": "s1"
+  },
+  {
+   "set": "office",
+   "cam": "desk",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "sit",
+     "at": "behind_desk",
+     "face": "desk_front",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "stand",
+     "at": "desk_front",
+     "face": "behind_desk"
+    }
+   ],
+   "text": "Forty empty lines. Forty kids who haven't even applied yet.",
+   "fx": [
+    "click@0.4"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "office",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "walk",
+     "at": "behind_desk",
+     "to": "center",
+     "mood": "scared"
+    }
+   ],
+   "text": "I dropped the stamp. I won't do it. I'm not him.",
+   "fx": [
+    "slam@0.3"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "office",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "w",
+     "act": "turn_head",
+     "at": "door",
+     "face": "center",
+     "mood": "happy"
+    }
+   ],
+   "text": "The tiny worker smiled, and spoke with the old manager's voice.",
+   "light": "flicker",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "office",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "w",
+     "act": "talk",
+     "at": "door",
+     "face": "center",
+     "mood": "happy"
+    }
+   ],
+   "text": "Every manager says that. Then the clock hits four.",
+   "on": "w",
+   "voice_role": "creature",
+   "fx": [
+    "drone@0.1"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "control",
+   "cam": "back",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "run",
+     "at": "door",
+     "to": "monitors",
+     "mood": "scared"
+    }
+   ],
+   "text": "I ran to the control room. Twenty four screens, all watching the belt.",
+   "fx": [
+    "buzz@0.3"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "control",
+   "cam": "screens",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "away"
+    }
+   ],
+   "text": "Then one screen showed my bedroom at home. Someone was sleeping in my bed.",
+   "light": "red",
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "control",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "turn_head",
+     "at": "monitors",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "He rolled over. He had my face. And a frozen smile.",
+   "on": "hero",
+   "fx": [
+    "heartbeat@0.1"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "hall",
+   "cam": "workers_back",
+   "actors": [],
+   "text": "Down on the belt, forty heads turned to the camera at once.",
+   "crowd": {
+    "heads": true
+   },
+   "fx": [
+    "rumble@0.1"
+   ],
+   "light": "dark",
+   "id": "s9"
+  },
+  {
+   "set": "control",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "hero",
+     "act": "stand",
+     "at": "monitors",
+     "face": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "w",
+     "act": "peek",
+     "at": "door",
+     "face": "monitors",
+     "mood": "happy"
+    }
+   ],
+   "text": "The tiny worker peeked in. If you won't fill the list, he will. Follow for part 14.",
+   "voice_role": "whisper",
+   "fx": [
+    "creak@0.1"
+   ],
+   "id": "s10"
+  }
+ ]
+}
