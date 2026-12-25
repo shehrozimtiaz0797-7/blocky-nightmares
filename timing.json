@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 43.931,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.832,
+   "text": "It's 11:58 PM. You're home alone. Then your phone buzzes."
+  },
+  {
+   "id": "s2",
+   "start": 5.632,
+   "dur": 1.315,
+   "text": "Are you still awake?"
+  },
+  {
+   "id": "s3",
+   "start": 7.326,
+   "dur": 2.031,
+   "text": "It's Mom. She works nights."
+  },
+  {
+   "id": "s4",
+   "start": 9.857,
+   "dur": 3.474,
+   "text": "I'm home early. Come downstairs."
+  },
+  {
+   "id": "s5",
+   "start": 13.711,
+   "dur": 1.671,
+   "text": "But you never heard the front door."
+  },
+  {
+   "id": "s6",
+   "start": 15.762,
+   "dur": 2.837,
+   "text": "Then another message. From Mom's work phone."
+  },
+  {
+   "id": "s7",
+   "start": 19.098,
+   "dur": 4.717,
+   "text": "Honey, my phone got stolen tonight. If it texts you, don't answer."
+  },
+  {
+   "id": "s8",
+   "start": 24.195,
+   "dur": 1.959,
+   "text": "Behind you, the stairs creak."
+  },
+  {
+   "id": "s9",
+   "start": 26.655,
+   "dur": 1.605,
+   "text": "Why aren't you coming down?"
+  },
+  {
+   "id": "s10",
+   "start": 28.64,
+   "dur": 3.918,
+   "text": "Then she sends a photo. It's your bedroom door. From the outside."
+  },
+  {
+   "id": "s11",
+   "start": 32.938,
+   "dur": 1.971,
+   "text": "And the handle starts to turn."
+  },
+  {
+   "id": "s12",
+   "start": 35.909,
+   "dur": 6.322,
+   "text": "What would you do? A, hide under the bed? Or B, climb out the window? Part two is coming today."
+  }
+ ]
+}
