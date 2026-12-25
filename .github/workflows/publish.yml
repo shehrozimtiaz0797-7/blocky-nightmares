@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Get the video
         run: |
-          mkdir -p out && curl -sfL -o out/final.mp4 "https://raw.githubusercontent.com/${{ github.repository }}/${{ inputs.sha }}/final.mp4"
+          mkdir -p out && curl -sfL --retry 6 --retry-delay 10 --retry-all-errors -o out/final.mp4 "https://raw.githubusercontent.com/${{ github.repository }}/${{ inputs.sha }}/final.mp4"
           ls -la out/final.mp4
           echo "OUT_SHA=${{ inputs.sha }}" >> $GITHUB_ENV
       - name: Upload to YouTube
