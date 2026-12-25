@@ -1,0 +1,42 @@
+name: Would You Survive - take old videos off the schedule (owner request only)
+# 25 Dec 2026: owner wants only the new phone style from now on. The videos stay PRIVATE on YouTube, nothing is deleted there.
+# Refuses public videos and any channel but Would You Survive?. Also removes the waiting TikTok posts given in buffer_posts.
+on:
+  workflow_dispatch:
+    inputs:
+      videos: {description: "comma list of video ids", required: true}
+      buffer_posts: {description: "comma list of waiting Buffer post ids", default: ""}
+permissions:
+  contents: read
+jobs:
+  off:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          A: ${{ secrets.WYS_YT_CLIENT_ID }}
+          B: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          C: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.WYS_BUFFER_API_KEY }}
+          CHANNEL: wys
+          VIDEOS: ${{ inputs.videos }}
+          POSTS: ${{ inputs.buffer_posts }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+          go = lambda u, d=None, h={}, m=None: json.load(urllib.request.urlopen(urllib.request.Request(u, d, h, method=m)))
+          t = go("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": os.environ["A"], "client_secret": os.environ["B"], "refresh_token": os.environ["C"], "grant_type": "refresh_token"}).encode())["access_token"]
+          H = {"Authorization": "Bearer " + t, "Content-Type": "application/json"}; Y = "https://www.googleapis.com/youtube/v3/"
+          me = go(Y + "channels?part=snippet&mine=true", None, H)["items"][0]
+          if "survive" not in me["snippet"]["title"].lower(): sys.exit("REFUSING: other channel")
+          for v in [x.strip() for x in os.environ["VIDEOS"].split(",") if x.strip()]:
+              it = go(Y + "videos?part=status,snippet&id=" + v, None, H)["items"]
+              if not it or it[0]["snippet"]["channelId"] != me["id"]: sys.exit("REFUSING: not this channel's video " + v)
+              s = it[0]["status"]
+              if s["privacyStatus"] == "public": print("public already, left as is", v); continue
+              b = {"id": v, "status": {k: s[k] for k in ("selfDeclaredMadeForKids", "embeddable", "license", "publicStatsViewable", "containsSyntheticMedia") if k in s}}
+              b["status"].update(privacyStatus="private", publishAt=None)
+              r = go(Y + "videos?part=status", json.dumps(b).encode(), H, "PUT")["status"]
+              print("OFF", v, r["privacyStatus"], r.get("publishAt"), "|", it[0]["snippet"]["title"])
+          PY
+          for p in $(echo "$POSTS" | tr ',' ' '); do python3 blocky/tiktok.py delete "$p"; done
