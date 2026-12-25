@@ -47,17 +47,20 @@ elif cid != CHANNEL_ID:
 
 title = story.TITLE if "#shorts" in story.TITLE.lower() else story.TITLE + " #shorts"
 hook = getattr(story, "HOOK", story.SHOTS[0]["text"])
-desc = (f"{hook}\n\n"
+DATA = getattr(story, "DATA", None) or {}
+_ch, _kw = DATA.get("choice") or {}, [k for k in DATA.get("keywords", []) if k]
+_ab = f"A: {_ch['a']}\nB: {_ch['b']}\n\n" if _ch.get("a") and _ch.get("b") else ""
+_ht = " ".join("#" + "".join(w for w in k.lower() if w.isalnum()) for k in _kw[:4])   # 25 Dec: every WYS video gets its own description and tags
+desc = (f"{hook}\n\n" + _ab +
         "What would YOU do? Comment your choice below and follow for Part 2. 😨\n"
         "A new animated horror story every day, and you decide what happens next.\n\n"
         "This story is fiction. Narration uses an AI voice.\n\n"
-        "#wouldyousurvive #whatwouldyoudo #horror #scarystories #horrorstory #animation #shorts") if WYS else (f"{hook}\n\n"
+        f"#wouldyousurvive #whatwouldyoudo #horror {_ht} #shorts") if WYS else (f"{hook}\n\n"
         "A short original 3D horror story from Blocky Nightmares. New scary stories every day.\n"
         "🔔 Subscribe so you don't miss the next part!\n\n"
         "This story is fiction. Narration uses an AI voice.\n\n"
         "#horror #scarystories #horrorstory #animation #3danimation #creepy #shorts")
-tags = ["would you survive", "what would you do", "horror story", "scary story", "animated horror", "horror shorts",
-        "choose your fate", "interactive story", "creepy story", "survival story"] if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
+tags = (_kw[:10] + ["would you survive", "what would you do", "horror story", "scary story"]) if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
                                "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
 if PUBLISH_AT:
