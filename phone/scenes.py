@@ -26,7 +26,7 @@ def font(c, s, b=True):
 
 def text(c, x, y, s, size, col, b=True, al="l"):
     font(c, size, b); w = c.text_extents(s)[4]
-    c.move_to(x - (w if al == "r" else w/2 if al == "c" else 0), y); c.set_source_rgba(*col); c.show_text(s); return w
+    c.move_to(x - (w if al == "r" else w/2 if al == "c" else 0), y); c.set_source_rgba(*col); c.show_text(s); c.new_path(); return w
 
 
 def lin(c, x0, y0, x1, y1, *st):
