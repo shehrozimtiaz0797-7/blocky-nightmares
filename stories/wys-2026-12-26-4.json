@@ -1,0 +1,129 @@
+{
+ "id": "wys-2026-12-26-4",
+ "style": "wys_phone",
+ "title": "Dad Is Outside… But Dad Is Also on the Phone 😨 (Part 2) #shorts",
+ "hook": "You ran to the front door and Dad is waving outside. Then your phone rings. It's Dad.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "room": {
+   "name": "Room 9",
+   "voice": "slow_man",
+   "color": "green",
+   "status": "school office"
+  },
+  "dad": {
+   "name": "Dad",
+   "voice": "man",
+   "color": "blue"
+  }
+ },
+ "choice": {
+  "a": "Go into Room 9",
+  "b": "Stay in the hallway"
+ },
+ "keywords": [
+  "locked in school",
+  "dad",
+  "room 9",
+  "phone call",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "school",
+   "light": "red",
+   "figure": "near",
+   "fx": [
+    "steps@0.4"
+   ],
+   "text": "You ran for the front door. It ran faster."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "dad",
+   "text": "I'm outside. Open the door."
+  },
+  {
+   "id": "s3",
+   "place": "street",
+   "figure": "far",
+   "light": "on",
+   "text": "You look through the glass. Dad is standing under the light."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "room",
+   "text": "Don't open it."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "me",
+   "chat": "room",
+   "text": "Why?"
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "room",
+   "strong": true,
+   "text": "Look at his hands."
+  },
+  {
+   "id": "s7",
+   "place": "street",
+   "figure": "near",
+   "light": "on",
+   "fx": [
+    "sting@0.4",
+    "heartbeat"
+   ],
+   "text": "He's closer now. He never moved his feet."
+  },
+  {
+   "id": "s8",
+   "view": "call",
+   "chat": "dad",
+   "text": "Then your phone rings. It's Dad."
+  },
+  {
+   "id": "s9",
+   "view": "call",
+   "who": "dad",
+   "text": "Sorry, I'm stuck in traffic. Five more minutes. Stay inside."
+  },
+  {
+   "id": "s10",
+   "place": "street",
+   "figure": "near",
+   "light": "flicker",
+   "fx": [
+    "knock@0.4"
+   ],
+   "text": "So who is at the door?"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "room",
+   "text": "Come to Room 9. I kept the others safe too."
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "who": "me",
+   "chat": "room",
+   "text": "The others?"
+  },
+  {
+   "id": "s13",
+   "place": "door",
+   "state": "open",
+   "figure": "near",
+   "text": "Room 9 slowly opens. What would you do? A, go into Room 9? Or B, stay in the hallway?"
+  }
+ ]
+}
