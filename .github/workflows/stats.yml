@@ -1,41 +1,50 @@
 name: Dashboard stats (YouTube)
 
-# Blocky Nightmares numbers for the live dashboard (khufia-ghar docs/live.html). Read-only on YouTube.
-# Writes stats.json to the "stats" branch (one commit, force-pushed, so the branch stays tiny).
+# Blocky Nightmares + Would You Survive? numbers for the dashboards (khufia-ghar docs/live.html and client.html). Read-only on YouTube.
+# 25 Dec: GitHub skips most 10-minute timers, so numbers were an hour old. Now each run refreshes every 5 min for ~55 min and then starts the next run
+# (same way as live-stats.yml of Empire Maps). The hourly timer is only a backup in case the chain stops.
+# Writes to the "stats" branch (one commit, force-pushed, so the branch stays tiny).
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: stats
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 62
     steps:
       - uses: actions/checkout@v4
-      - name: Read YouTube numbers
+      - name: Refresh every 5 minutes for about 55 minutes
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
-        run: |
-          mkdir -p /tmp/s && cd /tmp/s && python3 $GITHUB_WORKSPACE/blocky/stats.py
-      - name: Read YouTube numbers (Would You Survive?)
-        continue-on-error: true
-        env:
-          CHANNEL: wys
           WYS_YT_CLIENT_ID: ${{ secrets.WYS_YT_CLIENT_ID }}
           WYS_YT_CLIENT_SECRET: ${{ secrets.WYS_YT_CLIENT_SECRET }}
           WYS_YT_REFRESH_TOKEN: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
         run: |
-          mkdir -p /tmp/s && cd /tmp/s && python3 $GITHUB_WORKSPACE/blocky/stats.py
-      - name: Save to stats branch
-        run: |
-          cd /tmp/s
-          git init -q -b stats && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.json $(ls stats-wys.json 2>/dev/null) && git commit -qm "stats $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats
+          mkdir -p /tmp/s && cd /tmp/s
+          # keep the last good numbers if one channel fails in the first round
+          for f in stats.json stats-wys.json; do curl -sf -o $f "https://raw.githubusercontent.com/${{ github.repository }}/stats/$f" || rm -f $f; done
+          for i in $(seq 1 12); do
+            timeout 100 python3 $GITHUB_WORKSPACE/blocky/stats.py || echo "blocky failed this round"
+            CHANNEL=wys timeout 100 python3 $GITHUB_WORKSPACE/blocky/stats.py || echo "wys failed this round"
+            if [ -s stats.json ]; then
+              ( rm -rf .git && git init -q -b stats && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" \
+                && git add stats.json $(ls stats-wys.json 2>/dev/null) && git commit -qm "stats $(date -u +%FT%TZ)" \
+                && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stats ) || echo "push failed this round"
+            fi
+            [ "$i" -lt 12 ] && sleep 280
+          done
+          exit 0
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stats.yml --ref main -R "${{ github.repository }}" || echo "could not start the next run (the hourly timer will)"
