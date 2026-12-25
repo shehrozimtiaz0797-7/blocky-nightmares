@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 45.455,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 3.93,
+   "text": "You hid under the bed. Now the one who stole Mom's phone is in your room."
+  },
+  {
+   "id": "s2",
+   "start": 4.73,
+   "dur": 1.184,
+   "text": "I know you're home."
+  },
+  {
+   "id": "s3",
+   "start": 6.294,
+   "dur": 2.573,
+   "text": "The feet stop. Right next to your face."
+  },
+  {
+   "id": "s4",
+   "start": 9.247,
+   "dur": 2.476,
+   "text": "Your screen lights up. Mom's work phone."
+  },
+  {
+   "id": "s5",
+   "start": 12.223,
+   "dur": 4.245,
+   "text": "Stay quiet. Don't move. I'm almost there."
+  },
+  {
+   "id": "s6",
+   "start": 16.848,
+   "dur": 2.981,
+   "text": "Slowly, the feet turn around and leave."
+  },
+  {
+   "id": "s7",
+   "start": 20.209,
+   "dur": 3.978,
+   "text": "Then the house phone rings downstairs. It's Mom's real voice."
+  },
+  {
+   "id": "s8",
+   "start": 24.567,
+   "dur": 5.75,
+   "text": "Honey, I lost my phone. I'm at the police station. I'm coming home."
+  },
+  {
+   "id": "s9",
+   "start": 30.817,
+   "dur": 1.563,
+   "text": "Mom, is this you?"
+  },
+  {
+   "id": "s10",
+   "start": 32.76,
+   "dur": 2.837,
+   "text": "And honey? I don't have a work phone."
+  },
+  {
+   "id": "s11",
+   "start": 36.497,
+   "dur": 0.663,
+   "text": "Look up."
+  },
+  {
+   "id": "s12",
+   "start": 37.541,
+   "dur": 6.214,
+   "text": "Above you, the mattress moves. What would you do? A, look up? Or B, run for the door?"
+  }
+ ]
+}
