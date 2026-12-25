@@ -1,0 +1,126 @@
+{
+ "id": "wys-2026-12-26-3",
+ "style": "wys_phone",
+ "title": "I Got Locked in School… Then Room 9 Texted Me 😨 #shorts",
+ "hook": "The school doors just locked and you're still inside. Then Room 9 sends you a message.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "room": {
+   "name": "Room 9",
+   "voice": "slow_man",
+   "color": "green",
+   "status": "school office"
+  },
+  "dad": {
+   "name": "Dad",
+   "voice": "man",
+   "color": "blue"
+  }
+ },
+ "choice": {
+  "a": "Hide in a locker",
+  "b": "Run to the front door"
+ },
+ "keywords": [
+  "locked in school",
+  "school at night",
+  "room 9",
+  "text message"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "school",
+   "light": "on",
+   "fx": [
+    "slam@0.4"
+   ],
+   "text": "The school doors just locked. And you're still inside."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "me",
+   "chat": "dad",
+   "text": "Dad, I'm locked in school!"
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "who": "dad",
+   "text": "Stay by the front door. I'm coming. Ten minutes."
+  },
+  {
+   "id": "s4",
+   "place": "street",
+   "light": "on",
+   "text": "Outside, the street is empty."
+  },
+  {
+   "id": "s5",
+   "place": "school",
+   "light": "flicker",
+   "fx": [
+    "slam@0.6"
+   ],
+   "text": "Then the lights start to die. One by one."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "chat": "dad",
+   "notif": "room",
+   "text": "A new message. From Room 9."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "room",
+   "text": "You're not supposed to be here."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "who": "me",
+   "chat": "room",
+   "text": "Who is this?"
+  },
+  {
+   "id": "s9",
+   "place": "door",
+   "state": "feet",
+   "fx": [
+    "creak@0.5",
+    "heartbeat"
+   ],
+   "text": "Behind the door of Room 9, something moves."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "room",
+   "photo": {
+    "place": "school",
+    "figure": "near"
+   },
+   "fx": [
+    "sting@0.7"
+   ],
+   "text": "Then it sends a photo. It's the hallway. Right behind you."
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "room",
+   "strong": true,
+   "text": "Found you."
+  },
+  {
+   "id": "s12",
+   "place": "school",
+   "light": "red",
+   "figure": "near",
+   "text": "What would you do? A, hide in a locker? Or B, run to the front door? Part two is coming today."
+  }
+ ]
+}
