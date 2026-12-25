@@ -4,7 +4,7 @@ name: Would You Survive - take old videos off the schedule (owner request only)
 on:
   workflow_dispatch:
     inputs:
-      videos: {description: "comma list of video ids", required: true}
+      videos: {description: "comma list of video ids (needs a token with the youtube scope; the present one can only upload)", default: ""}
       buffer_posts: {description: "comma list of waiting Buffer post ids", default: ""}
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
           VIDEOS: ${{ inputs.videos }}
           POSTS: ${{ inputs.buffer_posts }}
         run: |
-          python3 - <<'PY'
+          [ -z "$VIDEOS" ] || python3 - <<'PY'
           import json, os, sys, urllib.parse, urllib.request, urllib.error
           def go(u, d=None, h={}, m=None):
               try: return json.load(urllib.request.urlopen(urllib.request.Request(u, d, h, method=m)))
