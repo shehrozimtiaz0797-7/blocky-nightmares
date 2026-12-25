@@ -1,5 +1,8 @@
 """Blocky Nightmares "town stories" kit (24 Dec 2026, owner asked for 2-2.5 min story videos in the style of popular
-blocky-town TikToks): what a long story may use. All sets and characters are original boxes (no outside assets).
+blocky-town TikToks): what a long story may use.
+WRITERS: first read the newest "Blocky Nightmares" ideas in https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/competitors/ideas.md
+(competitor watcher, updated daily). Learn the situation and hook type only, never copy.
+ All sets and characters are original boxes (no outside assets).
 Shared by blocky/town_build.py and the writers. Coordinates are relative to the set origin.
 Cameras: two keys (start, end), each (location, look-at). Special cams for any set: "close" and "follow_actor"
 (both need "on": an actor id in the shot).
