@@ -117,13 +117,13 @@ def chat(c, t, con):
     c.restore()
 
 
-def call(c, t, u, con):
+def call(c, t, u, con, talk=False):
     k = CON[con]; col = COL[k["color"]]; lin(c, 0, 0, 0, H, (0, *(v*.30 for v in col), 1), (1, .02, .02, .03, 1)); c.paint()
     for j in range(3): r = 170+((u*90+j*70) % 210); c.set_source_rgba(*col, .35*(1-(r-170)/210)); c.arc(540, 640, r, 0, 7); c.fill()
     c.set_source_rgb(*col); c.arc(540, 640, 165, 0, 7); c.fill(); text(c, 540, 700, k["name"][0].upper(), 170, (1, 1, 1, 1), al="c")
-    text(c, 540, 330, k["name"], 78, (1, 1, 1, 1), al="c"); text(c, 540, 400, "incoming call", 42, (.75, .75, .8, 1), False, "c")
+    text(c, 540, 330, k["name"], 78, (1, 1, 1, 1), al="c"); text(c, 540, 400, "on call" if talk else "incoming call", 42, (.75, .75, .8, 1), False, "c")
     for x, cc in ((300, (.80, .18, .18)), (780, (.20, .65, .32))):
-        c.set_source_rgb(*cc); c.arc(x, 1080, 88+5*math.sin(t*9), 0, 7); c.fill(); c.save(); c.translate(x, 1080); c.rotate(2.35 if x < 500 else 0); c.set_source_rgb(1, 1, 1); c.set_line_width(20); c.arc(0, 26, 44, 3.6, 5.8); c.stroke(); c.restore()
+        c.set_source_rgb(*cc); c.arc(x, 1080, 88+5*math.sin(t*9), 0, 7); c.fill(); c.save(); c.translate(x, 1080); c.rotate(2.35 if x < 500 else 0); c.set_source_rgb(1, 1, 1); c.set_line_width(20); c.new_path(); c.arc(0, 26, 44, 3.6, 5.8); c.stroke(); c.restore()
 
 
 def notif(c, p, t):
@@ -157,7 +157,7 @@ def frame(i):
         if t >= p["t0"]-p["pre"]: pi = k
     p = P[pi]; u = t-p["t0"]+p["pre"]; s, c = surf(); last = pi == len(P)-1
     if p["view"] == "chat": chat(c, t, p["chat"]); im = img(s)
-    elif p["view"] == "call": call(c, t, u, p["chat"]); im = img(s)
+    elif p["view"] == "call": call(c, t, u, p["chat"], p["who"] != "n"); im = img(s)
     else:
         q = P[pi-1] if pi else None; same = q is not None and q["view"] == "place" and all(q.get(k) == p.get(k) for k in ("place", "state", "figure")); draw(c, p["place"], p, t, u+(9 if same else 0), not same); im = img(s)
         z = (1.10-.03*u if pi % 2 else 1.02+.035*u) if not p.get("still") else 1.02; k = 0
