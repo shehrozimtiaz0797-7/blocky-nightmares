@@ -19,7 +19,7 @@
  },
  "choice": {
   "a": "Hide in a locker",
-  "b": "Run to the front door"
+  "b": "Run to the door"
  },
  "keywords": [
   "locked in school",
@@ -120,7 +120,7 @@
    "place": "school",
    "light": "red",
    "figure": "near",
-   "text": "What would you do? A, hide in a locker? Or B, run to the front door? Part two is coming today."
+   "text": "What would you do? A, hide in a locker? Or B, run to the door? Part two is coming today."
   }
  ]
 }
