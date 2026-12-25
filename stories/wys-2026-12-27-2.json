@@ -1,0 +1,129 @@
+{
+ "id": "wys-2026-12-27-2",
+ "style": "wys_phone",
+ "title": "Mom Doesn't Have a Work Phone… So Who Texted Me? 😨 (Part 2) #shorts",
+ "hook": "You hid under the bed. Mom's stolen phone knows you're home. But who is texting from her work phone?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "mom": {
+   "name": "Mom",
+   "voice": "slow_woman",
+   "color": "red"
+  },
+  "work": {
+   "name": "Mom's work phone",
+   "voice": "woman",
+   "color": "teal",
+   "status": "12:04 AM"
+  }
+ },
+ "choice": {
+  "a": "Look up",
+  "b": "Run for the door"
+ },
+ "keywords": [
+  "under the bed",
+  "home alone",
+  "text message",
+  "work phone",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "underbed",
+   "state": "feet",
+   "fx": [
+    "steps@0.3"
+   ],
+   "text": "You hid under the bed. Now the one who stole Mom's phone is in your room."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "mom",
+   "text": "I know you're home."
+  },
+  {
+   "id": "s3",
+   "place": "underbed",
+   "state": "still",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "The feet stop. Right next to your face."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "chat": "work",
+   "notif": "work",
+   "text": "Your screen lights up. Mom's work phone."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "work",
+   "text": "Stay quiet. Don't move. I'm almost there."
+  },
+  {
+   "id": "s6",
+   "place": "hallway",
+   "figure": "far",
+   "light": "flicker",
+   "fx": [
+    "steps@0.4"
+   ],
+   "text": "Slowly, the feet turn around and leave."
+  },
+  {
+   "id": "s7",
+   "place": "livingroom",
+   "state": "static",
+   "fx": [
+    "ring@0.05"
+   ],
+   "text": "Then the house phone rings downstairs. It's Mom's real voice."
+  },
+  {
+   "id": "s8",
+   "place": "stairs",
+   "voice": "real_mom",
+   "text": "Honey, I lost my phone. I'm at the police station. I'm coming home."
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "me",
+   "chat": "work",
+   "text": "Mom, is this you?"
+  },
+  {
+   "id": "s10",
+   "place": "stairs",
+   "figure": "far",
+   "pause": 0.9,
+   "fx": [
+    "sting@0.6"
+   ],
+   "voice": "real_mom",
+   "text": "And honey? I don't have a work phone."
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "work",
+   "strong": true,
+   "text": "Look up."
+  },
+  {
+   "id": "s12",
+   "place": "underbed",
+   "state": "empty",
+   "fx": [
+    "creak@0.1"
+   ],
+   "text": "Above you, the mattress moves. What would you do? A, look up? Or B, run for the door?"
+  }
+ ]
+}
