@@ -1,0 +1,131 @@
+{
+ "id": "wys-2026-12-25-5",
+ "style": "wys_phone",
+ "title": "My Own Number Texted Me: Don't Get in the Elevator 😨 #shorts",
+ "hook": "Your own number just texted you: Don't get in the elevator. You're holding the phone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "you": {
+   "name": "You",
+   "voice": "robot",
+   "color": "purple",
+   "status": "your own number"
+  }
+ },
+ "choice": {
+  "a": "Open the door",
+  "b": "Run back up"
+ },
+ "keywords": [
+  "elevator",
+  "my own number",
+  "text message",
+  "stairs"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "elevator",
+   "state": "closed",
+   "floor": "7",
+   "fx": [
+    "ding@0.1"
+   ],
+   "text": "Your own number just texted you. And you're holding the phone."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "you",
+   "text": "Don't get in the elevator."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "who": "me",
+   "chat": "you",
+   "text": "Who is this?"
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "you",
+   "text": "You. Eleven minutes from now."
+  },
+  {
+   "id": "s5",
+   "place": "elevator",
+   "state": "open",
+   "floor": "7",
+   "text": "The doors open. It's empty. It looks fine."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "chat": "you",
+   "photo": {
+    "place": "elevator",
+    "state": "open",
+    "figure": "near",
+    "floor": "7"
+   },
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "Then it sends a photo. Same elevator. Not empty."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "you",
+   "text": "Good. Now take the stairs. Run."
+  },
+  {
+   "id": "s8",
+   "place": "stairs",
+   "fx": [
+    "steps@0.2"
+   ],
+   "text": "You run down. Floor six. Floor five."
+  },
+  {
+   "id": "s9",
+   "place": "stairs",
+   "figure": "far",
+   "fx": [
+    "steps@0.3",
+    "heartbeat"
+   ],
+   "text": "Somebody above you is running too."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "you",
+   "strong": true,
+   "text": "Stop at floor three. Go through the door."
+  },
+  {
+   "id": "s11",
+   "place": "door",
+   "state": "feet",
+   "fx": [
+    "knock@0.5"
+   ],
+   "text": "But something is knocking. From the other side."
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "who": "you",
+   "strong": true,
+   "text": "Sorry. I was never you."
+  },
+  {
+   "id": "s13",
+   "place": "stairs",
+   "figure": "near",
+   "text": "The steps above you stop. What would you do? A, open the door? Or B, run back up?"
+  }
+ ]
+}
