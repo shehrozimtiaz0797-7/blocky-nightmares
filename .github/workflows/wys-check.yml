@@ -1,0 +1,31 @@
+name: Would You Survive - why no views (read-only)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read video and channel status
+        env:
+          A: ${{ secrets.WYS_YT_CLIENT_ID }}
+          B: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          C: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          D: ${{ secrets.YT_CLIENT_ID }}
+          E: ${{ secrets.YT_CLIENT_SECRET }}
+          F: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request, urllib.error
+          def run(name, i, s, r):
+              try:
+                  t = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": i, "client_secret": s, "refresh_token": r, "grant_type": "refresh_token"}).encode())))["access_token"]
+                  g = lambda p: json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/" + p, headers={"Authorization": "Bearer " + t})))
+                  c = g("channels?part=snippet,status,statistics,contentDetails&mine=true")["items"][0]
+                  print("==", name, c["snippet"]["title"], c["snippet"]["publishedAt"], c["snippet"].get("country"), c["status"], c["statistics"])
+                  ids = [x["contentDetails"]["videoId"] for x in g("playlistItems?part=contentDetails&maxResults=20&playlistId=" + c["contentDetails"]["relatedPlaylists"]["uploads"])["items"]]
+                  for v in g("videos?part=snippet,status,contentDetails,statistics&id=" + ",".join(ids))["items"]:
+                      print(v["id"], v["snippet"]["publishedAt"], v["contentDetails"]["duration"], json.dumps(v["status"]), "rating", v["contentDetails"].get("contentRating"), "region", v["contentDetails"].get("regionRestriction"), "views", v["statistics"].get("viewCount"))
+              except urllib.error.HTTPError as e: print(name, e.code, e.read()[:300])
+          run("WYS", *[os.environ[k] for k in "ABC"]); run("BLOCKY", *[os.environ[k] for k in "DEF"])
+          PY
