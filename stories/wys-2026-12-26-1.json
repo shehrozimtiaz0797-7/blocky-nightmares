@@ -1,235 +1,126 @@
 {
  "id": "wys-2026-12-26-1",
- "title": "Detention Ended at 5… Then an Unknown Number Sent Me Rules 😨 #shorts",
- "hook": "You're the last kid in detention at 5:01, but an unknown number texts you: Never leave this room. Why?",
- "cast": {
-  "hero": "girl",
-  "teacher": "woman",
-  "thing": "shadow"
+ "style": "wys_phone",
+ "title": "My Friend Texted: Who's Behind You? 😨 #shorts",
+ "hook": "Your friend across the street can see someone standing behind you. You're home alone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "zoe": {
+   "name": "Zoe",
+   "voice": "girl",
+   "color": "pink"
+  },
+  "zmom": {
+   "name": "Zoe's mom",
+   "voice": "girl",
+   "color": "amber"
+  }
  },
  "choice": {
-  "a": "Stay hidden",
-  "b": "Run for the exit",
-  "shot": "s10"
+  "a": "Call the police",
+  "b": "Hide in the closet"
  },
  "keywords": [
-  "detention",
-  "school",
-  "text",
-  "rules",
-  "unknown number",
-  "teacher",
-  "locker",
-  "what would you do"
+  "best friend",
+  "home alone",
+  "window",
+  "text message"
  ],
  "shots": [
   {
    "id": "s1",
-   "set": "office",
-   "cam": "wide",
-   "text": "You're the last kid in detention at 5:01, but an unknown number texts you: Never leave this room. Why?",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "sit",
-     "at": "desk_front",
-     "face": "camera",
-     "mood": "neutral"
-    }
-   ],
-   "fx": [
-    "ding@0.6"
-   ]
+   "place": "bedroom",
+   "clock": "9:47",
+   "figure": "near",
+   "buzz": 0.2,
+   "text": "Your friend across the street just texted you. She can see someone behind you."
   },
   {
    "id": "s2",
-   "set": "office",
-   "cam": "desk",
-   "text": "Mrs. Hale went to make copies. Ten minutes, she said. That was forty minutes ago.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "sit",
-     "at": "desk_front",
-     "face": "door",
-     "mood": "neutral"
-    }
-   ],
-   "fx": [
-    "click"
-   ]
+   "view": "chat",
+   "who": "zoe",
+   "text": "Who is that in your room?"
   },
   {
    "id": "s3",
-   "set": "office",
-   "cam": "close",
-   "on": "hero",
-   "text": "Second text: If someone calls your name in the hallway, it is not her.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "desk_front",
-     "face": "camera",
-     "mood": "scared"
-    }
-   ],
-   "fx": [
-    "ding@0.2"
-   ]
+   "view": "chat",
+   "who": "me",
+   "chat": "zoe",
+   "text": "Nobody. I'm home alone."
   },
   {
    "id": "s4",
-   "set": "corridor",
-   "cam": "toward",
-   "text": "Then her voice came from the far end of the hallway, sweetly calling my name.",
-   "actors": [
-    {
-     "who": "teacher",
-     "act": "stand",
-     "at": "far",
-     "face": "camera",
-     "mood": "happy"
-    }
-   ],
-   "fx": [
-    "creak"
-   ],
-   "light": "flicker"
+   "view": "chat",
+   "who": "zoe",
+   "strong": true,
+   "text": "Then don't turn around."
   },
   {
    "id": "s5",
-   "set": "corridor",
-   "cam": "follow",
-   "text": "I peeked out. She was smiling and waving. She never blinked.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "peek",
-     "at": "start",
-     "face": "far",
-     "mood": "scared"
-    },
-    {
-     "who": "teacher",
-     "act": "stand",
-     "at": "far",
-     "face": "camera",
-     "mood": "happy"
-    }
-   ],
+   "view": "chat",
+   "chat": "zoe",
+   "photo": {
+    "place": "window",
+    "figure": "near"
+   },
    "fx": [
-    "heartbeat"
-   ]
+    "sting@0.7"
+   ],
+   "text": "She sends a photo of your window. You're not the only one in it."
   },
   {
    "id": "s6",
-   "set": "corridor",
-   "cam": "low",
-   "text": "Third text: When the lights turn red, hide.",
-   "actors": [
-    {
-     "who": "teacher",
-     "act": "walk",
-     "at": "far",
-     "to": "mid",
-     "mood": "happy"
-    }
-   ],
-   "fx": [
-    "sting@0.3"
-   ],
-   "light": "red"
+   "place": "bedroom",
+   "clock": "9:47",
+   "phone": false,
+   "text": "You turn around. The room is empty."
   },
   {
    "id": "s7",
-   "set": "lockers",
-   "cam": "wide",
-   "text": "I ran into the locker room and squeezed into locker four.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "hide",
-     "at": "entrance",
-     "to": "locker_4",
-     "mood": "scared"
-    }
-   ],
-   "fx": [
-    "slam@0.8"
-   ],
-   "light": "red"
+   "view": "chat",
+   "who": "zoe",
+   "text": "It ducked when you moved."
   },
   {
    "id": "s8",
-   "set": "lockers",
-   "cam": "slits",
-   "locker": 4,
-   "text": "Outside the vents she whispered: Detention is over, sweetie. Come out.",
-   "actors": [
-    {
-     "who": "teacher",
-     "act": "stand",
-     "at": "middle",
-     "face": "locker_4",
-     "mood": "happy"
-    }
-   ],
-   "fx": [
-    "heartbeat"
-   ],
-   "voice_role": "whisper",
-   "light": "dark"
+   "view": "chat",
+   "who": "zoe",
+   "text": "Come to my house. Now."
   },
   {
    "id": "s9",
-   "set": "lockers",
-   "cam": "close",
-   "on": "hero",
-   "text": "Then one last text: Mrs. Hale went home at three.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "locker_4",
-     "face": "camera",
-     "mood": "scared"
-    }
-   ],
-   "fx": [
-    "buzz@0.2",
-    "sting@0.8"
-   ],
-   "light": "dark"
+   "view": "call",
+   "chat": "zmom",
+   "text": "Then your phone rings. It's Zoe's mom."
   },
   {
    "id": "s10",
-   "set": "lockers",
-   "cam": "wide",
-   "text": "What would you do? Stay hidden, or run for the exit? Comment for part two.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "locker_4",
-     "face": "camera",
-     "mood": "scared"
-    },
-    {
-     "who": "teacher",
-     "act": "stand",
-     "at": "middle",
-     "face": "locker_4",
-     "mood": "happy"
-    }
+   "view": "call",
+   "who": "zmom",
+   "text": "Hey, it's Zoe! I lost my phone. We're at Grandma's all weekend."
+  },
+  {
+   "id": "s11",
+   "place": "street",
+   "figure": "far",
+   "light": "on",
+   "fx": [
+    "heartbeat"
    ],
-   "fx": [],
-   "light": "dark"
+   "text": "So who is standing outside her house?"
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "who": "zoe",
+   "strong": true,
+   "text": "Hurry. The door is open."
+  },
+  {
+   "id": "s13",
+   "place": "window",
+   "figure": "far",
+   "text": "What would you do? A, call the police? Or B, hide in the closet? Part two is coming today."
   }
- ],
- "cold_open": "none",
- "style": "wys",
- "voice": "en-US-AvaMultilingualNeural",
- "rate": "+4%",
- "pitch": "+0Hz"
+ ]
 }
