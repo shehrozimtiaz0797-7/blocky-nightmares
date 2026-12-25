@@ -1,4 +1,5 @@
 name: Blocky Nightmares render
+run-name: render ${{ inputs.story }} ${{ inputs.mode }}
 on:
   workflow_dispatch:
     inputs:
