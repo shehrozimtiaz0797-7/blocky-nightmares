@@ -187,7 +187,7 @@ def frame(i):
 def sound():
     n = int(T*SR); v = np.zeros(n+SR*2, np.float32); fx = np.zeros(n+SR*2, np.float32); tt = np.arange(n+SR*2)/SR
     for p in P: i = int(p["t0"]*SR); v[i:i+len(p["pcm"])] += p["pcm"][:len(v)-i]
-    half = P[len(P)//2]["t0"]; fx += (.055*np.sin(2*np.pi*55*tt)+.04*np.sin(2*np.pi*82.6*tt+np.sin(tt*.7))+.02*np.sin(2*np.pi*116.5*tt)*(tt > half))*np.clip(tt/2, 0, 1)
+    half = P[len(P)//2]["t0"]; low = (.055*np.sin(2*np.pi*55*tt)+.04*np.sin(2*np.pi*82.6*tt+np.sin(tt*.7))+.02*np.sin(2*np.pi*116.5*tt)*(tt > half))*np.clip(tt/2, 0, 1)
     def e(d): return np.arange(int(d*SR))/SR
     def add(at, s): i = max(0, int(at*SR)); s = s[:max(0, len(fx)-i)]; fx[i:i+len(s)] += s
     def hit(k, a):
@@ -222,7 +222,8 @@ def sound():
             k, _, at = f.partition("@")
             if k == "heartbeat" and beat: continue
             beat = beat or k == "heartbeat"; hit(k, p["t0"]+float(at or .1)*(p["end"]-p["t0"]))
-    m = np.clip(v+fx*.8, -1, 1)[:n]
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "blocky")); import voicefirst as VF   # 26 Dec (owner): the voice clearly over music and effects
+    m = np.clip(v+VF.under(v, low*.8, SR, *VF.MUSIC)+VF.under(v, fx*.8, SR, *VF.FX, win=.15), -1, 1)[:n]
     with wave.open(f"{OUT}/a.wav", "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((m*32000).astype(np.int16).tobytes())
 
 
@@ -246,7 +247,7 @@ if __name__ == "__main__":
     [x.start() for x in pr_]; sound(); [x.join() for x in pr_]
     if any(x.exitcode for x in pr_): sys.exit("a part failed")
     open(f"{OUT}/l.txt", "w").write("".join(f"file 'p{k}.mp4'\n" for k in range(n)))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", f"{OUT}/l.txt", "-i", f"{OUT}/a.wav", "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", f"{OUT}/final.mp4"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", f"{OUT}/l.txt", "-i", f"{OUT}/a.wav", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", f"{OUT}/final.mp4"], check=True)
     got = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{OUT}/final.mp4"], capture_output=True, text=True).stdout)
     if abs(got-T) > 1: sys.exit(f"cut-off video: {got} of {T}")
     print("done", got, os.path.getsize(f"{OUT}/final.mp4")//1000, "KB")
