@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 42.741,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 2.668,
+   "text": "You ran for the front door. It ran faster."
+  },
+  {
+   "id": "s2",
+   "start": 3.468,
+   "dur": 2.812,
+   "text": "I'm outside. Open the door."
+  },
+  {
+   "id": "s3",
+   "start": 6.661,
+   "dur": 3.185,
+   "text": "You look through the glass. Dad is standing under the light."
+  },
+  {
+   "id": "s4",
+   "start": 10.346,
+   "dur": 1.198,
+   "text": "Don't open it."
+  },
+  {
+   "id": "s5",
+   "start": 12.044,
+   "dur": 0.537,
+   "text": "Why?"
+  },
+  {
+   "id": "s6",
+   "start": 13.082,
+   "dur": 1.46,
+   "text": "Look at his hands."
+  },
+  {
+   "id": "s7",
+   "start": 14.921,
+   "dur": 2.776,
+   "text": "He's closer now. He never moved his feet."
+  },
+  {
+   "id": "s8",
+   "start": 18.078,
+   "dur": 2.2,
+   "text": "Then your phone rings. It's Dad."
+  },
+  {
+   "id": "s9",
+   "start": 20.777,
+   "dur": 5.505,
+   "text": "Sorry, I'm stuck in traffic. Five more minutes. Stay inside."
+  },
+  {
+   "id": "s10",
+   "start": 26.662,
+   "dur": 1.238,
+   "text": "So who is at the door?"
+  },
+  {
+   "id": "s11",
+   "start": 28.4,
+   "dur": 4.288,
+   "text": "Come to Room 9. I kept the others safe too."
+  },
+  {
+   "id": "s12",
+   "start": 33.188,
+   "dur": 0.863,
+   "text": "The others?"
+  },
+  {
+   "id": "s13",
+   "start": 34.431,
+   "dur": 6.611,
+   "text": "Room 9 slowly opens. What would you do? A, go into Room 9? Or B, stay in the hallway?"
+  }
+ ]
+}
