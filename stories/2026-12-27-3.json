@@ -1,0 +1,572 @@
+{
+ "id": "2026-12-27-3",
+ "style": "town",
+ "series": "town_rule",
+ "part": 2,
+ "title": "Something Knocked on Lily's Door After 9 PM 😨 (Part 2) #shorts",
+ "hook": "Something knocked on Lily's door after 9 PM. I broke my town's only rule to save her, and now there's a fresh grave with my initial on it.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "window",
+  "lily",
+  "rule",
+  "grave",
+  "mayor",
+  "crowe",
+  "midnight",
+  "voice",
+  "outside"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_2"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "bgm",
+    "knock@0.5",
+    "sting@0.85"
+   ],
+   "text": "In my town, you never open your door after 9 PM. But last night, it knocked at my best friend Lily's house. What I did next was worse.",
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "text": "I'm Max. I watched from my bedroom window. Something stood on Lily's porch, knocking slow.",
+   "fx": [
+    "knock@0.4",
+    "knock@0.7"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_2"
+    ],
+    "face": "camera"
+   },
+   "voice_role": "man",
+   "fx": [
+    "knock@0.1",
+    "knock@0.4"
+   ],
+   "text": "Lily, sweetie, it's Dad. I forgot my keys. Let me in.",
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.15"
+   ],
+   "text": "A text from Lily buzzed in. Dad's away on a trip. Who is at my door?",
+   "id": "s4"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "angry"
+    }
+   ],
+   "clock": "9:14",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "The rule says never open your door after nine. It says nothing about windows.",
+   "id": "s5"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch",
+     "to": "lawn",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "creak@0.1"
+   ],
+   "text": "So I slid my window open, climbed onto the porch roof, and dropped onto the frozen lawn.",
+   "id": "s6"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "to": "sidewalk_far",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "I ran toward Lily's house as fast as I could.",
+   "id": "s7"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "road_far",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "text": "Halfway there, the knocking stopped. Every porch on the street was empty.",
+   "id": "s8",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.3"
+   ],
+   "text": "Except one. Our neighbor, Mrs. Hale, was standing on her lawn. Outside. After nine.",
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "neighbor",
+   "voice_role": "whisper",
+   "text": "She whispered, go home, Max. It was never knocking for Lily. It knocks to bring someone outside.",
+   "id": "s10",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "porch_side",
+     "act": "knock"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "knock@0.4",
+    "knock@0.6"
+   ],
+   "text": "Then I heard it. Knock. Knock. Knock. Coming from my own house.",
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.2"
+   ],
+   "text": "Mom, it's me, Max. I got locked out. Please, open the door.",
+   "id": "s12"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "It was using my voice. And through the glass, I saw Mom walking to the door.",
+   "id": "s13"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.3"
+   ],
+   "text": "I texted her, shaking. Mom, don't open it. That isn't me.",
+   "id": "s14"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "lawn",
+     "act": "turn_head",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "rumble@0.2"
+   ],
+   "text": "Her hand stopped on the lock. And the thing on our porch slowly turned its head. Toward me.",
+   "id": "s15"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "to": "center",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "slam@0.7"
+   ],
+   "text": "I ran. I climbed back up the porch roof, crawled through my window, and slammed it shut.",
+   "id": "s16"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "clock": "11:59",
+   "clock_to": "12:00",
+   "fx": [
+    "click@0.5"
+   ],
+   "text": "The clock flipped to midnight. Outside, everything went silent.",
+   "id": "s17"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "away"
+    },
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "text": "The next day, Mayor Crowe was waiting for me on the town hall steps, with that frozen smile.",
+   "id": "s18",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "steps",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "fx": [
+    "sting@0.8"
+   ],
+   "text": "He said, you were outside after nine, son. Rule breakers get a visit. Somewhere you can't lock.",
+   "id": "s19"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "text": "At school, Lily was okay, but pale. The thing at her door knew her dad's secret nickname for her.",
+   "id": "s20",
+   "fx": []
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "gate",
+     "to": "path",
+     "act": "walk"
+    },
+    {
+     "who": "hero",
+     "at": "right",
+     "face": "lily"
+    }
+   ],
+   "fx": [
+    "creak@0.1"
+   ],
+   "text": "After class, we went back to the old graveyard, to Crowe's grave.",
+   "id": "s21"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "fx": [
+    "drone"
+   ],
+   "text": "Behind it were three small stones with no names. Just the date those three kids went missing.",
+   "id": "s22"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "path",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "path",
+     "face": "old_grave"
+    },
+    {
+     "who": "hero",
+     "at": "left",
+     "face": "old_grave",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "rumble@0.3"
+   ],
+   "text": "And next to them, a fourth stone. Brand new. The carving was still fresh.",
+   "id": "s23"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "fx": [
+    "sting@0.25"
+   ],
+   "text": "The date on it was tonight. And under the date was one letter. M.",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "clock": "9:00",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "That night, I locked everything. Door. Window. Clock at nine.",
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.2",
+    "knock@0.45",
+    "knock@0.7"
+   ],
+   "text": "Then the knocking came. Not at the door. At my window. Upstairs.",
+   "id": "s26"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "whisper",
+   "fx": [
+    "knock@0.6"
+   ],
+   "text": "Max, it's Lily. Please let me in. It's right behind me.",
+   "id": "s27"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.1",
+    "sting@0.7"
+   ],
+   "text": "Then my phone buzzed. A text from Lily. I'm home, in bed. Whatever you do, don't open the window.",
+   "id": "s28"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "fx": [
+    "knock@0.3"
+   ],
+   "text": "Would you open the window, or trust the text? Follow for part three.",
+   "id": "s29"
+  }
+ ]
+}
