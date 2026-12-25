@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 47.603,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 3.353,
+   "text": "You hid in the closet. Then the front door opened downstairs."
+  },
+  {
+   "id": "s2",
+   "start": 4.153,
+   "dur": 1.769,
+   "text": "I can see your phone light."
+  },
+  {
+   "id": "s3",
+   "start": 6.302,
+   "dur": 1.851,
+   "text": "Slow steps come up the stairs."
+  },
+  {
+   "id": "s4",
+   "start": 8.534,
+   "dur": 2.861,
+   "text": "Zoe's mom calls. You whisper: help."
+  },
+  {
+   "id": "s5",
+   "start": 11.894,
+   "dur": 4.922,
+   "text": "Police are coming. Two minutes. Don't move."
+  },
+  {
+   "id": "s6",
+   "start": 17.196,
+   "dur": 1.683,
+   "text": "The steps stop outside your room."
+  },
+  {
+   "id": "s7",
+   "start": 19.259,
+   "dur": 2.212,
+   "text": "The handle turns. Slowly."
+  },
+  {
+   "id": "s8",
+   "start": 22.271,
+   "dur": 2.016,
+   "text": "Two minutes is a long time."
+  },
+  {
+   "id": "s9",
+   "start": 24.667,
+   "dur": 3.329,
+   "text": "It walks past the closet. So close you hear it breathe."
+  },
+  {
+   "id": "s10",
+   "start": 28.496,
+   "dur": 1.125,
+   "text": "Are they here yet?"
+  },
+  {
+   "id": "s11",
+   "start": 30.121,
+   "dur": 4.349,
+   "text": "Yes! They're outside. Come out now!"
+  },
+  {
+   "id": "s12",
+   "start": 34.85,
+   "dur": 4.111,
+   "text": "You look. The street is dark. No police. No lights."
+  },
+  {
+   "id": "s13",
+   "start": 39.341,
+   "dur": 6.562,
+   "text": "So who has her mom's phone? What would you do? A, come out? Or B, stay in the closet?"
+  }
+ ]
+}
