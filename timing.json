@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 48.829,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.219,
+   "text": "Your friend across the street just texted you. She can see someone behind you."
+  },
+  {
+   "id": "s2",
+   "start": 5.019,
+   "dur": 1.56,
+   "text": "Who is that in your room?"
+  },
+  {
+   "id": "s3",
+   "start": 7.079,
+   "dur": 2.762,
+   "text": "Nobody. I'm home alone."
+  },
+  {
+   "id": "s4",
+   "start": 10.342,
+   "dur": 1.717,
+   "text": "Then don't turn around."
+  },
+  {
+   "id": "s5",
+   "start": 12.438,
+   "dur": 3.449,
+   "text": "She sends a photo of your window. You're not the only one in it."
+  },
+  {
+   "id": "s6",
+   "start": 16.268,
+   "dur": 2.284,
+   "text": "You turn around. The room is empty."
+  },
+  {
+   "id": "s7",
+   "start": 19.052,
+   "dur": 1.599,
+   "text": "It ducked when you moved."
+  },
+  {
+   "id": "s8",
+   "start": 21.151,
+   "dur": 2.656,
+   "text": "Come to my house. Now."
+  },
+  {
+   "id": "s9",
+   "start": 24.187,
+   "dur": 2.692,
+   "text": "Then your phone rings. It's Zoe's mom."
+  },
+  {
+   "id": "s10",
+   "start": 27.38,
+   "dur": 6.784,
+   "text": "Hey, it's Zoe! I lost my phone. We're at Grandma's all weekend."
+  },
+  {
+   "id": "s11",
+   "start": 34.543,
+   "dur": 2.512,
+   "text": "So who is standing outside her house?"
+  },
+  {
+   "id": "s12",
+   "start": 37.556,
+   "dur": 2.799,
+   "text": "Hurry. The door is open."
+  },
+  {
+   "id": "s13",
+   "start": 40.735,
+   "dur": 6.394,
+   "text": "What would you do? A, call the police? Or B, hide in the closet? Part two is coming today."
+  }
+ ]
+}
