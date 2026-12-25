@@ -23,9 +23,11 @@ jobs:
           POSTS: ${{ inputs.buffer_posts }}
         run: |
           python3 - <<'PY'
-          import json, os, sys, urllib.parse, urllib.request
-          go = lambda u, d=None, h={}, m=None: json.load(urllib.request.urlopen(urllib.request.Request(u, d, h, method=m)))
-          t = go("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": os.environ["A"], "client_secret": os.environ["B"], "refresh_token": os.environ["C"], "grant_type": "refresh_token"}).encode())["access_token"]
+          import json, os, sys, urllib.parse, urllib.request, urllib.error
+          def go(u, d=None, h={}, m=None):
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(u, d, h, method=m)))
+              except urllib.error.HTTPError as e: print("HTTP", e.code, u.split("?")[0], e.read()[:500]); raise
+          _tok = go("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": os.environ["A"], "client_secret": os.environ["B"], "refresh_token": os.environ["C"], "grant_type": "refresh_token"}).encode()); t = _tok["access_token"]; print("scope", _tok.get("scope"))
           H = {"Authorization": "Bearer " + t, "Content-Type": "application/json"}; Y = "https://www.googleapis.com/youtube/v3/"
           me = go(Y + "channels?part=snippet&mine=true", None, H)["items"][0]
           if "survive" not in me["snippet"]["title"].lower(): sys.exit("REFUSING: other channel")
