@@ -1,0 +1,121 @@
+{
+ "id": "wys-2026-12-27-1",
+ "style": "wys_phone",
+ "title": "Mom Texted Me to Come Downstairs… She Wasn't Home 😨 #shorts",
+ "hook": "It's 11:58 PM. You're home alone. Then Mom texts you: Come downstairs.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "mom": {
+   "name": "Mom",
+   "voice": "slow_woman",
+   "color": "red"
+  },
+  "work": {
+   "name": "Mom's work phone",
+   "voice": "woman",
+   "color": "teal",
+   "status": "11:59 PM"
+  }
+ },
+ "choice": {
+  "a": "Hide under the bed",
+  "b": "Climb out the window"
+ },
+ "keywords": [
+  "home alone",
+  "text message",
+  "mom",
+  "stolen phone",
+  "bedroom door"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "bedroom",
+   "clock": "11:58",
+   "buzz": 2.6,
+   "text": "It's 11:58 PM. You're home alone. Then your phone buzzes."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "mom",
+   "text": "Are you still awake?"
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "chat": "mom",
+   "text": "It's Mom. She works nights."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "mom",
+   "text": "I'm home early. Come downstairs."
+  },
+  {
+   "id": "s5",
+   "place": "stairs",
+   "text": "But you never heard the front door."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "chat": "mom",
+   "notif": "work",
+   "text": "Then another message. From Mom's work phone."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "work",
+   "text": "Honey, my phone got stolen tonight. If it texts you, don't answer."
+  },
+  {
+   "id": "s8",
+   "place": "door",
+   "state": "feet",
+   "fx": [
+    "creak@0.4"
+   ],
+   "text": "Behind you, the stairs creak."
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "mom",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Why aren't you coming down?"
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "mom",
+   "photo": {
+    "place": "door"
+   },
+   "text": "Then she sends a photo. It's your bedroom door. From the outside."
+  },
+  {
+   "id": "s11",
+   "place": "handle",
+   "state": "turn",
+   "pause": 1.0,
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "And the handle starts to turn."
+  },
+  {
+   "id": "s12",
+   "place": "door",
+   "state": "open",
+   "figure": "near",
+   "text": "What would you do? A, hide under the bed? Or B, climb out the window? Part two is coming today."
+  }
+ ]
+}
