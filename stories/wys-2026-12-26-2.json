@@ -1,253 +1,128 @@
 {
  "id": "wys-2026-12-26-2",
- "title": "Dad Said Never Open the Door… Then Someone Knocked 3 Times 😨 #shorts",
- "hook": "You're babysitting at Dad's office at 9 PM. Dad said never open the door, but your brother keeps waving at it. Why?",
- "cast": {
-  "hero": "girl",
-  "leo": "boy",
-  "dad": "man",
-  "thing": "shadow"
+ "style": "wys_phone",
+ "title": "I Hid in the Closet… It Was Still Texting Me 😨 (Part 2) #shorts",
+ "hook": "You hid in the closet. Then the front door opened downstairs, and Zoe's lost phone texted you again.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "zoe": {
+   "name": "Zoe",
+   "voice": "girl",
+   "color": "pink"
+  },
+  "zmom": {
+   "name": "Zoe's mom",
+   "voice": "girl",
+   "color": "amber"
+  }
  },
  "choice": {
-  "a": "Open the door",
-  "b": "Hold it shut",
-  "shot": "s10"
+  "a": "Come out",
+  "b": "Stay in the closet"
  },
  "keywords": [
-  "babysitting",
-  "little brother",
-  "dad",
-  "office",
-  "knock",
-  "imaginary friend",
-  "door",
-  "what would you do"
+  "closet",
+  "hiding",
+  "home alone",
+  "stolen phone",
+  "police"
  ],
  "shots": [
   {
    "id": "s1",
-   "set": "office",
-   "cam": "wide",
-   "text": "You're babysitting at Dad's office at 9 PM. Dad said never open the door, but your brother keeps waving at it. Why?",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "sit",
-     "at": "desk_front",
-     "face": "window",
-     "mood": "neutral"
-    },
-    {
-     "who": "leo",
-     "act": "stand",
-     "at": "window",
-     "face": "door",
-     "mood": "happy"
-    }
+   "place": "closet",
+   "fx": [
+    "creak@0.6"
    ],
-   "fx": []
+   "text": "You hid in the closet. Then the front door opened downstairs."
   },
   {
    "id": "s2",
-   "set": "office",
-   "cam": "desk",
-   "text": "Dad had a late meeting upstairs. Keep Leo in here, he said.",
-   "actors": [
-    {
-     "who": "dad",
-     "act": "talk",
-     "at": "behind_desk",
-     "face": "desk_front",
-     "mood": "neutral"
-    },
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "desk_front",
-     "face": "behind_desk",
-     "mood": "neutral"
-    }
-   ],
-   "fx": []
+   "view": "chat",
+   "who": "zoe",
+   "text": "I can see your phone light."
   },
   {
    "id": "s3",
-   "set": "office",
-   "cam": "wide",
-   "text": "Leo said his new friend lives in the hallway. He's very tall.",
-   "actors": [
-    {
-     "who": "leo",
-     "act": "talk",
-     "at": "center",
-     "face": "door",
-     "mood": "happy"
-    },
-    {
-     "who": "hero",
-     "act": "sit",
-     "at": "desk_front",
-     "face": "center",
-     "mood": "neutral"
-    }
-   ],
+   "place": "stairs",
+   "figure": "far",
    "fx": [
-    "musicbox"
-   ]
+    "steps@0.1"
+   ],
+   "text": "Slow steps come up the stairs."
   },
   {
    "id": "s4",
-   "set": "office",
-   "cam": "close",
-   "on": "leo",
-   "text": "He says you can't see him. Only kids can.",
-   "actors": [
-    {
-     "who": "leo",
-     "act": "stand",
-     "at": "center",
-     "face": "camera",
-     "mood": "happy"
-    }
-   ],
-   "fx": [
-    "sting@0.6"
-   ],
-   "voice_role": "child",
-   "light": "flicker"
+   "view": "call",
+   "chat": "zmom",
+   "text": "Zoe's mom calls. You whisper: help."
   },
   {
    "id": "s5",
-   "set": "office",
-   "cam": "door",
-   "text": "Then three soft knocks. Dad's voice: Open up, kids. Let's go home.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "center",
-     "face": "door",
-     "mood": "scared"
-    }
-   ],
-   "fx": [
-    "knock@0.1"
-   ]
+   "view": "call",
+   "who": "zmom",
+   "text": "Police are coming. Two minutes. Don't move."
   },
   {
    "id": "s6",
-   "set": "office",
-   "cam": "close",
-   "on": "leo",
-   "text": "Leo grabbed my sleeve. That's not Dad, he whispered. Dad has keys.",
-   "actors": [
-    {
-     "who": "leo",
-     "act": "stand",
-     "at": "center",
-     "face": "camera",
-     "mood": "scared"
-    }
-   ],
+   "place": "hallway",
+   "figure": "near",
+   "light": "on",
    "fx": [
     "heartbeat"
    ],
-   "voice_role": "whisper"
+   "text": "The steps stop outside your room."
   },
   {
    "id": "s7",
-   "set": "corridor",
-   "cam": "far_end",
-   "text": "Out in the hallway, the lights went off one by one.",
-   "actors": [
-    {
-     "who": "thing",
-     "act": "walk",
-     "at": "far",
-     "to": "start",
-     "mood": "neutral"
-    }
-   ],
+   "place": "handle",
+   "state": "turn",
+   "pause": 0.8,
    "fx": [
-    "buzz"
+    "creak@0.3"
    ],
-   "light": "dark"
+   "text": "The handle turns. Slowly."
   },
   {
    "id": "s8",
-   "set": "office",
-   "cam": "door",
-   "text": "Then the handle started turning. Leo smiled and waved at it.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "door",
-     "face": "door",
-     "mood": "scared"
-    },
-    {
-     "who": "leo",
-     "act": "stand",
-     "at": "center",
-     "face": "door",
-     "mood": "happy"
-    }
-   ],
-   "fx": [
-    "creak"
-   ],
-   "light": "flicker"
+   "view": "chat",
+   "who": "zoe",
+   "strong": true,
+   "text": "Two minutes is a long time."
   },
   {
    "id": "s9",
-   "set": "office",
-   "cam": "close",
-   "on": "hero",
-   "text": "But Dad's keys were right here, on his desk.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "desk_front",
-     "face": "camera",
-     "mood": "scared"
-    }
-   ],
-   "fx": [
-    "sting@0.3"
-   ]
+   "place": "closet",
+   "figure": "near",
+   "text": "It walks past the closet. So close you hear it breathe."
   },
   {
    "id": "s10",
-   "set": "office",
-   "cam": "wide",
-   "text": "What would you do? Open the door, or hold it shut? Comment for part two.",
-   "actors": [
-    {
-     "who": "hero",
-     "act": "stand",
-     "at": "door",
-     "face": "camera",
-     "mood": "scared"
-    },
-    {
-     "who": "leo",
-     "act": "stand",
-     "at": "center",
-     "face": "door",
-     "mood": "happy"
-    }
-   ],
+   "view": "chat",
+   "who": "me",
+   "chat": "zmom",
+   "text": "Are they here yet?"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "zmom",
+   "text": "Yes! They're outside. Come out now!"
+  },
+  {
+   "id": "s12",
+   "place": "street",
+   "light": "off",
    "fx": [
-    "knock@0.5"
+    "sting@0.6"
    ],
-   "light": "dark"
+   "text": "You look. The street is dark. No police. No lights."
+  },
+  {
+   "id": "s13",
+   "place": "closet",
+   "figure": "near",
+   "text": "So who has her mom's phone? What would you do? A, come out? Or B, stay in the closet?"
   }
- ],
- "cold_open": "none",
- "style": "wys",
- "voice": "en-US-AvaMultilingualNeural",
- "rate": "+4%",
- "pitch": "+0Hz"
+ ]
 }
