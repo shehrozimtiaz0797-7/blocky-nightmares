@@ -114,6 +114,7 @@ if ch:
 rng = np.random.default_rng(3)
 t = np.arange(n) / SR
 bed = np.zeros(n)
+mus = np.zeros(n)
 
 
 def at(shot):
@@ -186,8 +187,20 @@ EVENTS = getattr(story, "SFX", [("elev_in", 0.0, "drone"), ("ext_intro", 0.0, "m
                                 ("doors_open", 0.1, "slide"), ("reveal", 0.0, "sting"), ("ending", 0.66, "slide")])
 for shot, frac, kind in EVENTS:
     s0, d0 = at(shot)
-    ev(kind, s0 + d0 * frac)
+    if kind in ("drone", "bgm", "musicbox"):   # music apart from effects
+        bed, fx_ = mus, bed
+        ev(kind, s0 + d0 * frac)
+        bed = fx_
+    else:
+        ev(kind, s0 + d0 * frac)
 
+# 26 Dec (owner): the voice clearly over music and effects
+import voicefirst as VF
+with wave.open(f"{D}/voice.wav") as wf:
+    vsr, vch = wf.getframerate(), wf.getnchannels()
+    vox = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).reshape(-1, vch).mean(1) / 32768
+vox = np.interp(np.arange(n) / SR, np.arange(len(vox)) / vsr, vox, right=0)
+bed = VF.under(vox, bed, SR, *VF.FX, win=.15) + VF.under(vox, mus, SR, *VF.MUSIC)
 bed = np.clip(bed, -1, 1)
 with wave.open(f"{D}/sfx.wav", "wb") as wf:
     wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
@@ -202,8 +215,8 @@ if CARD:
 if co is None:
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
            *(["-i", f"{D}/card.png"] if CARD else []), "-filter_complex",
-           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
-           "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a];"
+           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.6[v];"
+           "[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a];"
            f"[0:v]scale=1080:1920:flags=lanczos{GRADE}{OV1},subtitles={D}/cap.ass:fontsdir=fonts[vv]",
            "-map", "[vv]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
@@ -221,8 +234,8 @@ else:
                                  f"{D}/picture.mp4"], capture_output=True, text=True).stdout.strip())
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", f"{D}/picture.mp4", "-i", f"{D}/voice.wav", "-i", f"{D}/sfx.wav",
            "-i", f"{D}/co.wav", *(["-i", f"{D}/card.png"] if CARD else []), "-filter_complex",
-           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.35[v];"
-           f"[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,{AF},apad,atrim=0:{pdur:.3f}[ma];"
+           "[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,volume=1.6[v];"
+           f"[v][2:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11,{AF},apad,atrim=0:{pdur:.3f}[ma];"
            f"[3:a]{AF}[ca];"
            "[0:v]split[p1][p2];"
            f"[p1]trim=start={co:.3f}:duration={CO_LEN},setpts=PTS-STARTPTS,scale=1188:2112:flags=lanczos,crop=1080:1920,"
