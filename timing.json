@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 50.149,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 3.341,
+   "text": "Your own number just texted you. And you're holding the phone."
+  },
+  {
+   "id": "s2",
+   "start": 4.141,
+   "dur": 1.696,
+   "text": "Don't get in the elevator."
+  },
+  {
+   "id": "s3",
+   "start": 6.338,
+   "dur": 0.975,
+   "text": "Who is this?"
+  },
+  {
+   "id": "s4",
+   "start": 7.813,
+   "dur": 3.369,
+   "text": "You. Eleven minutes from now."
+  },
+  {
+   "id": "s5",
+   "start": 11.562,
+   "dur": 3.209,
+   "text": "The doors open. It's empty. It looks fine."
+  },
+  {
+   "id": "s6",
+   "start": 15.151,
+   "dur": 3.702,
+   "text": "Then it sends a photo. Same elevator. Not empty."
+  },
+  {
+   "id": "s7",
+   "start": 19.353,
+   "dur": 5.03,
+   "text": "Good. Now take the stairs. Run."
+  },
+  {
+   "id": "s8",
+   "start": 24.763,
+   "dur": 3.341,
+   "text": "You run down. Floor six. Floor five."
+  },
+  {
+   "id": "s9",
+   "start": 28.485,
+   "dur": 2.199,
+   "text": "Somebody above you is running too."
+  },
+  {
+   "id": "s10",
+   "start": 31.184,
+   "dur": 4.192,
+   "text": "Stop at floor three. Go through the door."
+  },
+  {
+   "id": "s11",
+   "start": 35.756,
+   "dur": 2.728,
+   "text": "But something is knocking. From the other side."
+  },
+  {
+   "id": "s12",
+   "start": 38.984,
+   "dur": 3.171,
+   "text": "Sorry. I was never you."
+  },
+  {
+   "id": "s13",
+   "start": 42.535,
+   "dur": 5.913,
+   "text": "The steps above you stop. What would you do? A, open the door? Or B, run back up?"
+  }
+ ]
+}
