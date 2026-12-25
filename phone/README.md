@@ -1,5 +1,7 @@
 # Phone stories (Would You Survive?)
 
+**Writers: first read the newest "Would You Survive?" ideas in https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/competitors/ideas.md (competitor watcher, updated daily). Learn the situation and hook type only, never copy.**
+
 Owner approved this look on 25 Dec 2026. A scary story told through phone messages and dark drawn rooms, 35-60 seconds, ending with an A or B choice.
 
 - `catalog.py`: every place, state, figure, sound and voice a story may use, and `validate()`. Run `python3 phone/catalog.py stories/<id>.json`.
