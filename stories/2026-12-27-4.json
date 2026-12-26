@@ -1,0 +1,529 @@
+{
+ "id": "2026-12-27-4",
+ "style": "town",
+ "series": "town_rule",
+ "part": 4,
+ "title": "My Missing Neighbor Explained the 9 PM Rule 😨 (Part 4) #shorts",
+ "hook": "My neighbor who vanished in 1976 knocked after 9 PM and told me why my town has the rule. Then a second Mrs. Hale knocked on my best friend's door.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "neighbor",
+  "crowe",
+  "mayor",
+  "trade",
+  "door",
+  "lily",
+  "midnight",
+  "mom",
+  "1976"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "In my town, you never open your door after 9 PM. Tonight, my neighbor who vanished in 1976 knocked, and told me why. But was it really her?",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "knock@0.5",
+    "knock@0.7"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "I'm Max. I didn't touch the lock. I pressed my back against the door and asked, why does my town have the rule?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "door",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "text": "She whispered, because of my little brother. His name was Elias Crowe.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "porch_side",
+     "mood": "neutral",
+     "talk": true
+    }
+   ],
+   "voice_role": "whisper",
+   "id": "s3",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "wide",
+   "text": "In nineteen seventy-six, there was no rule. One night, something knocked using our mother's voice. Elias opened the door.",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "porch_side",
+     "act": "knock"
+    }
+   ],
+   "fx": [
+    "knock@0.3",
+    "knock@0.5",
+    "creak@0.8"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "By morning, Elias was back in his bed. Same face. But his smile never moved again.",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "porch",
+     "face": "camera",
+     "act": "turn_head",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "text": "The thing wearing his face grew up, became mayor, and signed the town's very first law. The rule.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "id": "s6",
+   "fx": []
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "I asked her, why would a monster make a rule that protects us?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "id": "s7",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "text": "It doesn't protect you, Max. Whoever opens the door takes the knocker's place. The rule keeps trades rare, so he stays the only one inside.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "neighbor",
+   "voice_role": "whisper",
+   "id": "s8",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "text": "So every shadow knocking on our street was someone who once opened a door. Someone trying to get back in.",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "knock@0.2",
+    "knock@0.5",
+    "knock@0.8"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "text": "I traded myself last night, Max. To warn you. That stone with the M was meant for you.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "porch_side",
+     "talk": true
+    }
+   ],
+   "voice_role": "whisper",
+   "id": "s10",
+   "fx": []
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Then my phone buzzed. Lily. Mrs. Hale is at my door right now. She says she's the real one.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.15",
+    "sting@0.8"
+   ],
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "text": "Two Mrs. Hales. Two doors. The exact same voice.",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_2"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "knock@0.4"
+   ],
+   "id": "s12"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Then the voice at my door started to laugh. Softly.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "id": "s13"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Only one of us is Margaret, Max. The other one wants your bed.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "voice_role": "creature",
+   "fx": [
+    "rumble@0.3"
+   ],
+   "id": "s14"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "I ran upstairs and peeked down at our porch.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "id": "s15",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Nobody was there. But the knocking didn't stop.",
+   "fx": [
+    "knock@0.3",
+    "knock@0.55",
+    "knock@0.8"
+   ],
+   "id": "s16"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "I texted Lily, don't open anything. Then I counted knocks until midnight.",
+   "clock": "9:47",
+   "clock_to": "12:00",
+   "fx": [
+    "click@0.9"
+   ],
+   "id": "s17"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "text": "Next morning, the whole school was whispering. Seven houses got a knock last night.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "start",
+     "to": "mid",
+     "act": "walk"
+    }
+   ],
+   "crowd": {
+    "look": [
+     "kid_orange",
+     "kid_green",
+     "kid_blue",
+     "kid_green",
+     "kid_blue",
+     "kid_orange"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_4",
+     "kid_5",
+     "kid_6"
+    ],
+    "heads": true
+   },
+   "id": "s18",
+   "fx": []
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "text": "Lily was shaking. The one at my door gave me a message for you. Check the town hall clock.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "id": "s19",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "text": "So after school, we went to the town hall. The clock on the roof was stuck at nine.",
+   "fx": [
+    "ding@0.4"
+   ],
+   "id": "s20"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "steps",
+   "text": "Mayor Crowe stepped out. Margaret always talks too much, he said. Her trade is cancelled.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "top",
+     "to": "steps",
+     "act": "walk",
+     "mood": "angry"
+    },
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "mayor",
+     "mood": "scared"
+    }
+   ],
+   "id": "s21",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "text": "Tonight, someone in your house will open a door for me, son. I've already arranged it.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "steps",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "fx": [
+    "sting@0.85"
+   ],
+   "id": "s22"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "text": "That night, I locked my bedroom door and sat facing it. Mom and Dad were downstairs.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "clock": "9:00",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s23"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "At nine-oh-one, the knock came. Not on the front door. On my bedroom door.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.45",
+    "knock@0.6",
+    "knock@0.75"
+   ],
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Max, honey, open up. It's Mom. Don't worry, I'm inside now.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "mom",
+   "fx": [
+    "knock@0.85"
+   ],
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "But the front door downstairs was still locked. So who let her in? Would you open your bedroom door? Follow for part five.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "sting@0.5"
+   ],
+   "id": "s26"
+  }
+ ]
+}
