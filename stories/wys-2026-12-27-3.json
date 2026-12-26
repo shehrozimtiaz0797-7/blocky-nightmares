@@ -46,7 +46,7 @@
    "id": "s3",
    "view": "chat",
    "chat": "drop",
-   "text": "Your parents are at a New Year's party. You're home alone."
+   "text": "Your parents are at a party. You're home alone."
   },
   {
    "id": "s4",
@@ -73,32 +73,23 @@
    "fx": [
     "knock@0.1"
    ],
-   "text": "Then a knock. Outside, a tall shape stands under the porch light."
+   "text": "Then a knock. A tall shape waits under the porch light."
   },
   {
    "id": "s7",
-   "place": "livingroom",
-   "state": "static",
-   "fx": [
-    "static"
-   ],
-   "text": "Behind you, the TV switches to static. By itself."
-  },
-  {
-   "id": "s8",
    "view": "chat",
    "chat": "drop",
    "notif": "lena",
    "text": "Then your big sister Lena texts."
   },
   {
-   "id": "s9",
+   "id": "s8",
    "view": "chat",
    "who": "lena",
-   "text": "Did you order something? A man keeps asking my friends for our address."
+   "text": "Did you order something? A man keeps asking for our address."
   },
   {
-   "id": "s10",
+   "id": "s9",
    "view": "chat",
    "chat": "drop",
    "photo": {
@@ -112,7 +103,7 @@
    "text": "Then a photo arrives. It's your kitchen. Taken from inside."
   },
   {
-   "id": "s11",
+   "id": "s10",
    "place": "kitchen",
    "state": "open",
    "light": "flicker",
@@ -122,7 +113,7 @@
    "text": "Downstairs, a kitchen cupboard slowly creaks open."
   },
   {
-   "id": "s12",
+   "id": "s11",
    "place": "hallway",
    "light": "red",
    "figure": "near",
@@ -131,10 +122,10 @@
     "sting@0.7"
    ],
    "pause": 0.8,
-   "text": "Then footsteps. Coming from the kitchen. Toward you."
+   "text": "Footsteps. From the kitchen. Coming toward you."
   },
   {
-   "id": "s13",
+   "id": "s12",
    "place": "door",
    "state": "closed",
    "text": "What would you do? A, run out the front door? Or B, hide upstairs? Part two is coming today."
