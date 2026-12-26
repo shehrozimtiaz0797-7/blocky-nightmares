@@ -62,6 +62,9 @@ desc = (f"{hook}\n\n" + _ab +
         "#horror #scarystories #horrorstory #animation #3danimation #creepy #shorts")
 tags = (_kw[:10] + ["would you survive", "what would you do", "horror story", "scary story"]) if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
                                "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
+try:   # 26 Dec: also what people search worldwide now
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags = searched.plus(tags, ['would you survive', 'scary text messages', 'what would you do scary', 'text message horror story'] if WYS else ['blocky horror', 'animated horror stories', 'scary stories animated', 'horror shorts'])
+except Exception as e: print('own tags only:', e)
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
 if PUBLISH_AT:
     status["publishAt"] = PUBLISH_AT
