@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 57.605,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 6.298,
+   "text": "You ran from a fake delivery at 11 PM. But it never stopped texting you. It's following you."
+  },
+  {
+   "id": "s2",
+   "start": 7.098,
+   "dur": 4.726,
+   "text": "Recipient left the house. Delivery rescheduled."
+  },
+  {
+   "id": "s3",
+   "start": 12.204,
+   "dur": 4.002,
+   "text": "Fireworks start far away. But the streetlights near you go dark."
+  },
+  {
+   "id": "s4",
+   "start": 16.586,
+   "dur": 1.803,
+   "text": "Then a text from your sister Lena."
+  },
+  {
+   "id": "s5",
+   "start": 18.889,
+   "dur": 3.503,
+   "text": "I'm home now. Why did you lock me out?"
+  },
+  {
+   "id": "s6",
+   "start": 22.892,
+   "dur": 3.488,
+   "text": "I'm not home. I'm outside on the street!"
+  },
+  {
+   "id": "s7",
+   "start": 26.759,
+   "dur": 3.233,
+   "text": "You look back at your house. Someone is standing in your window."
+  },
+  {
+   "id": "s8",
+   "start": 30.492,
+   "dur": 4.518,
+   "text": "Then who is in the kitchen? I can hear it using your voice."
+  },
+  {
+   "id": "s9",
+   "start": 35.391,
+   "dur": 5.505,
+   "text": "The delivery number sends one last photo. Your kitchen. And something tall standing in it."
+  },
+  {
+   "id": "s10",
+   "start": 41.395,
+   "dur": 3.918,
+   "text": "Package delivered. Replacement complete."
+  },
+  {
+   "id": "s11",
+   "start": 45.693,
+   "dur": 4.291,
+   "text": "Back home, your front door opens. Something is letting Lena in."
+  },
+  {
+   "id": "s12",
+   "start": 50.364,
+   "dur": 5.541,
+   "text": "What would you do? A, run back home for Lena? Or B, call Lena and tell her to hide?"
+  }
+ ]
+}
