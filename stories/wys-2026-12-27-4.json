@@ -1,0 +1,132 @@
+{
+ "id": "wys-2026-12-27-4",
+ "style": "wys_phone",
+ "title": "My Sister Says I'm in the Kitchen… But I'm Outside 😨 (Part 2) #shorts",
+ "hook": "You ran from a fake delivery on New Year's Eve. Then your sister texts from home: why are you in the kitchen?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "drop": {
+   "name": "Delivery Update",
+   "voice": "robot",
+   "color": "grey",
+   "status": "automated"
+  },
+  "lena": {
+   "name": "Lena",
+   "voice": "girl",
+   "color": "purple"
+  }
+ },
+ "choice": {
+  "a": "Run back for Lena",
+  "b": "Tell Lena to hide"
+ },
+ "keywords": [
+  "fake delivery",
+  "new years eve",
+  "sister",
+  "replacement",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "street",
+   "light": "on",
+   "figure": "far",
+   "fx": [
+    "steps@0.3"
+   ],
+   "text": "You ran from a fake delivery at 11 PM. But it never stopped texting you. It's following you."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "drop",
+   "text": "Recipient left the house. Delivery rescheduled."
+  },
+  {
+   "id": "s3",
+   "place": "street",
+   "light": "flicker",
+   "fx": [
+    "whoosh@0.5"
+   ],
+   "text": "Fireworks start far away. But the streetlights near you go dark."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "chat": "drop",
+   "notif": "lena",
+   "text": "Then a text from your sister Lena."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "lena",
+   "text": "I'm home now. Why did you lock me out?"
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "me",
+   "chat": "lena",
+   "text": "I'm not home. I'm outside on the street!"
+  },
+  {
+   "id": "s7",
+   "place": "window",
+   "figure": "near",
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "You look back at your house. Someone is standing in your window."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "who": "lena",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Then who is in the kitchen? I can hear it using your voice."
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "chat": "drop",
+   "photo": {
+    "place": "kitchen",
+    "state": "open",
+    "light": "red",
+    "figure": "near"
+   },
+   "text": "The delivery number sends one last photo. Your kitchen. And something tall standing in it."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "drop",
+   "text": "Package delivered. Replacement complete."
+  },
+  {
+   "id": "s11",
+   "place": "door",
+   "state": "open",
+   "figure": "near",
+   "fx": [
+    "creak@0.2"
+   ],
+   "text": "Back home, your front door opens. Something is letting Lena in."
+  },
+  {
+   "id": "s12",
+   "place": "street",
+   "light": "red",
+   "figure": "near",
+   "text": "What would you do? A, run back home for Lena? Or B, call Lena and tell her to hide?"
+  }
+ ]
+}
