@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 57.073,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 6.562,
+   "text": "At 11 PM, a delivery text says your package is already inside. But you never ordered anything."
+  },
+  {
+   "id": "s2",
+   "start": 7.362,
+   "dur": 6.479,
+   "text": "Package delivered. Left in your kitchen. Please confirm you are home."
+  },
+  {
+   "id": "s3",
+   "start": 14.221,
+   "dur": 2.716,
+   "text": "Your parents are at a party. You're home alone."
+  },
+  {
+   "id": "s4",
+   "start": 17.437,
+   "dur": 3.125,
+   "text": "Wrong house. Nobody is home."
+  },
+  {
+   "id": "s5",
+   "start": 21.062,
+   "dur": 3.155,
+   "text": "Incorrect. You are home."
+  },
+  {
+   "id": "s6",
+   "start": 24.598,
+   "dur": 3.401,
+   "text": "Then a knock. A tall shape waits under the porch light."
+  },
+  {
+   "id": "s7",
+   "start": 28.379,
+   "dur": 1.755,
+   "text": "Then your big sister Lena texts."
+  },
+  {
+   "id": "s8",
+   "start": 30.634,
+   "dur": 4.818,
+   "text": "Did you order something? A man keeps asking for our address."
+  },
+  {
+   "id": "s9",
+   "start": 35.832,
+   "dur": 3.87,
+   "text": "Then a photo arrives. It's your kitchen. Taken from inside."
+  },
+  {
+   "id": "s10",
+   "start": 40.082,
+   "dur": 3.63,
+   "text": "Downstairs, a kitchen cupboard slowly creaks open."
+  },
+  {
+   "id": "s11",
+   "start": 44.092,
+   "dur": 3.353,
+   "text": "Footsteps. From the kitchen. Coming toward you."
+  },
+  {
+   "id": "s12",
+   "start": 48.245,
+   "dur": 7.127,
+   "text": "What would you do? A, run out the front door? Or B, hide upstairs? Part two is coming today."
+  }
+ ]
+}
