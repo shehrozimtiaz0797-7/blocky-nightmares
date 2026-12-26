@@ -1,0 +1,143 @@
+{
+ "id": "wys-2026-12-27-3",
+ "style": "wys_phone",
+ "title": "At 11 PM, a Delivery Text Said: Your Package Is Inside 😨 #shorts",
+ "hook": "At 11 PM on New Year's Eve, a delivery text says your package is already inside your house. You never ordered anything.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "drop": {
+   "name": "Delivery Update",
+   "voice": "robot",
+   "color": "grey",
+   "status": "automated"
+  },
+  "lena": {
+   "name": "Lena",
+   "voice": "girl",
+   "color": "purple"
+  }
+ },
+ "choice": {
+  "a": "Run out the front door",
+  "b": "Hide upstairs"
+ },
+ "keywords": [
+  "delivery text",
+  "new years eve",
+  "package",
+  "home alone",
+  "fake delivery"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "bedroom",
+   "clock": "11:00",
+   "buzz": 1.2,
+   "text": "At 11 PM, a delivery text says your package is already inside. But you never ordered anything."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "drop",
+   "text": "Package delivered. Left in your kitchen. Please confirm you are home."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "chat": "drop",
+   "text": "Your parents are at a New Year's party. You're home alone."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "me",
+   "chat": "drop",
+   "text": "Wrong house. Nobody is home."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "drop",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Incorrect. You are home."
+  },
+  {
+   "id": "s6",
+   "place": "peephole",
+   "light": "on",
+   "figure": "far",
+   "fx": [
+    "knock@0.1"
+   ],
+   "text": "Then a knock. Outside, a tall shape stands under the porch light."
+  },
+  {
+   "id": "s7",
+   "place": "livingroom",
+   "state": "static",
+   "fx": [
+    "static"
+   ],
+   "text": "Behind you, the TV switches to static. By itself."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "chat": "drop",
+   "notif": "lena",
+   "text": "Then your big sister Lena texts."
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "lena",
+   "text": "Did you order something? A man keeps asking my friends for our address."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "drop",
+   "photo": {
+    "place": "kitchen",
+    "state": "open",
+    "light": "on"
+   },
+   "fx": [
+    "ding"
+   ],
+   "text": "Then a photo arrives. It's your kitchen. Taken from inside."
+  },
+  {
+   "id": "s11",
+   "place": "kitchen",
+   "state": "open",
+   "light": "flicker",
+   "fx": [
+    "creak@0.4"
+   ],
+   "text": "Downstairs, a kitchen cupboard slowly creaks open."
+  },
+  {
+   "id": "s12",
+   "place": "hallway",
+   "light": "red",
+   "figure": "near",
+   "fx": [
+    "steps@0.2",
+    "sting@0.7"
+   ],
+   "pause": 0.8,
+   "text": "Then footsteps. Coming from the kitchen. Toward you."
+  },
+  {
+   "id": "s13",
+   "place": "door",
+   "state": "closed",
+   "text": "What would you do? A, run out the front door? Or B, hide upstairs? Part two is coming today."
+  }
+ ]
+}
