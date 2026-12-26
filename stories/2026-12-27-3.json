@@ -1,0 +1,561 @@
+{
+ "id": "2026-12-27-3",
+ "style": "town",
+ "series": "town_rule",
+ "part": 3,
+ "title": "Something Knocked on My Window With Lily's Voice 😨 (Part 3) #shorts",
+ "hook": "At 9:14 PM, my best friend knocked on my second-floor window. But she was home in bed. Then my missing neighbor knocked on my door, offering the truth about the rule.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman"
+ },
+ "keywords": [
+  "knock",
+  "window",
+  "nine",
+  "lily",
+  "rule",
+  "neighbor",
+  "missing",
+  "poster",
+  "grave",
+  "mayor",
+  "crowe",
+  "truth"
+ ],
+ "shots": [
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "In my town, you never open your door after 9 PM. At 9:14, Lily knocked on my second-floor window. But Lily was home in bed. So who knocked?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "knock@0.45",
+    "knock@0.7"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "I'm Max. Her text said, don't open the window. But the voice outside kept begging.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "Max, please. It's so cold out here. It's right behind me. Why won't you let me in?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "whisper",
+   "fx": [
+    "knock@0.3"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "So I asked one question only the real Lily could answer. What did we find in the graveyard today?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "desk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "id": "s4",
+   "fx": []
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "A brand new stone, Max. With your letter on it. And the date is tonight.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "whisper",
+   "fx": [
+    "sting@0.7"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "It knew. My phone buzzed. Lily wrote, nobody else was there. How does it know that?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.15"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "text": "I pulled the curtains shut, sat on my bed, and stared at the glass.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "clock": "9:40",
+   "fx": [
+    "drone"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "Fine. If you won't open, I'll find someone who will.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "window",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "creature",
+   "fx": [
+    "rumble@0.2"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "text": "Then the knocking moved. Down the wall. Across the street. To Mrs. Hale's door.",
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_4"
+    ],
+    "face": "camera"
+   },
+   "fx": [
+    "knock@0.3",
+    "knock@0.55",
+    "knock@0.8"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "text": "And this time, someone answered. Mrs. Hale's door swung open, and warm light spilled across her lawn.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "creak@0.2"
+   ],
+   "id": "s10"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "Through a gap in the curtains, I watched her step outside, smiling, like she was greeting an old friend.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "face": "away",
+     "act": "peek"
+    }
+   ],
+   "id": "s11",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "text": "Then her porch light went out. When it came back on, the lawn was empty.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "neighbor_porch",
+     "to": "neighbor_lawn",
+     "act": "walk"
+    }
+   ],
+   "fx": [
+    "click@0.45",
+    "sting@0.75"
+   ],
+   "id": "s12"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "The clock crawled all the way to midnight. Nothing else knocked.",
+   "clock": "9:52",
+   "clock_to": "12:00",
+   "id": "s13",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "neighbor",
+   "text": "In the morning, Mrs. Hale's front door was still wide open. Her house was empty.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "neighbor_porch",
+     "mood": "scared"
+    }
+   ],
+   "id": "s14",
+   "fx": []
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "pole",
+   "text": "And on the pole outside, there was a new missing poster. Margaret Hale.",
+   "fx": [
+    "sting@0.3"
+   ],
+   "id": "s15"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "text": "But the paper was yellow and old. It said, missing since nineteen seventy-six.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "pole",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "rumble@0.3"
+   ],
+   "id": "s16"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "text": "At school, I told Lily everything. The whole hallway went quiet to listen.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "mid",
+     "face": "away"
+    }
+   ],
+   "crowd": {
+    "look": [
+     "kid_green",
+     "kid_blue",
+     "kid_orange",
+     "kid_blue",
+     "kid_green"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_4",
+     "kid_5"
+    ],
+    "heads": true
+   },
+   "id": "s17",
+   "fx": []
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "text": "Lily said, my grandma talks about a Margaret. She vanished the same week Elias Crowe died.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "id": "s18",
+   "fx": []
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "side",
+   "text": "So Mrs. Hale had been missing for fifty years. And living right across the street from me.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lockers",
+     "face": "lily",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "start",
+     "face": "hero"
+    }
+   ],
+   "id": "s19",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "text": "We went to the town hall to ask the mayor. He was already outside, watching the flag.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "away"
+    },
+    {
+     "who": "mayor",
+     "at": "flag",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "id": "s20",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "close",
+   "text": "He didn't even look at us. Margaret finally went back outside. Don't worry, boy. Your turn is coming.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "flag",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "id": "s21",
+   "fx": []
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "low",
+   "text": "Then the town hall clock started ringing. At noon. Exactly nine times.",
+   "fx": [
+    "ding@0.2",
+    "ding@0.45",
+    "ding@0.7"
+   ],
+   "id": "s22"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "path",
+   "text": "Lily and I ran to the graveyard to check the stone with my letter on it.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "gate",
+     "to": "path",
+     "act": "run"
+    },
+    {
+     "who": "hero",
+     "at": "left",
+     "face": "old_grave",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.1"
+   ],
+   "id": "s23"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "text": "The stone was gone. In its place was a mound of fresh dirt.",
+   "fx": [
+    "drone"
+   ],
+   "id": "s24"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "text": "Under Crowe's name, someone had carved a new line. Margaret went first. Max is next.",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "text": "That night, Mom and Dad checked every lock twice. At nine, our street went silent.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "clock": "9:00",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s26"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "text": "Then someone knocked on our front door. Soft. Polite.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "porch_side",
+     "act": "knock"
+    }
+   ],
+   "fx": [
+    "knock@0.3",
+    "knock@0.5",
+    "knock@0.7"
+   ],
+   "id": "s27"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Max, it's Mrs. Hale. I know why your town has the rule. Open the door, and I'll tell you everything.",
+   "actors": [
+    {
+     "who": "neighbor",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "voice_role": "whisper",
+   "id": "s28",
+   "fx": []
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Missing for fifty years. Gone since last night. Would you open the door for the truth? Follow for part four.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s29"
+  }
+ ]
+}
