@@ -1,0 +1,21 @@
+{
+ "_about": "WYS publish times (UTC) for a Malaysia day T. Owner 26 Dec 21:40: 'wys ki timing change kar ke dekho'. Test from 28 Dec to 3 Jan: 8 AM, 11 AM, 8 PM, 10 PM MY (before: 7 AM, 10 AM, 5 PM, 7 PM). A date key wins over default. The tasks read this file.",
+ "default": {
+  "1": "T00:00:00Z",
+  "2": "T03:00:00Z",
+  "3": "T12:00:00Z",
+  "4": "T14:00:00Z"
+ },
+ "malaysia": [
+  "8 AM",
+  "11 AM",
+  "8 PM",
+  "10 PM"
+ ],
+ "2026-12-27": {
+  "1": "2026-12-27T00:00:00Z",
+  "2": "2026-12-27T10:00:00Z",
+  "3": "2026-12-27T02:00:00Z",
+  "4": "2026-12-27T11:00:00Z"
+ }
+}
