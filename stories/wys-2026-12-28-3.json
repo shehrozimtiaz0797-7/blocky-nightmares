@@ -1,0 +1,141 @@
+{
+ "id": "wys-2026-12-28-3",
+ "style": "wys_phone",
+ "title": "The Hotel Texted Me Night Rules… Then Grandpa Knocked 😨 #shorts",
+ "hook": "At midnight the hotel hallway turns red and the front desk texts you rules. Then someone who sounds like Grandpa knocks.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "desk": {
+   "name": "Front Desk",
+   "voice": "slow_woman",
+   "color": "green",
+   "status": "12:02 AM"
+  },
+  "gpa": {
+   "name": "Grandpa",
+   "voice": "slow_man",
+   "color": "amber"
+  },
+  "lobby": {
+   "name": "Hotel Lobby",
+   "voice": "man",
+   "color": "teal"
+  }
+ },
+ "choice": {
+  "a": "Hold the door shut",
+  "b": "Run to Grandpa's room"
+ },
+ "keywords": [
+  "hotel",
+  "night rules",
+  "grandpa",
+  "red hallway",
+  "front desk"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "hallway",
+   "text": "At 12 AM, your hotel hallway turned red. Then the front desk texted you. But who sends rules at midnight?",
+   "light": "red",
+   "fx": [
+    "static@0.1"
+   ]
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "text": "Night rules for room 1208.",
+   "who": "desk"
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "text": "If the hallway is red, stay inside.",
+   "who": "desk"
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "text": "Never open the door after midnight. Not for anyone.",
+   "who": "desk"
+  },
+  {
+   "id": "s5",
+   "place": "bedroom",
+   "text": "You're on a trip with Grandpa. He's asleep in the next room.",
+   "clock": "12:04"
+  },
+  {
+   "id": "s6",
+   "place": "door",
+   "text": "Then three slow knocks at your door.",
+   "state": "feet",
+   "fx": [
+    "knock@0.2"
+   ]
+  },
+  {
+   "id": "s7",
+   "place": "door",
+   "text": "Kiddo, it's Grandpa. I locked myself out. Open up.",
+   "state": "feet",
+   "voice": "slow_man"
+  },
+  {
+   "id": "s8",
+   "place": "peephole",
+   "text": "Through the peephole, a tall shape stands in the red light.",
+   "light": "red",
+   "figure": "near",
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "text": "But then your phone buzzes. It's Grandpa.",
+   "chat": "gpa",
+   "notif": "gpa"
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "text": "Are you awake? Someone keeps knocking on my door.",
+   "who": "gpa"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "text": "It's knocking on mine too.",
+   "who": "me",
+   "chat": "gpa"
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "text": "Then who is in my room with me?",
+   "who": "gpa",
+   "strong": true,
+   "fx": [
+    "sting@0.6"
+   ]
+  },
+  {
+   "id": "s13",
+   "place": "handle",
+   "text": "Your door handle starts to turn.",
+   "state": "turn",
+   "pause": 0.9
+  },
+  {
+   "id": "s14",
+   "place": "hallway",
+   "text": "What would you do? A, hold the door shut? Or B, run to Grandpa's room? Part two is coming today.",
+   "light": "red",
+   "figure": "far"
+  }
+ ]
+}
