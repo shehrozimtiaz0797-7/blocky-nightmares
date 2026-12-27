@@ -1,0 +1,134 @@
+{
+ "id": "wys-2026-12-28-4",
+ "style": "wys_phone",
+ "title": "The Real Front Desk Says They Never Text Guests 😨 (Part 2) #shorts",
+ "hook": "You ran into the red hotel hallway to find Grandpa. Then the real front desk said they never sent you any rules.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "desk": {
+   "name": "Front Desk",
+   "voice": "slow_woman",
+   "color": "green",
+   "status": "12:02 AM"
+  },
+  "gpa": {
+   "name": "Grandpa",
+   "voice": "slow_man",
+   "color": "amber"
+  },
+  "lobby": {
+   "name": "Hotel Lobby",
+   "voice": "man",
+   "color": "teal"
+  }
+ },
+ "choice": {
+  "a": "Take the elevator",
+  "b": "Run down the stairs"
+ },
+ "keywords": [
+  "hotel",
+  "red hallway",
+  "front desk",
+  "grandpa",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "hallway",
+   "text": "You ran into the red hotel hallway, toward Grandpa's room. Something follows you.",
+   "light": "red",
+   "figure": "far",
+   "fx": [
+    "steps@0.4"
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "door",
+   "text": "You bang on his door. Nobody opens.",
+   "state": "closed",
+   "fx": [
+    "knock@0.1"
+   ]
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "text": "You broke the first rule.",
+   "who": "desk",
+   "strong": true
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "text": "Now the hallway knows your name.",
+   "who": "desk"
+  },
+  {
+   "id": "s5",
+   "place": "stairs",
+   "text": "You hide on the stairs and call the front desk.",
+   "fx": [
+    "ring@0.7"
+   ]
+  },
+  {
+   "id": "s6",
+   "view": "call",
+   "text": "A sleepy clerk answers.",
+   "chat": "lobby"
+  },
+  {
+   "id": "s7",
+   "view": "call",
+   "text": "Front desk. We don't text guests. And our lights are never red.",
+   "who": "lobby"
+  },
+  {
+   "id": "s8",
+   "place": "hallway",
+   "text": "You look back. The red light is creeping down the hall.",
+   "light": "red"
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "text": "New rule. Never call the real front desk.",
+   "who": "desk",
+   "strong": true,
+   "fx": [
+    "sting@0.5"
+   ]
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "text": "Then Grandpa finally texts back.",
+   "chat": "gpa",
+   "notif": "gpa"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "text": "I'm in the lobby. Come down. Hurry.",
+   "who": "gpa"
+  },
+  {
+   "id": "s12",
+   "place": "stairs",
+   "text": "But someone is already climbing up the stairs. Slowly.",
+   "figure": "far",
+   "fx": [
+    "steps@0.2"
+   ]
+  },
+  {
+   "id": "s13",
+   "place": "elevator",
+   "text": "The elevator opens beside you. What would you do? A, take the elevator? Or B, run down the stairs?",
+   "state": "open"
+  }
+ ]
+}
