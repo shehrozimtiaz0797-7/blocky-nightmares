@@ -1,0 +1,127 @@
+{
+ "id": "wys-2026-12-28-2",
+ "style": "wys_phone",
+ "title": "I Opened the Door… Now It's Looking for Lily 😨 (Part 2) #shorts",
+ "hook": "You opened the front door for Mrs. Park while babysitting. Nobody was there, but now something is inside, calling for a girl named Lily.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "mrs": {
+   "name": "Mrs. Park",
+   "voice": "woman",
+   "color": "pink",
+   "status": "11:01 PM"
+  },
+  "mr": {
+   "name": "Mr. Park",
+   "voice": "man",
+   "color": "blue",
+   "status": "11:01 PM"
+  }
+ },
+ "choice": {
+  "a": "Answer as Lily",
+  "b": "Stay silent"
+ },
+ "keywords": [
+  "babysitting",
+  "lily",
+  "front door",
+  "closet",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "door",
+   "text": "You opened the front door for Mrs. Park. Nobody's there. Then the stairs creak behind you.",
+   "state": "open",
+   "fx": [
+    "creak@0.75"
+   ]
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "text": "Thank you, sweetie. I'm inside now.",
+   "who": "mrs"
+  },
+  {
+   "id": "s3",
+   "place": "stairs",
+   "text": "Slow steps climb the stairs. Toward Mia's room.",
+   "figure": "far",
+   "fx": [
+    "steps@0.2"
+   ]
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "text": "Your phone buzzes. It's Mr. Park.",
+   "chat": "mr",
+   "notif": "mr"
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "text": "Did you open the front door?",
+   "who": "mr"
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "text": "Yes. Mrs. Park came in.",
+   "who": "me",
+   "chat": "mr"
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "text": "She's standing right next to me.",
+   "who": "mr",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s8",
+   "place": "hallway",
+   "text": "You run upstairs. Mia's door is open.",
+   "light": "flicker",
+   "fx": [
+    "steps@0.1"
+   ]
+  },
+  {
+   "id": "s9",
+   "place": "bedroom",
+   "text": "Mia is awake. She's staring at her closet.",
+   "clock": "11:06"
+  },
+  {
+   "id": "s10",
+   "place": "closet",
+   "text": "Someone came in and called me Lily. Lily lived here before us.",
+   "voice": "girl",
+   "pause": 0.9
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "text": "Lily, come out. It's time to go.",
+   "who": "mrs",
+   "strong": true
+  },
+  {
+   "id": "s12",
+   "place": "hallway",
+   "text": "The steps stop outside the door. What would you do? A, answer as Lily? Or B, stay silent?",
+   "light": "red",
+   "figure": "near",
+   "fx": [
+    "sting@0.3"
+   ]
+  }
+ ]
+}
