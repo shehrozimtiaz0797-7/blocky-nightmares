@@ -1,0 +1,601 @@
+{
+ "id": "2026-12-28-2",
+ "style": "town",
+ "series": "town_rule",
+ "part": 6,
+ "title": "Two Dads Knocked After 9 PM. Only One Is Real 😨 (Part 6) #shorts",
+ "hook": "One dad knocked on our front door, another knocked on my bedroom door. Only one of them is real, and the real one forgets me after three nights outside.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "dad",
+  "mom",
+  "noodle",
+  "door",
+  "mayor",
+  "torn",
+  "grave",
+  "trade"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "In my town, you never open a door after 9 PM. At 9:01, two dads knocked. One outside, one inside. Which one would you trust?",
+   "fx": [
+    "bgm",
+    "knock@0.4",
+    "knock@0.55"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera",
+    "act": "knock"
+   },
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "I'm Max. Last night, Dad opened our back door one minute before nine. Now something wears his face.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Son, the thing on the porch is lying. Open this door, and I'll keep you safe.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "man",
+   "fx": [
+    "knock@0.2",
+    "knock@0.35"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "So I asked them both one question. What did you call me when I was little?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [],
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Captain Noodle. Because you ate noodles with a spoon.",
+   "fx": [],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera"
+   },
+   "voice_role": "man",
+   "id": "s5"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "The voice behind my bedroom door went quiet. Then it laughed.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Captain Noodle. Goodnight, Captain Noodle.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "creature",
+   "fx": [
+    "sting@0.75"
+   ],
+   "id": "s7"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "It didn't know the answer. It just repeated what it heard. That's how they learn our secrets. They listen.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [],
+   "id": "s8"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "I peeked down at the porch. A shadow with Dad's shoulders was knocking slower and slower.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "act": "peek",
+     "face": "away"
+    }
+   ],
+   "fx": [
+    "knock@0.3",
+    "knock@0.7"
+   ],
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Three nights, Max. After three nights outside, I forget your name. I forget I was ever your dad.",
+   "fx": [
+    "heartbeat"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera"
+   },
+   "voice_role": "whisper",
+   "id": "s10"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "Then midnight. Silence. One night was already gone.",
+   "fx": [
+    "click@0.8"
+   ],
+   "clock": "11:59",
+   "clock_to": "12:00",
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "wide",
+   "text": "In the morning, fake Dad was washing the car, waving at every neighbor. Mom thought everything was normal.",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "lawn",
+     "act": "wave",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "mom",
+     "at": "porch",
+     "face": "dad",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "id": "s12"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "text": "He looked up at my window and said, see you tonight, Captain Noodle.",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "dad",
+   "voice_role": "man",
+   "fx": [
+    "sting@0.8"
+   ],
+   "id": "s13"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "text": "At school, Lily ran up to me, holding an old yellow paper from her grandma's attic.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "mid",
+     "to": "start",
+     "act": "run"
+    },
+    {
+     "who": "hero",
+     "at": "start",
+     "face": "lily"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": [
+     "kid_blue",
+     "kid_orange",
+     "kid_green"
+    ],
+    "at": [
+     "kid_1",
+     "kid_4",
+     "kid_6"
+    ]
+   },
+   "id": "s14"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "text": "A town notice from nineteen seventy-six. Rule One: never open a door after nine. Rule Two was torn in half.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "fx": [],
+   "id": "s15"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "side",
+   "text": "All that was left said: to bring the taken one home, before the third midnight...",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "hero",
+     "mood": "scared",
+     "talk": true
+    },
+    {
+     "who": "hero",
+     "at": "start",
+     "face": "lily",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.8"
+   ],
+   "id": "s16"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "front",
+   "text": "Lily said the town hall keeps every law ever written. So after school, we went to find the rest.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "to": "steps",
+     "act": "walk"
+    },
+    {
+     "who": "lily",
+     "at": "plaza_left",
+     "to": "steps",
+     "act": "walk"
+    }
+   ],
+   "fx": [],
+   "id": "s17"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "steps",
+   "text": "Mayor Crowe was already standing in the doorway. Like he'd been waiting all day.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "mayor",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "id": "s18"
+  },
+  {
+   "set": "townhall",
+   "time": "day",
+   "cam": "close",
+   "text": "Looking for Rule Two, son? I tore it out fifty years ago. Nobody gets traded back.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "fx": [
+    "sting@0.85"
+   ],
+   "id": "s19"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "path",
+   "text": "We ran to the graveyard. Dad's stone was still there. But under the D, someone had carved a second letter.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "gate",
+     "to": "path",
+     "act": "run"
+    },
+    {
+     "who": "lily",
+     "at": "gate",
+     "to": "left",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "id": "s20"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "text": "M. For Mom.",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s21"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "text": "That night, I told Mom everything. She laughed at first. Then she looked downstairs, and stopped laughing.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "door",
+     "face": "hero",
+     "mood": "neutral"
+    },
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "mom",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "id": "s22"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Max, your dad has been smiling at the TV for two hours. It isn't even on.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "mom",
+   "voice_role": "mom",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s23"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "Nine o'clock. And right on time, the front door began to knock.",
+   "fx": [
+    "click@0.3",
+    "knock@0.6",
+    "knock@0.75"
+   ],
+   "clock": "9:00",
+   "id": "s24"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Mary, it's me. Please. I'm so cold out here. Just open the door.",
+   "fx": [
+    "knock@0.8"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera",
+    "act": "knock"
+   },
+   "voice_role": "man",
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Mom ran downstairs before I could stop her. Her hand was already on the lock.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "center",
+     "to": "door",
+     "act": "run"
+    },
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s26"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Then fake Dad stepped into the hallway, smiling, and said, go ahead, Mary. Open it.",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [
+    "sting@0.85"
+   ],
+   "id": "s27"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "If she opens it, Dad comes back, but Mom goes out there forever. Would you let her open the door? Follow for part seven.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "sting@0.3"
+   ],
+   "id": "s28"
+  }
+ ]
+}
