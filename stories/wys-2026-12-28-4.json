@@ -69,7 +69,7 @@
   {
    "id": "s5",
    "place": "stairs",
-   "text": "You hide on the stairs and call the front desk.",
+   "text": "You hide on the stairs. Then the hotel lobby calls you.",
    "fx": [
     "ring@0.7"
    ]
@@ -77,7 +77,7 @@
   {
    "id": "s6",
    "view": "call",
-   "text": "A sleepy clerk answers.",
+   "text": "A sleepy clerk is on the line.",
    "chat": "lobby"
   },
   {
@@ -118,7 +118,7 @@
   {
    "id": "s12",
    "place": "stairs",
-   "text": "But someone is already climbing up the stairs. Slowly.",
+   "text": "But someone is standing at the top of the stairs. Watching.",
    "figure": "far",
    "fx": [
     "steps@0.2"
