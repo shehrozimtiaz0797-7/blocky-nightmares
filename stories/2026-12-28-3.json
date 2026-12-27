@@ -1,0 +1,544 @@
+{
+ "id": "2026-12-28-3",
+ "style": "town",
+ "series": "town_rule",
+ "part": 7,
+ "title": "My Mom Almost Opened the Door for Dad After 9 PM 😨 (Part 7) #shorts",
+ "hook": "My mom almost opened the door to save my dad. Then a boy trapped since 1976 knocked from inside the town hall clock.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "dad",
+  "mom",
+  "clock",
+  "elias",
+  "townhall",
+  "grave",
+  "trade",
+  "1976"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "In my town, you never open a door after 9 PM. Tonight, my mom almost did it, to save my dad. Would you trade your mom?",
+   "fx": [
+    "bgm",
+    "knock@0.4",
+    "knock@0.55"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera",
+    "act": "knock"
+   },
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "I'm Max. Two nights ago, a thing traded places with my dad. Now real Dad knocks from outside.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "I jumped down the stairs and grabbed Mom's wrist. If you open it, you go out there instead!",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "to": "door",
+     "act": "run",
+     "mood": "scared"
+    },
+    {
+     "who": "mom",
+     "at": "door",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "slam@0.3"
+   ],
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Mom froze. Behind us, fake Dad sighed, like we had ruined a surprise.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "door",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "mom",
+   "fx": [],
+   "id": "s4"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Smart boy. But that was night two, son. One night left. Then he forgets you, and I keep his face.",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "voice_role": "man",
+   "fx": [
+    "sting@0.85"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "text": "Max, listen to me. The town hall clock. Elias is in the clock.",
+   "fx": [
+    "drone"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "porch"
+    ],
+    "face": "camera"
+   },
+   "voice_role": "whisper",
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "Then midnight. The knocking stopped. Mom held me until the sun came up.",
+   "fx": [
+    "click@0.8"
+   ],
+   "clock": "11:59",
+   "clock_to": "12:00",
+   "id": "s7"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "street",
+   "text": "In the morning, fake Dad walked to work, whistling. Straight toward the town hall.",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "sidewalk",
+     "to": "sidewalk_far",
+     "act": "walk",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "id": "s8"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "text": "At school, Lily said, that clock has been stuck at nine since Mrs. Hale vanished. Nobody ever fixes it.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "fx": [],
+   "id": "s9"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "side",
+   "text": "Elias Crowe. Margaret's little brother. The real one. Not the thing wearing his face as mayor.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "start",
+     "face": "lily",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "id": "s10"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "front",
+   "text": "After school, we snuck to the town hall. The plaza was empty. The clock still said nine.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "to": "steps",
+     "act": "walk"
+    },
+    {
+     "who": "lily",
+     "at": "plaza_left",
+     "to": "steps",
+     "act": "walk"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "id": "s11"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "text": "Up close, there were scratch marks all around the clock face. Fifty years of them. From the inside.",
+   "fx": [
+    "sting@0.7"
+   ],
+   "id": "s12"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "steps",
+   "text": "Then we heard it. A tiny knock, from high up in the clock. Knock. Knock. Knock.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "steps",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.5",
+    "knock@0.6",
+    "knock@0.7"
+   ],
+   "id": "s13"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "text": "Hello? Is someone there? My name is Elias. I'm twelve. Please, let me out.",
+   "fx": [
+    "musicbox"
+   ],
+   "voice_role": "child",
+   "id": "s14"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "text": "A twelve-year-old boy. Trapped up there since nineteen seventy-six. Still knocking.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s15"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "text": "Then the clock struck. Nine times. But my phone said six-fifteen.",
+   "fx": [
+    "ding@0.2",
+    "ding@0.4",
+    "ding@0.6",
+    "ding@0.8"
+   ],
+   "id": "s16"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "steps",
+   "text": "The big front door creaked open. Mayor Crowe stood there. And next to him, my dad.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "dad",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "mayor",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.2",
+    "sting@0.8"
+   ],
+   "id": "s17"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "text": "In my town hall, it's always nine o'clock, son. Come inside. It's warm.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "fx": [],
+   "id": "s18"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "front",
+   "text": "We ran. Down the steps, across the plaza, and we didn't stop until the graveyard.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "steps",
+     "to": "plaza",
+     "act": "run"
+    },
+    {
+     "who": "lily",
+     "at": "steps",
+     "to": "plaza_left",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s19"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "text": "Crowe's grave had cracked open. There was no coffin inside.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "old_grave",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "left",
+     "face": "old_grave",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "rumble@0.3"
+   ],
+   "id": "s20"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "text": "Just a small wooden door, lying flat in the dirt, with a brass knocker.",
+   "fx": [
+    "creak@0.6"
+   ],
+   "id": "s21"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "text": "Scratched into the wood: Open me, and I go home.",
+   "fx": [
+    "sting@0.6"
+   ],
+   "id": "s22"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "text": "That night was Dad's last night. Mom and I sat in my room with the lights on, waiting.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "bed",
+     "act": "sit",
+     "face": "door",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "id": "s23"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "text": "Eight fifty-nine. Then nine. Every lock on our street clicked shut.",
+   "fx": [
+    "click@0.85"
+   ],
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "But the first knock didn't come from the front door. It came from my bedroom door.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.5",
+    "knock@0.62",
+    "knock@0.74"
+   ],
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "Max, it's Elias. You found my door. Now open yours, and I'll bring your dad home.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "child",
+   "fx": [
+    "knock@0.9"
+   ],
+   "id": "s26"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Dad's last night. A lost boy, offering a trade. Would you open the door for Elias? Follow for part eight.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s27"
+  }
+ ]
+}
