@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 52.571,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.591,
+   "text": "You ran into the red hotel hallway, toward Grandpa's room. Something follows you."
+  },
+  {
+   "id": "s2",
+   "start": 5.271,
+   "dur": 2.572,
+   "text": "You bang on his door. Nobody opens."
+  },
+  {
+   "id": "s3",
+   "start": 8.343,
+   "dur": 1.678,
+   "text": "You broke the first rule."
+  },
+  {
+   "id": "s4",
+   "start": 10.521,
+   "dur": 1.794,
+   "text": "Now the hallway knows your name."
+  },
+  {
+   "id": "s5",
+   "start": 12.696,
+   "dur": 3.317,
+   "text": "You hide on the stairs. Then the hotel lobby calls you."
+  },
+  {
+   "id": "s6",
+   "start": 16.393,
+   "dur": 1.863,
+   "text": "A sleepy clerk is on the line."
+  },
+  {
+   "id": "s7",
+   "start": 18.756,
+   "dur": 5.312,
+   "text": "Front desk. We don't text guests. And our lights are never red."
+  },
+  {
+   "id": "s8",
+   "start": 24.448,
+   "dur": 3.125,
+   "text": "You look back. The red light is creeping down the hall."
+  },
+  {
+   "id": "s9",
+   "start": 28.073,
+   "dur": 3.954,
+   "text": "New rule. Never call the real front desk."
+  },
+  {
+   "id": "s10",
+   "start": 32.407,
+   "dur": 1.995,
+   "text": "Then Grandpa finally texts back."
+  },
+  {
+   "id": "s11",
+   "start": 34.902,
+   "dur": 4.956,
+   "text": "I'm in the lobby. Come down. Hurry."
+  },
+  {
+   "id": "s12",
+   "start": 40.238,
+   "dur": 3.281,
+   "text": "But someone is standing at the top of the stairs. Watching."
+  },
+  {
+   "id": "s13",
+   "start": 43.9,
+   "dur": 6.971,
+   "text": "The elevator opens beside you. What would you do? A, take the elevator? Or B, run down the stairs?"
+  }
+ ]
+}
