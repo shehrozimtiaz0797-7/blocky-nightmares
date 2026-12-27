@@ -1,0 +1,128 @@
+{
+ "id": "wys-2026-12-28-1",
+ "style": "wys_phone",
+ "title": "I Was Babysitting… Both Parents Knocked at Once 😨 #shorts",
+ "hook": "You're babysitting little Mia. Both parents text you to open a door at the same minute, but they left together.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "mrs": {
+   "name": "Mrs. Park",
+   "voice": "woman",
+   "color": "pink",
+   "status": "11:01 PM"
+  },
+  "mr": {
+   "name": "Mr. Park",
+   "voice": "man",
+   "color": "blue",
+   "status": "11:01 PM"
+  }
+ },
+ "choice": {
+  "a": "Open the front door",
+  "b": "Open the back door"
+ },
+ "keywords": [
+  "babysitting",
+  "two doors",
+  "mrs park",
+  "spot the mistake",
+  "knocking"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "door",
+   "text": "You're babysitting little Mia at 11 PM. Someone knocks, but her parents won't be back before one.",
+   "state": "closed",
+   "fx": [
+    "knock@0.45"
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "peephole",
+   "text": "Through the peephole, the porch is too dark to see.",
+   "light": "off"
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "text": "It's me, sweetie. Forgot my key.",
+   "who": "mrs"
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "text": "Open up. Is Lily asleep?",
+   "who": "mrs"
+  },
+  {
+   "id": "s5",
+   "place": "kitchen",
+   "text": "Then someone knocks on the back door too.",
+   "state": "closed",
+   "fx": [
+    "knock@0.3"
+   ]
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "text": "At the same minute, Mr. Park texts you.",
+   "chat": "mr",
+   "notif": "mr"
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "text": "I'm at the back door. Let me in, quick.",
+   "who": "mr"
+  },
+  {
+   "id": "s8",
+   "place": "hallway",
+   "text": "Two parents. Two doors. But they left together.",
+   "light": "flicker",
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "text": "Where is Mrs. Park?",
+   "who": "me",
+   "chat": "mr"
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "text": "Right here with me. Don't open the front.",
+   "who": "mr",
+   "strong": true
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "text": "Don't open the back. That's not him.",
+   "who": "mrs",
+   "strong": true,
+   "fx": [
+    "sting@0.5"
+   ]
+  },
+  {
+   "id": "s12",
+   "place": "livingroom",
+   "text": "One of them already made a mistake. Did you spot it?",
+   "state": "static"
+  },
+  {
+   "id": "s13",
+   "place": "door",
+   "text": "What would you do? A, open the front door? Or B, open the back door? Part two is coming today.",
+   "state": "feet"
+  }
+ ]
+}
