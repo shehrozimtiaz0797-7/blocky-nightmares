@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 58.667,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 7.224,
+   "text": "At 12 AM, your hotel hallway turned red. Then the front desk texted you. But who sends rules at midnight?"
+  },
+  {
+   "id": "s2",
+   "start": 8.024,
+   "dur": 2.303,
+   "text": "Night rules for room 1208."
+  },
+  {
+   "id": "s3",
+   "start": 10.826,
+   "dur": 2.535,
+   "text": "If the hallway is red, stay inside."
+  },
+  {
+   "id": "s4",
+   "start": 13.862,
+   "dur": 4.52,
+   "text": "Never open the door after midnight. Not for anyone."
+  },
+  {
+   "id": "s5",
+   "start": 18.762,
+   "dur": 2.981,
+   "text": "You're on a trip with Grandpa. He's asleep in the next room."
+  },
+  {
+   "id": "s6",
+   "start": 22.123,
+   "dur": 1.827,
+   "text": "Then three slow knocks at your door."
+  },
+  {
+   "id": "s7",
+   "start": 24.33,
+   "dur": 6.294,
+   "text": "Kiddo, it's Grandpa. I locked myself out. Open up."
+  },
+  {
+   "id": "s8",
+   "start": 31.004,
+   "dur": 3.077,
+   "text": "Through the peephole, a tall shape stands in the red light."
+  },
+  {
+   "id": "s9",
+   "start": 34.461,
+   "dur": 2.356,
+   "text": "But then your phone buzzes. It's Grandpa."
+  },
+  {
+   "id": "s10",
+   "start": 37.316,
+   "dur": 4.448,
+   "text": "Are you awake? Someone keeps knocking on my door."
+  },
+  {
+   "id": "s11",
+   "start": 42.264,
+   "dur": 1.763,
+   "text": "It's knocking on mine too."
+  },
+  {
+   "id": "s12",
+   "start": 44.526,
+   "dur": 1.954,
+   "text": "Then who is in my room with me?"
+  },
+  {
+   "id": "s13",
+   "start": 46.861,
+   "dur": 1.755,
+   "text": "Your door handle starts to turn."
+  },
+  {
+   "id": "s14",
+   "start": 49.515,
+   "dur": 7.452,
+   "text": "What would you do? A, hold the door shut? Or B, run to Grandpa's room? Part two is coming today."
+  }
+ ]
+}
