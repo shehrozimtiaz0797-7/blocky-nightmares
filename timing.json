@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 48.895,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 6.442,
+   "text": "You're babysitting little Mia at 11 PM. Someone knocks, but her parents won't be back before one."
+  },
+  {
+   "id": "s2",
+   "start": 7.122,
+   "dur": 2.608,
+   "text": "Through the peephole, the porch is too dark to see."
+  },
+  {
+   "id": "s3",
+   "start": 10.23,
+   "dur": 3.031,
+   "text": "It's me, sweetie. Forgot my key."
+  },
+  {
+   "id": "s4",
+   "start": 13.761,
+   "dur": 2.453,
+   "text": "Open up. Is Lily asleep?"
+  },
+  {
+   "id": "s5",
+   "start": 16.594,
+   "dur": 1.887,
+   "text": "Then someone knocks on the back door too."
+  },
+  {
+   "id": "s6",
+   "start": 18.861,
+   "dur": 2.199,
+   "text": "At the same minute, Mr. Park texts you."
+  },
+  {
+   "id": "s7",
+   "start": 21.56,
+   "dur": 3.341,
+   "text": "I'm at the back door. Let me in, quick."
+  },
+  {
+   "id": "s8",
+   "start": 25.282,
+   "dur": 3.51,
+   "text": "Two parents. Two doors. But they left together."
+  },
+  {
+   "id": "s9",
+   "start": 29.291,
+   "dur": 1.45,
+   "text": "Where is Mrs. Park?"
+  },
+  {
+   "id": "s10",
+   "start": 31.241,
+   "dur": 3.125,
+   "text": "Right here with me. Don't open the front."
+  },
+  {
+   "id": "s11",
+   "start": 34.866,
+   "dur": 2.795,
+   "text": "Don't open the back. That's not him."
+  },
+  {
+   "id": "s12",
+   "start": 38.041,
+   "dur": 2.909,
+   "text": "One of them already made a mistake. Did you spot it?"
+  },
+  {
+   "id": "s13",
+   "start": 41.33,
+   "dur": 5.865,
+   "text": "What would you do? A, open the front door? Or B, open the back door? Part two is coming today."
+  }
+ ]
+}
