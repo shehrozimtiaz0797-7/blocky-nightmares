@@ -1,0 +1,497 @@
+{
+ "id": "2026-12-28-4",
+ "style": "town",
+ "series": "town_rule",
+ "part": 8,
+ "title": "A Boy Missing Since 1976 Knocked on My Door 😨 (Part 8) #shorts",
+ "hook": "A boy missing since 1976 knocked on my bedroom door and offered to bring my dad home. Then I learned the torn half of the town's second rule.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "dad",
+  "mom",
+  "elias",
+  "grave",
+  "midnight",
+  "shadow",
+  "mayor",
+  "1976"
+ ],
+ "shots": [
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "In my town, you never open a door after 9 PM. Tonight, a boy missing since 1976 knocked, offering to bring my dad home. Would you trust him?",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "knock@0.5",
+    "knock@0.62"
+   ],
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "I'm Max. My dad was traded two nights ago. If he's still outside at midnight, he forgets us forever.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "I just need one open door, Max. I get my face back, your dad gets his. Everybody goes home.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "child",
+   "fx": [],
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "Then my phone buzzed. Lily. Don't open it. Ask him how he got inside your house.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "bed",
+     "act": "sit",
+     "face": "hero",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "buzz@0.1"
+   ],
+   "id": "s4"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "So I asked. The little voice went quiet. Then it got deeper.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "id": "s5"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "text": "The same way I always do, Captain Noodle. Your father let me in.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "door",
+     "mood": "scared"
+    }
+   ],
+   "voice_role": "creature",
+   "fx": [
+    "sting@0.8"
+   ],
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "text": "It wasn't Elias. It was the thing wearing Dad's face, using a lost boy's voice.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "mom",
+   "fx": [],
+   "id": "s7"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "text": "The rule only says doors. So I kissed Mom's forehead, opened my window, and climbed out.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "act": "peek",
+     "face": "away"
+    }
+   ],
+   "fx": [
+    "creak@0.4"
+   ],
+   "id": "s8"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "text": "I dropped onto the frozen lawn and ran. Every porch on our street had a shadow on it.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch_side",
+     "to": "sidewalk",
+     "act": "run"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_2",
+     "door_4"
+    ],
+    "face": "camera",
+    "act": "knock"
+   },
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "text": "As I ran past, they stopped knocking. And every single head turned to watch me.",
+   "fx": [
+    "drone"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "doors",
+    "heads": true
+   },
+   "id": "s10"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "street",
+   "text": "One shadow stepped off our porch and followed me. It walked exactly like Dad.",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "porch",
+     "to": "sidewalk",
+     "act": "walk"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s11"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "path",
+   "text": "Lily was waiting at the graveyard gate with a flashlight. Outside. After nine.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "gate",
+     "face": "camera",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "path",
+     "to": "gate",
+     "act": "run",
+     "flashlight": true
+    }
+   ],
+   "fx": [],
+   "id": "s12"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "grave",
+   "text": "The little door in Crowe's grave was knocking. From underneath.",
+   "fx": [
+    "knock@0.3",
+    "knock@0.5",
+    "knock@0.7"
+   ],
+   "id": "s13"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "name",
+   "text": "Please. I've been down here so long. I don't remember my mom's face anymore.",
+   "fx": [
+    "musicbox"
+   ],
+   "voice_role": "child",
+   "id": "s14"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "Lily grabbed my arm. If you open it, you take his place, Max. You'll be the one under the dirt.",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "on": "lily",
+   "fx": [],
+   "id": "s15"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "path",
+   "text": "Then the shadow that followed me walked through the gate. And spoke in Dad's real voice.",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "gate",
+     "to": "path",
+     "act": "walk"
+    }
+   ],
+   "fx": [
+    "creak@0.2"
+   ],
+   "id": "s16"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "Don't, Captain. That's what he wants. Every shadow on our street told me the torn half of Rule Two.",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "path",
+     "face": "camera",
+     "mood": "neutral",
+     "talk": true
+    }
+   ],
+   "on": "shade",
+   "voice_role": "man",
+   "fx": [],
+   "id": "s17"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "If a taken one opens the first door, every trade goes back. But whoever opens it stays outside forever.",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "path",
+     "face": "camera",
+     "mood": "neutral",
+     "talk": true
+    }
+   ],
+   "on": "shade",
+   "voice_role": "whisper",
+   "fx": [
+    "sting@0.85"
+   ],
+   "id": "s18"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "grave",
+   "text": "Dad knelt down and reached for the brass knocker. My phone said eleven fifty-nine.",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "old_grave",
+     "act": "sit",
+     "face": "camera"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s19"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "wide",
+   "text": "Then the iron gate creaked. Mayor Crowe walked in. And behind him, fake Dad. Holding Mom's hand.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "gate",
+     "to": "path",
+     "act": "walk",
+     "mood": "creepy"
+    },
+    {
+     "who": "dad",
+     "at": "gate",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "mom",
+     "at": "right",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.1",
+    "sting@0.7"
+   ],
+   "id": "s20"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "Mom was outside. After nine. Which means someone opened our front door.",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "right",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "on": "mom",
+   "fx": [
+    "heartbeat"
+   ],
+   "id": "s21"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "You're out of time, son. Your father forgets at midnight. And your mother just walked out the door.",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "path",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "on": "mayor",
+   "voice_role": "man",
+   "fx": [
+    "rumble@0.5"
+   ],
+   "id": "s22"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "text": "Dad at the grave door. Mom with the monster. One minute left. Who would you save? Follow for part nine.",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "gate",
+     "face": "camera",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "on": "hero",
+   "fx": [
+    "sting@0.4"
+   ],
+   "id": "s23"
+  }
+ ]
+}
