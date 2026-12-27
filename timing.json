@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 48.155,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 5.216,
+   "text": "You opened the front door for Mrs. Park. Nobody's there. Then the stairs creak behind you."
+  },
+  {
+   "id": "s2",
+   "start": 6.016,
+   "dur": 2.983,
+   "text": "Thank you, sweetie. I'm inside now."
+  },
+  {
+   "id": "s3",
+   "start": 9.38,
+   "dur": 3.293,
+   "text": "Slow steps climb the stairs. Toward Mia's room."
+  },
+  {
+   "id": "s4",
+   "start": 13.053,
+   "dur": 2.524,
+   "text": "Your phone buzzes. It's Mr. Park."
+  },
+  {
+   "id": "s5",
+   "start": 16.077,
+   "dur": 1.552,
+   "text": "Did you open the front door?"
+  },
+  {
+   "id": "s6",
+   "start": 18.13,
+   "dur": 2.988,
+   "text": "Yes. Mrs. Park came in."
+  },
+  {
+   "id": "s7",
+   "start": 21.617,
+   "dur": 1.685,
+   "text": "She's standing right next to me."
+  },
+  {
+   "id": "s8",
+   "start": 23.682,
+   "dur": 2.68,
+   "text": "You run upstairs. Mia's door is open."
+  },
+  {
+   "id": "s9",
+   "start": 26.742,
+   "dur": 2.993,
+   "text": "Mia is awake. She's staring at her closet."
+  },
+  {
+   "id": "s10",
+   "start": 30.115,
+   "dur": 5.469,
+   "text": "Someone came in and called me Lily. Lily lived here before us."
+  },
+  {
+   "id": "s11",
+   "start": 36.483,
+   "dur": 3.101,
+   "text": "Lily, come out. It's time to go."
+  },
+  {
+   "id": "s12",
+   "start": 39.965,
+   "dur": 6.49,
+   "text": "The steps stop outside the door. What would you do? A, answer as Lily? Or B, stay silent?"
+  }
+ ]
+}
