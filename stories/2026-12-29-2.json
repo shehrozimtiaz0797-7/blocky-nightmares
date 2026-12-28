@@ -1,0 +1,505 @@
+{
+ "id": "2026-12-29-2",
+ "style": "town",
+ "series": "town_rule",
+ "part": 10,
+ "title": "My Dad Forgot My Name, Then Knocked From Inside 😨 (Part 10) #shorts",
+ "hook": "My dad forgot my name at midnight. Now he's knocking from inside the very first door, and the town hall clock keeps erasing him.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "dad",
+  "clock",
+  "memory",
+  "key",
+  "elias",
+  "mayor",
+  "door"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "fx": [
+    "bgm",
+    "knock@0.6",
+    "knock@0.72"
+   ],
+   "crowd": {
+    "look": [
+     "shadow"
+    ],
+    "at": [
+     "neighbor_porch"
+    ],
+    "face": "camera",
+    "act": "knock"
+   },
+   "text": "In my town, you never open a door after 9 PM. My dad forgot my name. So why is he knocking from inside my neighbor's house?",
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I'm Max. My real dad was traded three nights ago. Now a thing with his face sleeps downstairs.",
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "act": "peek",
+     "face": "away"
+    }
+   ],
+   "fx": [
+    "creak@0.4"
+   ],
+   "text": "The rule says never open a door. Crossing the street isn't a door. So I climbed out my window again.",
+   "id": "s3"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch_side",
+     "act": "run",
+     "to": "road",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "I ran across the frozen road to Mrs. Hale's porch. The knocking stopped.",
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Hello? Who's out there? I can't remember how I got in here.",
+   "id": "s5"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Dad, it's me. Max. Your son. You have to remember.",
+   "id": "s6"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "voice_role": "man",
+   "text": "I'm sorry, kid. I don't have a son. I think I'd remember a son.",
+   "id": "s7"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "So I whispered the name only he ever called me. Captain Noodle.",
+   "id": "s8"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "musicbox"
+   ],
+   "voice_role": "man",
+   "text": "Captain... Noodle. Noodles with a spoon. Max? Max, is that you?",
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "He remembered. For a few seconds, my dad was really back.",
+   "id": "s10"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "front",
+   "fx": [
+    "ding@0.2",
+    "ding@0.4",
+    "ding@0.6",
+    "rumble@0.8"
+   ],
+   "text": "Then across town, the town hall clock rang. Nine times. At ten o'clock at night.",
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.7"
+   ],
+   "voice_role": "man",
+   "text": "Sorry. Who's out there? Do I know you?",
+   "id": "s12"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Every time that clock rings nine, he forgets again. The clock isn't telling time. It's eating his memories.",
+   "id": "s13"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_porch",
+     "act": "sit",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "I sat on the porch steps and talked to him until midnight. Each time, he remembered a little less.",
+   "id": "s14"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "dad",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "In the morning, fake Dad was waiting on our porch. Out late, Captain Noodle? Don't make me tell the mayor.",
+   "id": "s15"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "side",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "hero",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "start",
+     "face": "lily"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": [
+     "kid_green",
+     "kid_blue",
+     "kid_orange"
+    ],
+    "at": [
+     "kid_1",
+     "kid_4",
+     "kid_2"
+    ],
+    "heads": true
+   },
+   "text": "At school, I showed Lily the key again. Number nine. She went pale. I've seen that number. On the town hall clock.",
+   "id": "s16"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "There's a tiny door behind the nine. My grandma says Elias is in there. Maybe that's what keeps everyone forgetting.",
+   "id": "s17"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "steps",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "act": "walk",
+     "to": "steps"
+    },
+    {
+     "who": "lily",
+     "at": "plaza_left",
+     "act": "walk",
+     "to": "steps"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "After school, we snuck up the town hall steps. The clock still said nine.",
+   "id": "s18"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Up close, there was a tiny door in the clock face. With a keyhole. Right in the nine.",
+   "id": "s19"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "fx": [
+    "knock@0.45",
+    "knock@0.6",
+    "knock@0.75"
+   ],
+   "text": "Then it knocked. From inside. Knock. Knock. Knock.",
+   "id": "s20"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "low",
+   "fx": [
+    "musicbox"
+   ],
+   "voice_role": "child",
+   "text": "Is that a key? Please. I've been twelve years old for fifty years. Let me out.",
+   "id": "s21"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "steps",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "Lily grabbed my arm. It's always nine in there, Max. If you open it, you take his place.",
+   "id": "s22"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "front",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "door",
+     "act": "walk",
+     "to": "top",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "mayor",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "plaza",
+     "face": "mayor",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.2"
+   ],
+   "text": "Then the big front door opened behind us. Mayor Crowe stepped out, smiling that frozen smile.",
+   "id": "s23"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "on": "mayor",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "top",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Go on, son. Open it. I've waited fifty years for someone to bring me that key.",
+   "id": "s24"
+  },
+  {
+   "set": "townhall",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "steps",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "Why would the monster want me to open it? Would you use the key? Follow for part eleven.",
+   "id": "s25"
+  }
+ ]
+}
