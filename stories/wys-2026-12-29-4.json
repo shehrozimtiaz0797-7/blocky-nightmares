@@ -32,7 +32,7 @@
   {
    "id": "s1",
    "place": "street",
-   "light": "flicker",
+   "light": "on",
    "figure": "far",
    "fx": [
     "steps@0.2"
@@ -54,7 +54,7 @@
     "knock@0.2",
     "knock@0.6"
    ],
-   "text": "You knock and knock. His house stays dark."
+   "text": "You knock and knock. Nobody answers."
   },
   {
    "id": "s4",
