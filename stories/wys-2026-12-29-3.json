@@ -1,0 +1,132 @@
+{
+ "id": "wys-2026-12-29-3",
+ "style": "wys_phone",
+ "title": "Our New Doorbell Saw Someone at 3 AM… Nobody Knocked 😨 #shorts",
+ "hook": "At 3 AM, your new doorbell camera spots a stranger on the porch. Nobody rang. Nobody knocked.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "cam": {
+   "name": "Front Door Cam",
+   "voice": "robot",
+   "color": "red"
+  },
+  "oka": {
+   "name": "Mr. Okafor",
+   "voice": "man",
+   "color": "green",
+   "status": "next door"
+  }
+ },
+ "choice": {
+  "a": "Run to Mr. Okafor's",
+  "b": "Talk to the voice"
+ },
+ "keywords": [
+  "new house",
+  "doorbell camera",
+  "neighbor",
+  "3 am",
+  "front porch"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "door",
+   "state": "closed",
+   "fx": [
+    "ding@0.6"
+   ],
+   "text": "At 3 AM, your doorbell camera spots a stranger. Nobody rang. Nobody knocked."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "cam",
+   "text": "Motion at Front Door."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "chat": "cam",
+   "photo": {
+    "place": "peephole",
+    "figure": "near",
+    "light": "on"
+   },
+   "text": "The live picture shows a tall shape on the porch. Staring into the camera."
+  },
+  {
+   "id": "s4",
+   "place": "hallway",
+   "light": "flicker",
+   "text": "It's your first night in this house. You don't know anyone here yet."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "chat": "cam",
+   "notif": "oka",
+   "text": "Then your new neighbor texts you."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "oka",
+   "text": "Hi, it's Mr. Okafor next door. Is someone on your porch?"
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "me",
+   "chat": "oka",
+   "text": "The camera sees someone. I'm scared."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "who": "oka",
+   "text": "Don't open. Whatever it says, don't open."
+  },
+  {
+   "id": "s9",
+   "place": "peephole",
+   "figure": "near",
+   "light": "red",
+   "fx": [
+    "static@0.3"
+   ],
+   "text": "Then a voice comes out of the doorbell speaker."
+  },
+  {
+   "id": "s10",
+   "place": "peephole",
+   "figure": "near",
+   "light": "red",
+   "voice": "slow_man",
+   "text": "I used to live here. Can I come home?"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "cam",
+   "strong": true,
+   "fx": [
+    "sting@0.2"
+   ],
+   "text": "Motion in Kitchen."
+  },
+  {
+   "id": "s12",
+   "place": "kitchen",
+   "state": "open",
+   "figure": "far",
+   "light": "on",
+   "text": "But your only camera is on the front door."
+  },
+  {
+   "id": "s13",
+   "place": "stairs",
+   "text": "What would you do? A, run to Mr. Okafor's? Or B, talk to the voice? Part two is coming today."
+  }
+ ]
+}
