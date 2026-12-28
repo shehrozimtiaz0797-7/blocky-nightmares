@@ -31,7 +31,7 @@
   {
    "id": "s1",
    "place": "bedroom",
-   "clock": "9:47",
+   "clock": "11:58",
    "buzz": 2.4,
    "text": "You haven't left your bed all day. So why does your phone say 9,412 steps?"
   },
@@ -114,13 +114,6 @@
   },
   {
    "id": "s12",
-   "view": "chat",
-   "who": "steps",
-   "strong": true,
-   "text": "9,420 steps. Almost at your goal!"
-  },
-  {
-   "id": "s13",
    "place": "underbed",
    "state": "feet",
    "fx": [
@@ -130,7 +123,7 @@
    "text": "Then soft steps start circling your bed."
   },
   {
-   "id": "s14",
+   "id": "s13",
    "place": "hallway",
    "light": "flicker",
    "text": "What would you do? A, look under the bed? Or B, run downstairs? Part two is coming today."
