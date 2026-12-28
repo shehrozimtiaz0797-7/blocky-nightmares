@@ -1,0 +1,490 @@
+{
+ "id": "2026-12-29-1",
+ "style": "town",
+ "series": "town_rule",
+ "part": 9,
+ "title": "Dad Had One Minute to Open the Door in a Grave 😨 (Part 9) #shorts",
+ "hook": "At 11:59, my traded dad had one minute to open a little door in a grave, or forget me forever. Then the town hall clock struck midnight.",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "dad",
+  "grave",
+  "midnight",
+  "key",
+  "shadow",
+  "mayor",
+  "door"
+ ],
+ "shots": [
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "old_grave",
+     "act": "sit",
+     "face": "camera"
+    },
+    {
+     "who": "hero",
+     "at": "gate",
+     "face": "camera",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "fx": [
+    "bgm",
+    "heartbeat"
+   ],
+   "text": "In my town, you never open a door after 9 PM. At 11:59, my traded dad knelt at a grave door. One minute left. What would you do?",
+   "id": "s1"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "gate",
+     "face": "camera",
+     "mood": "scared",
+     "flashlight": true
+    }
+   ],
+   "fx": [],
+   "text": "I'm Max. Three nights ago, my dad was traded. Now his shadow knelt at Crowe's grave, one hand on the brass knocker.",
+   "id": "s2"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "path",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "gate",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "mom",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "And by the gate, the thing wearing Dad's face was holding my mom's hand.",
+   "id": "s3"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "left",
+     "act": "run",
+     "to": "path",
+     "mood": "scared"
+    },
+    {
+     "who": "mom",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "I didn't think. I ran across the graves and grabbed Mom's other hand.",
+   "id": "s4"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "dad",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "gate",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Take her, son. I only needed her outside.",
+   "id": "s5"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "mom",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "mom",
+   "text": "Nobody opened our door, Max. He said you fell from your window. So I climbed out after you.",
+   "id": "s6"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.7"
+   ],
+   "text": "The mayor lied. The rule only says doors. They had used my own trick against us.",
+   "id": "s7"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "grave",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "old_grave",
+     "act": "sit",
+     "face": "camera"
+    }
+   ],
+   "fx": [
+    "creak@0.3"
+   ],
+   "text": "Then Dad pulled the brass knocker. The little door in the grave creaked open.",
+   "id": "s8"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "name",
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "No boy inside. No coffin. Just a tiny brass key, lying in an empty hole.",
+   "id": "s9"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "mayor",
+   "actors": [
+    {
+     "who": "mayor",
+     "at": "gate",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Did you really think I'd keep the first door in the ground, son? That was just a doorbell.",
+   "id": "s10"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Then I remembered. Mrs. Hale said Elias opened his own front door in nineteen seventy-six.",
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "fx": [
+    "drone"
+   ],
+   "text": "The first door was never in the graveyard. It was across the street from my house. Mrs. Hale's door.",
+   "id": "s12"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "old_grave",
+     "face": "camera"
+    },
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "rumble@0.2",
+    "ding@0.5"
+   ],
+   "text": "Then, far away, the town hall clock struck midnight.",
+   "id": "s13"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "shade",
+   "actors": [
+    {
+     "who": "shade",
+     "at": "old_grave",
+     "face": "camera",
+     "mood": "neutral",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Dad's shadow slowly stood up and looked right at me. I'm sorry. Do I know you?",
+   "id": "s14"
+  },
+  {
+   "set": "graveyard",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "path",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Three nights outside. My dad had forgotten my name. Then every shadow in town faded into the dark.",
+   "id": "s15"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "porch",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "In the morning, fake Dad made pancakes, whistling. Mom smiled at him like nothing was wrong. She was faking it, for me.",
+   "id": "s16"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "mid",
+     "face": "lily"
+    },
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": [
+     "kid_blue",
+     "kid_orange",
+     "kid_green"
+    ],
+    "at": [
+     "kid_2",
+     "kid_5",
+     "kid_6"
+    ],
+    "heads": true
+   },
+   "text": "At school, I showed Lily the brass key from the grave. Scratched on it was one number. Nine.",
+   "id": "s17"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "Lily whispered, Rule Two says a taken one has to open the first door. But your dad doesn't even remember he's taken.",
+   "id": "s18"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "neighbor_porch",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "After school, I stood outside Mrs. Hale's house. Her front door had been wide open for three days.",
+   "id": "s19"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Inside, it was completely dark. And the key in my pocket felt ice cold.",
+   "id": "s20"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "fx": [
+    "click@0.85"
+   ],
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "text": "That night, I watched from my window. Eight fifty-nine. Then nine.",
+   "id": "s21"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "fx": [
+    "creak@0.2",
+    "slam@0.8"
+   ],
+   "text": "Across the street, Mrs. Hale's front door slowly swung shut. By itself.",
+   "id": "s22"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "fx": [
+    "knock@0.4",
+    "knock@0.55",
+    "knock@0.7"
+   ],
+   "text": "Then someone knocked. Not on that door. From inside it.",
+   "id": "s23"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "neighbor",
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "man",
+   "text": "Hello? Is anyone out there? I don't know whose house this is. Please, let me out.",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "act": "peek",
+     "face": "away"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "It was Dad's voice. Trapped behind the very first door. Would you cross the street after nine? Follow for part ten.",
+   "id": "s25"
+  }
+ ]
+}
