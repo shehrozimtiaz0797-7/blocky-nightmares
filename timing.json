@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 52.109,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 5.925,
+   "text": "At 3 AM, your doorbell camera spots a stranger. Nobody rang. Nobody knocked."
+  },
+  {
+   "id": "s2",
+   "start": 6.725,
+   "dur": 1.757,
+   "text": "Motion at Front Door."
+  },
+  {
+   "id": "s3",
+   "start": 8.863,
+   "dur": 4.459,
+   "text": "The live picture shows a tall shape on the porch. Staring into the camera."
+  },
+  {
+   "id": "s4",
+   "start": 13.702,
+   "dur": 3.449,
+   "text": "It's your first night in this house. You don't know anyone here yet."
+  },
+  {
+   "id": "s5",
+   "start": 17.531,
+   "dur": 1.466,
+   "text": "Then your new neighbor texts you."
+  },
+  {
+   "id": "s6",
+   "start": 19.498,
+   "dur": 4.459,
+   "text": "Hi, it's Mr. Okafor next door. Is someone on your porch?"
+  },
+  {
+   "id": "s7",
+   "start": 24.457,
+   "dur": 3.5,
+   "text": "The camera sees someone. I'm scared."
+  },
+  {
+   "id": "s8",
+   "start": 28.457,
+   "dur": 3.413,
+   "text": "Don't open. Whatever it says, don't open."
+  },
+  {
+   "id": "s9",
+   "start": 32.25,
+   "dur": 2.344,
+   "text": "Then a voice comes out of the doorbell speaker."
+  },
+  {
+   "id": "s10",
+   "start": 34.974,
+   "dur": 3.576,
+   "text": "I used to live here. Can I come home?"
+  },
+  {
+   "id": "s11",
+   "start": 39.05,
+   "dur": 1.452,
+   "text": "Motion in Kitchen."
+  },
+  {
+   "id": "s12",
+   "start": 40.882,
+   "dur": 2.296,
+   "text": "But your only camera is on the front door."
+  },
+  {
+   "id": "s13",
+   "start": 43.558,
+   "dur": 6.851,
+   "text": "What would you do? A, run to Mr. Okafor's? Or B, talk to the voice? Part two is coming today."
+  }
+ ]
+}
