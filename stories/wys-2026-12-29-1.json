@@ -1,0 +1,139 @@
+{
+ "id": "wys-2026-12-29-1",
+ "style": "wys_phone",
+ "title": "I Was Sick in Bed All Day… My Phone Counted 9,412 Steps 😨 #shorts",
+ "hook": "You haven't left your bed all day. So why does your phone say 9,412 steps, in circles around your bed?",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "steps": {
+   "name": "Step Tracker",
+   "voice": "robot",
+   "color": "teal"
+  },
+  "rosa": {
+   "name": "Aunt Rosa",
+   "voice": "woman",
+   "color": "purple"
+  }
+ },
+ "choice": {
+  "a": "Look under the bed",
+  "b": "Run downstairs"
+ },
+ "keywords": [
+  "step counter",
+  "sick day",
+  "under the bed",
+  "phone notification",
+  "aunt rosa"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "bedroom",
+   "clock": "9:47",
+   "buzz": 2.4,
+   "text": "You haven't left your bed all day. So why does your phone say 9,412 steps?"
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "steps",
+   "text": "Great job! 9,412 steps today."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "chat": "steps",
+   "text": "You've been sick in bed since breakfast."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "chat": "steps",
+   "photo": {
+    "place": "bedroom"
+   },
+   "text": "Then it shows today's walking route. One small circle. Around your own bed."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "steps",
+   "fx": [
+    "ding@0.1"
+   ],
+   "text": "9,413 steps. Keep going!"
+  },
+  {
+   "id": "s6",
+   "place": "bedroom",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "You're lying perfectly still. And the number keeps going up."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "chat": "steps",
+   "notif": "rosa",
+   "text": "Then Aunt Rosa texts you."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "who": "rosa",
+   "text": "Feeling better? I saw you walking around your room."
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "me",
+   "chat": "rosa",
+   "text": "I haven't left my bed all day."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "rosa",
+   "photo": {
+    "place": "window",
+    "figure": "near"
+   },
+   "text": "She sends a photo from the street. Someone is standing at your window."
+  },
+  {
+   "id": "s11",
+   "place": "window",
+   "figure": "near",
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "That's your window. But you're lying in bed."
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "who": "steps",
+   "strong": true,
+   "text": "9,420 steps. Almost at your goal!"
+  },
+  {
+   "id": "s13",
+   "place": "underbed",
+   "state": "feet",
+   "fx": [
+    "steps@0.2"
+   ],
+   "pause": 0.8,
+   "text": "Then soft steps start circling your bed."
+  },
+  {
+   "id": "s14",
+   "place": "hallway",
+   "light": "flicker",
+   "text": "What would you do? A, look under the bed? Or B, run downstairs? Part two is coming today."
+  }
+ ]
+}
