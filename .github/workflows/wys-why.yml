@@ -1,0 +1,28 @@
+name: WYS check
+# Read only: asks YouTube why the Shorts of Would You Survive? get no views (status, restrictions, kids flag, processing). Prints no login data.
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          T: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          I: ${{ secrets.WYS_YT_CLIENT_ID }}
+          S: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+        run: |
+          cat > c.js <<'E'
+          (async () => {
+            const e = process.env, k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.I, client_secret: e.S, refresh_token: e.T, grant_type: 'refresh_token' }) })).json();
+            if (!k.access_token) return console.log('R: login', k.error);
+            const g = async p => (await fetch('https://www.googleapis.com/youtube/v3/' + p, { headers: { Authorization: 'Bearer ' + k.access_token } })).json();
+            const c = (await g('channels?part=snippet,status,statistics,contentDetails,brandingSettings&mine=true')).items[0];
+            console.log('R: channel', JSON.stringify({ t: c.snippet.title, at: c.snippet.publishedAt, country: c.snippet.country, status: c.status, st: c.statistics, b: c.brandingSettings.channel }));
+            const l = await g('playlistItems?part=contentDetails&maxResults=30&playlistId=' + c.contentDetails.relatedPlaylists.uploads);
+            const v = await g('videos?part=snippet,status,contentDetails,statistics,processingDetails,topicDetails&id=' + l.items.map(x => x.contentDetails.videoId).join(','));
+            for (const x of v.items) console.log('R:', JSON.stringify({ id: x.id, t: x.snippet.title.slice(0, 40), at: x.snippet.publishedAt, cat: x.snippet.categoryId, lang: [x.snippet.defaultLanguage, x.snippet.defaultAudioLanguage], s: x.status, dur: x.contentDetails.duration, rat: x.contentDetails.contentRating, reg: x.contentDetails.regionRestriction, def: x.contentDetails.definition, pr: (x.processingDetails || {}).processingStatus, v: x.statistics.viewCount, topic: ((x.topicDetails || {}).topicCategories || []).map(z => z.split('/').pop()) }));
+          })();
+          E
+          node c.js
