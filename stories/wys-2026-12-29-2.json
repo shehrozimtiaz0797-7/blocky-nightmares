@@ -41,19 +41,22 @@
    "id": "s2",
    "place": "underbed",
    "state": "empty",
-   "text": "Nothing there. Just your old lost phone, glowing on the floor."
+   "text": "Nothing there. Just dust. Then your phone buzzes."
   },
   {
    "id": "s3",
    "view": "chat",
    "who": "steps",
-   "text": "Old phone found. Sharing steps."
+   "fx": [
+    "ding@0.1"
+   ],
+   "text": "Your old phone is nearby. Under your bed."
   },
   {
    "id": "s4",
    "view": "chat",
    "chat": "steps",
-   "text": "The steps came from your old phone. Something carried it around your bed."
+   "text": "Your old lost phone. Something carried it around your bed all day."
   },
   {
    "id": "s5",
