@@ -1,0 +1,136 @@
+{
+ "id": "wys-2026-12-29-4",
+ "style": "wys_phone",
+ "title": "I Ran to My Neighbor at 3 AM… My Doorbell Said Thank You 😨 (Part 2) #shorts",
+ "hook": "Something stood on your porch at 3 AM. You ran next door. Then your doorbell said thank you.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "cam": {
+   "name": "Front Door Cam",
+   "voice": "robot",
+   "color": "red"
+  },
+  "oka": {
+   "name": "Mr. Okafor",
+   "voice": "man",
+   "color": "green",
+   "status": "next door"
+  }
+ },
+ "choice": {
+  "a": "Go into his dark house",
+  "b": "Knock on your own door"
+ },
+ "keywords": [
+  "new house",
+  "doorbell camera",
+  "neighbor",
+  "locked out",
+  "3 am"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "street",
+   "light": "flicker",
+   "figure": "far",
+   "fx": [
+    "steps@0.2"
+   ],
+   "text": "Something stood on your porch at 3 AM. So you ran next door, to Mr. Okafor's."
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "me",
+   "chat": "oka",
+   "text": "I'm at your door. Please open!"
+  },
+  {
+   "id": "s3",
+   "place": "door",
+   "state": "closed",
+   "fx": [
+    "knock@0.2",
+    "knock@0.6"
+   ],
+   "text": "You knock and knock. His house stays dark."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "oka",
+   "text": "Coming down. Stay right there."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "cam",
+   "fx": [
+    "ding@0.1"
+   ],
+   "text": "Front Door unlocked."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "chat": "cam",
+   "text": "Your own front door just unlocked. And you have the only key."
+  },
+  {
+   "id": "s7",
+   "place": "window",
+   "figure": "near",
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "Up in your bedroom window, a tall shape looks down at you."
+  },
+  {
+   "id": "s8",
+   "place": "street",
+   "light": "on",
+   "fx": [
+    "static@0.2"
+   ],
+   "text": "Across the yard, your doorbell speaker crackles."
+  },
+  {
+   "id": "s9",
+   "place": "street",
+   "light": "on",
+   "voice": "slow_man",
+   "pause": 0.6,
+   "text": "Thank you for leaving. I'm home now."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "cam",
+   "strong": true,
+   "text": "All doors locked. Goodnight."
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "chat": "cam",
+   "text": "It never wanted to come in. It wanted you out."
+  },
+  {
+   "id": "s12",
+   "place": "door",
+   "state": "open",
+   "figure": "far",
+   "fx": [
+    "creak@0.2"
+   ],
+   "text": "Behind you, Mr. Okafor's door creaks open. It's dark inside."
+  },
+  {
+   "id": "s13",
+   "place": "street",
+   "light": "flicker",
+   "text": "What would you do? A, go into his dark house? Or B, knock on your own door?"
+  }
+ ]
+}
