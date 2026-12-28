@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 52.328,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 5.733,
+   "text": "Something stood on your porch at 3 AM. So you ran next door, to Mr. Okafor's."
+  },
+  {
+   "id": "s2",
+   "start": 6.533,
+   "dur": 2.988,
+   "text": "I'm at your door. Please open!"
+  },
+  {
+   "id": "s3",
+   "start": 9.901,
+   "dur": 2.56,
+   "text": "You knock and knock. Nobody answers."
+  },
+  {
+   "id": "s4",
+   "start": 12.961,
+   "dur": 2.728,
+   "text": "Coming down. Stay right there."
+  },
+  {
+   "id": "s5",
+   "start": 16.189,
+   "dur": 1.818,
+   "text": "Front Door unlocked."
+  },
+  {
+   "id": "s6",
+   "start": 18.387,
+   "dur": 3.702,
+   "text": "Your own front door just unlocked. And you have the only key."
+  },
+  {
+   "id": "s7",
+   "start": 22.469,
+   "dur": 3.462,
+   "text": "Up in your bedroom window, a tall shape looks down at you."
+  },
+  {
+   "id": "s8",
+   "start": 26.311,
+   "dur": 3.005,
+   "text": "Across the yard, your doorbell speaker crackles."
+  },
+  {
+   "id": "s9",
+   "start": 29.696,
+   "dur": 3.634,
+   "text": "Thank you for leaving. I'm home now."
+  },
+  {
+   "id": "s10",
+   "start": 33.929,
+   "dur": 3.323,
+   "text": "All doors locked. Goodnight."
+  },
+  {
+   "id": "s11",
+   "start": 37.633,
+   "dur": 2.704,
+   "text": "It never wanted to come in. It wanted you out."
+  },
+  {
+   "id": "s12",
+   "start": 40.717,
+   "dur": 4.339,
+   "text": "Behind you, Mr. Okafor's door creaks open. It's dark inside."
+  },
+  {
+   "id": "s13",
+   "start": 45.436,
+   "dur": 5.192,
+   "text": "What would you do? A, go into his dark house? Or B, knock on your own door?"
+  }
+ ]
+}
