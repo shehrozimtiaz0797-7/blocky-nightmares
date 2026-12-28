@@ -1,0 +1,130 @@
+{
+ "id": "wys-2026-12-29-2",
+ "style": "wys_phone",
+ "title": "My Lost Phone Was Under My Bed… It Counted 9,430 Steps 😨 (Part 2) #shorts",
+ "hook": "Your phone counted steps around your bed all day. So you looked under it, and found your old lost phone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "steps": {
+   "name": "Step Tracker",
+   "voice": "robot",
+   "color": "teal"
+  },
+  "rosa": {
+   "name": "Aunt Rosa",
+   "voice": "woman",
+   "color": "purple"
+  }
+ },
+ "choice": {
+  "a": "Open the front door",
+  "b": "Hide in the kitchen"
+ },
+ "keywords": [
+  "step counter",
+  "lost phone",
+  "under the bed",
+  "aunt rosa",
+  "bedroom window"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "underbed",
+   "state": "empty",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "You never left your bed. Something else walked 9,412 steps around it. So you look underneath."
+  },
+  {
+   "id": "s2",
+   "place": "underbed",
+   "state": "empty",
+   "text": "Nothing there. Just your old lost phone, glowing on the floor."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "who": "steps",
+   "text": "Old phone found. Sharing steps."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "chat": "steps",
+   "text": "The steps came from your old phone. Something carried it around your bed."
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "rosa",
+   "notif": "rosa",
+   "text": "I'm at your front door. Come down and let me in."
+  },
+  {
+   "id": "s6",
+   "place": "stairs",
+   "fx": [
+    "steps@0.3"
+   ],
+   "text": "You grab your phone and run down the stairs."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "steps",
+   "fx": [
+    "buzz@0.1"
+   ],
+   "text": "New photo saved."
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "chat": "steps",
+   "photo": {
+    "place": "stairs"
+   },
+   "text": "The old phone took a photo. Of you on the stairs. From behind."
+  },
+  {
+   "id": "s9",
+   "place": "door",
+   "state": "closed",
+   "fx": [
+    "knock@0.3"
+   ],
+   "text": "You reach the front door. Aunt Rosa knocks."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "rosa",
+   "strong": true,
+   "text": "Why are you still upstairs? I can see you in your window."
+  },
+  {
+   "id": "s11",
+   "place": "window",
+   "figure": "near",
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "But you're downstairs. So who is in your room?"
+  },
+  {
+   "id": "s12",
+   "view": "chat",
+   "who": "steps",
+   "text": "Steps today: 9,430. Coming down the stairs."
+  },
+  {
+   "id": "s13",
+   "place": "kitchen",
+   "state": "open",
+   "light": "flicker",
+   "text": "What would you do? A, open the front door? Or B, hide in the kitchen?"
+  }
+ ]
+}
