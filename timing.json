@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 55.139,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.483,
+   "text": "You ran into the dark school to escape passenger two. It followed you inside."
+  },
+  {
+   "id": "s2",
+   "start": 5.283,
+   "dur": 2.489,
+   "text": "Passenger two is still on your trip."
+  },
+  {
+   "id": "s3",
+   "start": 8.152,
+   "dur": 3.281,
+   "text": "Under the red exit light, something stands at the end of the hallway."
+  },
+  {
+   "id": "s4",
+   "start": 11.933,
+   "dur": 2.897,
+   "text": "I'm outside the school. Where are you?"
+  },
+  {
+   "id": "s5",
+   "start": 15.33,
+   "dur": 3.325,
+   "text": "Inside. Something's in here with me."
+  },
+  {
+   "id": "s6",
+   "start": 19.035,
+   "dur": 4.183,
+   "text": "Then footsteps come down the stairs. Slow. Getting closer."
+  },
+  {
+   "id": "s7",
+   "start": 23.598,
+   "dur": 3.089,
+   "text": "You burst out onto the street. But Theo isn't here."
+  },
+  {
+   "id": "s8",
+   "start": 27.187,
+   "dur": 5.24,
+   "text": "Wait. I never booked you a ride. My phone was dead all night."
+  },
+  {
+   "id": "s9",
+   "start": 32.807,
+   "dur": 3.353,
+   "text": "But the first text came from his number. Twenty minutes ago."
+  },
+  {
+   "id": "s10",
+   "start": 36.54,
+   "dur": 1.526,
+   "text": "Then one last trip update."
+  },
+  {
+   "id": "s11",
+   "start": 38.567,
+   "dur": 5.747,
+   "text": "Passenger two's drop-off: your home address. Mom is waiting."
+  },
+  {
+   "id": "s12",
+   "start": 44.694,
+   "dur": 3.413,
+   "text": "Back at the school, the door slowly swings open behind you."
+  },
+  {
+   "id": "s13",
+   "start": 48.487,
+   "dur": 4.952,
+   "text": "What would you do? A, race home to warn Mom? Or B, call the police?"
+  }
+ ]
+}
