@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 57.81,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 6.575,
+   "text": "You're upstairs alone at 11:50 PM on New Year's Eve. So why is your new text from tomorrow?"
+  },
+  {
+   "id": "s2",
+   "start": 7.375,
+   "dur": 4.157,
+   "text": "Happy New Year. Sorry I couldn't warn you sooner."
+  },
+  {
+   "id": "s3",
+   "start": 12.032,
+   "dur": 2.986,
+   "text": "At 11:52, the lights go out."
+  },
+  {
+   "id": "s4",
+   "start": 15.398,
+   "dur": 3.942,
+   "text": "At 11:52 exactly, every light in the house goes out."
+  },
+  {
+   "id": "s5",
+   "start": 19.84,
+   "dur": 2.7,
+   "text": "Who is this? How did you know?"
+  },
+  {
+   "id": "s6",
+   "start": 23.04,
+   "dur": 3.48,
+   "text": "At 11:55, something knocks on your window."
+  },
+  {
+   "id": "s7",
+   "start": 26.9,
+   "dur": 4.844,
+   "text": "Your room is upstairs. At 11:55, something knocks on the window."
+  },
+  {
+   "id": "s8",
+   "start": 32.124,
+   "dur": 1.911,
+   "text": "Then Nana texts from downstairs."
+  },
+  {
+   "id": "s9",
+   "start": 34.535,
+   "dur": 4.36,
+   "text": "Power's out, sweetie. Stay in your room."
+  },
+  {
+   "id": "s10",
+   "start": 39.395,
+   "dur": 3.611,
+   "text": "At midnight, when the fireworks start, it gets in."
+  },
+  {
+   "id": "s11",
+   "start": 43.386,
+   "dur": 5.072,
+   "text": "Outside, the neighbors start counting down. Ten. Nine. Eight."
+  },
+  {
+   "id": "s12",
+   "start": 48.838,
+   "dur": 7.272,
+   "text": "What would you do? A, hide with Nana downstairs? Or B, block the window? Part two is coming today."
+  }
+ ]
+}
