@@ -1,0 +1,604 @@
+{
+ "style": "town",
+ "series": "town_rule",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "id": "2026-12-30-4",
+ "part": 16,
+ "title": "I Found My Own Name in the Town's Missing Book 😨 (Part 16) #shorts",
+ "hook": "Under my town, the woman in the yellow coat keeps a book of everyone who opened after 9 PM. My name was at the bottom, and the ink was still wet.",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow",
+  "elias": "kid_green",
+  "spare": "boy",
+  "lily_fake": "girl"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "ledger",
+  "landlady",
+  "spare",
+  "window",
+  "lily",
+  "elias",
+  "rent",
+  "door"
+ ],
+ "shots": [
+  {
+   "set": "school",
+   "time": "night",
+   "cam": "toward",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "end",
+     "act": "walk",
+     "to": "far",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "heartbeat"
+   ],
+   "crowd": {
+    "look": [
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_4",
+     "kid_5",
+     "kid_6"
+    ],
+    "face": "camera",
+    "heads": true
+   },
+   "text": "In my town, you never open a door after 9 PM. Under the town, I found a book of everyone who did. My name was last. Why?",
+   "id": "s1"
+  },
+  {
+   "set": "school",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I'm Max. Everyone who ever opened after nine is down here. And my spare is asleep in my bed upstairs.",
+   "id": "s2"
+  },
+  {
+   "set": "school",
+   "time": "night",
+   "cam": "hall",
+   "actors": [
+    {
+     "who": "elias",
+     "at": "kid_4",
+     "act": "run",
+     "to": "start",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "mid",
+     "act": "run",
+     "to": "start",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "lockers",
+     "act": "run",
+     "to": "start",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Elias grabbed our hands. Don't run from her. Run to the town hall. That's where she keeps the book.",
+   "id": "s3"
+  },
+  {
+   "set": "school",
+   "time": "night",
+   "cam": "close",
+   "on": "fake",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "far",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "creature",
+   "text": "Run if you like, Max. Every road down here leads back to me.",
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "road_far",
+     "act": "run",
+     "to": "road",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "crowd": {
+    "look": [
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "camera",
+    "heads": true
+   },
+   "text": "We ran out onto my street. But wrong. Every house dark. A shadow on every porch, facing the door.",
+   "id": "s5"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "doors",
+   "actors": [],
+   "fx": [
+    "sting@0.5"
+   ],
+   "scratches": true,
+   "text": "Every front door had a number scratched into it. One. Two. Three. All the way to a hundred and twelve.",
+   "id": "s6"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "elias",
+   "actors": [
+    {
+     "who": "elias",
+     "at": "road",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "One number for every opener. Every rent payment since Pinecrest was built.",
+   "id": "s7"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "front",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "plaza",
+     "face": "away",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "plaza_left",
+     "face": "away",
+     "mood": "scared"
+    },
+    {
+     "who": "elias",
+     "at": "flag",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "rumble@0.4"
+   ],
+   "clock": "9:00",
+   "text": "The town hall clock said nine. Down here, it always says nine.",
+   "id": "s8"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "steps",
+   "actors": [
+    {
+     "who": "elias",
+     "at": "steps",
+     "act": "walk",
+     "to": "top",
+     "mood": "scared"
+    },
+    {
+     "who": "hero",
+     "at": "plaza",
+     "act": "walk",
+     "to": "steps",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Inside, on a stone desk, lay a huge black book. Elias called it the Ledger.",
+   "id": "s9"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "top",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "Max, look. Names. Mrs. Hale. Elias Crowe. Your dad. And at the very bottom...",
+   "id": "s10"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "top",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.3",
+    "heartbeat"
+   ],
+   "text": "My name. Max. Opened at nine oh one. Dated tonight. And the ink was still wet.",
+   "id": "s11"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "top",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "But I hadn't opened anything. Then I understood. It wasn't about me. It was about my spare.",
+   "id": "s12"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "close",
+   "on": "elias",
+   "actors": [
+    {
+     "who": "elias",
+     "at": "top",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "If your spare opens a door or window tonight, it pays the rent with your name. And you stay down here forever.",
+   "id": "s13"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "bed",
+     "act": "walk",
+     "to": "door",
+     "face": "away",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "creak@0.5"
+   ],
+   "text": "Up above, my spare slid out of my bed, and walked to my bedroom door. Slowly.",
+   "id": "s14"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "spare",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "window",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Max is going to love it down there.",
+   "id": "s15"
+  },
+  {
+   "set": "townhall",
+   "time": "night",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "top",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [
+    "slam@0.2"
+   ],
+   "text": "My hatch is the closest way up. Nine houses away. Run!",
+   "id": "s16"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk_far",
+     "act": "run",
+     "to": "sidewalk",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "road_far",
+     "act": "run",
+     "to": "road",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "rumble@0.2",
+    "heartbeat"
+   ],
+   "crowd": {
+    "look": [
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow",
+     "shadow"
+    ],
+    "at": [
+     "door_1",
+     "door_2",
+     "door_3",
+     "door_5",
+     "door_6",
+     "door_7"
+    ],
+    "face": "camera",
+    "heads": true
+   },
+   "text": "We ran. Behind us, every shadow stepped off its porch, and followed.",
+   "id": "s17"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "fake",
+   "actors": [
+    {
+     "who": "fake",
+     "at": "road_far",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "creature",
+   "text": "Pay up, Pinecrest. Pay up.",
+   "id": "s18"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "act": "look_back",
+     "mood": "scared"
+    },
+    {
+     "who": "lily",
+     "at": "bed",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.6"
+   ],
+   "text": "We dove through the gap in the hatch, and climbed up into Lily's room. Her spare was gone. So was the lock.",
+   "id": "s19"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Through Lily's window, I could see my house across the street. And my bedroom light.",
+   "id": "s20"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "click@0.85"
+   ],
+   "clock": "9:00",
+   "clock_to": "9:01",
+   "text": "The clock on Lily's desk flipped. Nine oh one.",
+   "id": "s21"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "porch_high",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "porch",
+     "act": "wave",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "creak@0.3",
+    "sting@0.7"
+   ],
+   "text": "And across the street, my front door swung open. My spare stepped onto our porch, and waved at me, grinning.",
+   "id": "s22"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "on": "spare",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Thanks for the bed, Max. Rent's paid.",
+   "id": "s23"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "lily",
+   "actors": [
+    {
+     "who": "lily",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "Max. Your hands. I can see through your hands.",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "My name was in the book. And the book was collecting. Who's the real Max now? Follow for part seventeen.",
+   "id": "s25"
+  }
+ ]
+}
