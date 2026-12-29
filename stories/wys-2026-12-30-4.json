@@ -1,0 +1,124 @@
+{
+ "id": "wys-2026-12-30-4",
+ "style": "wys_phone",
+ "title": "The 11:59 Text Tricked Me Into Opening the Door 😨 (Part 2) #shorts",
+ "hook": "Something knocked on your upstairs window on New Year's Eve, so you ran to Nana. Then the text from tomorrow asked you to open the back door.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "unk": {
+   "name": "Unknown Number",
+   "voice": "slow_woman",
+   "color": "pink",
+   "status": "Jan 1, 12:01 AM"
+  },
+  "nana": {
+   "name": "Nana",
+   "voice": "old_woman",
+   "color": "green",
+   "status": "upstairs"
+  }
+ },
+ "choice": {
+  "a": "Race it to Nana",
+  "b": "Run outside for help"
+ },
+ "keywords": [
+  "new year's eve",
+  "text from tomorrow",
+  "back door",
+  "nana",
+  "fireworks"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "stairs",
+   "text": "Something knocked on your upstairs window. So you ran down the dark stairs to Nana.",
+   "fx": [
+    "knock@0.1",
+    "steps@0.5"
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "livingroom",
+   "text": "The living room is pitch black. Nana's chair is empty.",
+   "state": "off"
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "who": "unk",
+   "text": "Nana went out back. Open the kitchen door for her."
+  },
+  {
+   "id": "s4",
+   "place": "kitchen",
+   "text": "The back door is locked. Outside, the neighbors count down.",
+   "state": "closed",
+   "light": "off"
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "me",
+   "chat": "unk",
+   "text": "Is Nana really out there?"
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "unk",
+   "text": "Hurry. It's 11:59. She's cold."
+  },
+  {
+   "id": "s7",
+   "place": "kitchen",
+   "text": "You unlock it. The door swings open. Nobody's there.",
+   "state": "open",
+   "fx": [
+    "creak@0.2"
+   ]
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "chat": "nana",
+   "text": "Then a text from Nana. She went upstairs to check on you.",
+   "notif": "nana"
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "nana",
+   "text": "I never went outside. Who opened the back door?",
+   "strong": true
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "unk",
+   "text": "Happy New Year. Thanks for letting me in.",
+   "fx": [
+    "sting@0.3"
+   ]
+  },
+  {
+   "id": "s11",
+   "place": "hallway",
+   "text": "Fireworks boom outside. Something walks past you, toward the stairs.",
+   "light": "red",
+   "figure": "near",
+   "fx": [
+    "thunder@0.1",
+    "steps@0.6"
+   ]
+  },
+  {
+   "id": "s12",
+   "place": "stairs",
+   "text": "What would you do? A, race it to Nana? Or B, run outside for help?",
+   "figure": "far"
+  }
+ ]
+}
