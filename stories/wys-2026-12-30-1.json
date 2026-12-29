@@ -1,0 +1,137 @@
+{
+ "id": "wys-2026-12-30-1",
+ "style": "wys_phone",
+ "title": "My Ride Says 2 Passengers… But I Was Alone 😨 #shorts",
+ "hook": "Your ride says it's waiting for passenger two. But you're standing on a dark street alone.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "ride": {
+   "name": "Trip Update",
+   "voice": "robot",
+   "color": "amber",
+   "status": "10:12 PM"
+  },
+  "theo": {
+   "name": "Theo",
+   "voice": "man",
+   "color": "blue",
+   "status": "big brother"
+  }
+ },
+ "choice": {
+  "a": "Run into the school",
+  "b": "Wait for the car"
+ },
+ "keywords": [
+  "ride home",
+  "second passenger",
+  "dark street",
+  "big brother",
+  "after school"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "street",
+   "text": "You're alone on a dark street at 10 PM. So why does your ride say two passengers?",
+   "light": "on",
+   "fx": [
+    "ding@0.6"
+   ]
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "theo",
+   "text": "Booked your ride home. Grey car. Two minutes."
+  },
+  {
+   "id": "s3",
+   "place": "school",
+   "text": "It's your big brother. You stayed late at school, and it's closing.",
+   "light": "on"
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "chat": "ride",
+   "text": "Then a trip update pops up.",
+   "notif": "ride"
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "ride",
+   "text": "Your driver is waiting for passenger two."
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "me",
+   "chat": "ride",
+   "text": "What passenger two? I'm alone."
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "ride",
+   "text": "She says she's with you. Right behind you.",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s8",
+   "place": "street",
+   "text": "You turn around. Someone stands under the streetlight. Watching you.",
+   "light": "on",
+   "figure": "far",
+   "fx": [
+    "sting@0.3"
+   ]
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "who": "theo",
+   "text": "Why does the booking say 2 people? Who's with you?"
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "ride",
+   "text": "Then the trip sends a photo. It's you. From behind.",
+   "photo": {
+    "place": "street",
+    "figure": "near",
+    "light": "on"
+   }
+  },
+  {
+   "id": "s11",
+   "place": "door",
+   "text": "Behind you, the school door creaks open. The hallway inside is dark.",
+   "state": "open",
+   "fx": [
+    "creak@0.2"
+   ]
+  },
+  {
+   "id": "s12",
+   "place": "street",
+   "text": "The footsteps get closer.",
+   "light": "flicker",
+   "fx": [
+    "steps@0.1"
+   ]
+  },
+  {
+   "id": "s13",
+   "place": "street",
+   "text": "What would you do? A, run into the school? Or B, wait for the car? Part two is coming today.",
+   "light": "on",
+   "figure": "near"
+  }
+ ]
+}
