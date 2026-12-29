@@ -1,0 +1,128 @@
+{
+ "id": "wys-2026-12-30-3",
+ "style": "wys_phone",
+ "title": "On New Year's Eve at 11:50, I Got a Text From Tomorrow 😨 #shorts",
+ "hook": "It's 11:50 PM on New Year's Eve. A text arrives that was sent tomorrow, and everything it says comes true.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "unk": {
+   "name": "Unknown Number",
+   "voice": "slow_woman",
+   "color": "pink",
+   "status": "Jan 1, 12:01 AM"
+  },
+  "nana": {
+   "name": "Nana",
+   "voice": "old_woman",
+   "color": "green",
+   "status": "downstairs"
+  }
+ },
+ "choice": {
+  "a": "Hide with Nana",
+  "b": "Block the window"
+ },
+ "keywords": [
+  "new year's eve",
+  "text from tomorrow",
+  "countdown",
+  "nana",
+  "midnight"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "bedroom",
+   "text": "You're upstairs alone at 11:50 PM on New Year's Eve. So why is your new text from tomorrow?",
+   "clock": "11:50",
+   "buzz": 2.2
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "unk",
+   "text": "Happy New Year. Sorry I couldn't warn you sooner."
+  },
+  {
+   "id": "s3",
+   "view": "chat",
+   "chat": "unk",
+   "text": "It says January first, 12:01 AM. Eleven minutes from now."
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "unk",
+   "text": "At 11:52, the lights go out."
+  },
+  {
+   "id": "s5",
+   "place": "hallway",
+   "text": "At 11:52 exactly, every light in the house goes out.",
+   "light": "off",
+   "fx": [
+    "static@0.3"
+   ]
+  },
+  {
+   "id": "s6",
+   "view": "chat",
+   "who": "me",
+   "chat": "unk",
+   "text": "Who is this? How did you know?"
+  },
+  {
+   "id": "s7",
+   "view": "chat",
+   "who": "unk",
+   "text": "At 11:55, something knocks on your window."
+  },
+  {
+   "id": "s8",
+   "place": "window",
+   "text": "Your room is upstairs. At 11:55, something knocks on the window.",
+   "figure": "near",
+   "fx": [
+    "knock@0.5"
+   ]
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "chat": "nana",
+   "text": "Then Nana texts from downstairs.",
+   "notif": "nana"
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "who": "nana",
+   "text": "Power's out, sweetie. Stay in your room. I'll find a flashlight."
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "unk",
+   "text": "At midnight, when the fireworks start, it gets in.",
+   "strong": true,
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s12",
+   "place": "livingroom",
+   "text": "Outside, the neighbors start counting down. Ten. Nine. Eight.",
+   "state": "off",
+   "fx": [
+    "thunder@0.6"
+   ]
+  },
+  {
+   "id": "s13",
+   "place": "window",
+   "text": "What would you do? A, hide with Nana downstairs? Or B, block the window? Part two is coming today.",
+   "figure": "near"
+  }
+ ]
+}
