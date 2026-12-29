@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 54.223,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.411,
+   "text": "Something knocked on your upstairs window. So you ran down the dark stairs to Nana."
+  },
+  {
+   "id": "s2",
+   "start": 5.091,
+   "dur": 3.666,
+   "text": "The living room is pitch black. Nana's chair is empty."
+  },
+  {
+   "id": "s3",
+   "start": 9.257,
+   "dur": 4.186,
+   "text": "Nana went out back. Open the kitchen door for her."
+  },
+  {
+   "id": "s4",
+   "start": 13.823,
+   "dur": 3.75,
+   "text": "The back door is locked. Outside, the neighbors count down."
+  },
+  {
+   "id": "s5",
+   "start": 18.073,
+   "dur": 1.688,
+   "text": "Is Nana really out there?"
+  },
+  {
+   "id": "s6",
+   "start": 20.26,
+   "dur": 5.32,
+   "text": "Hurry. It's 11:59. She's cold."
+  },
+  {
+   "id": "s7",
+   "start": 25.96,
+   "dur": 3.714,
+   "text": "You unlock it. The door swings open. Nobody's there."
+  },
+  {
+   "id": "s8",
+   "start": 30.054,
+   "dur": 3.462,
+   "text": "Then a text from Nana. She went upstairs to check on you."
+  },
+  {
+   "id": "s9",
+   "start": 34.016,
+   "dur": 4.226,
+   "text": "I never went outside. Who opened the back door?"
+  },
+  {
+   "id": "s10",
+   "start": 38.742,
+   "dur": 3.706,
+   "text": "Happy New Year. Thanks for letting me in."
+  },
+  {
+   "id": "s11",
+   "start": 42.828,
+   "dur": 4.471,
+   "text": "Fireworks boom outside. Something walks past you, toward the stairs."
+  },
+  {
+   "id": "s12",
+   "start": 47.679,
+   "dur": 4.844,
+   "text": "What would you do? A, race it to Nana? Or B, run outside for help?"
+  }
+ ]
+}
