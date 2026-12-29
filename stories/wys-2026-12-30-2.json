@@ -1,0 +1,135 @@
+{
+ "id": "wys-2026-12-30-2",
+ "style": "wys_phone",
+ "title": "My Brother Never Booked My Ride… So Who Did? 😨 (Part 2) #shorts",
+ "hook": "You ran into your dark school to escape passenger two. Then your brother says he never booked a ride.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "ride": {
+   "name": "Trip Update",
+   "voice": "robot",
+   "color": "amber",
+   "status": "10:12 PM"
+  },
+  "theo": {
+   "name": "Theo",
+   "voice": "man",
+   "color": "blue",
+   "status": "big brother"
+  }
+ },
+ "choice": {
+  "a": "Race home to warn Mom",
+  "b": "Call the police"
+ },
+ "keywords": [
+  "ride home",
+  "passenger two",
+  "dark school",
+  "big brother",
+  "part two"
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "place": "school",
+   "text": "You ran into the dark school to escape passenger two. It followed you inside.",
+   "light": "flicker",
+   "fx": [
+    "steps@0.4"
+   ]
+  },
+  {
+   "id": "s2",
+   "view": "chat",
+   "who": "ride",
+   "text": "Passenger two is still on your trip."
+  },
+  {
+   "id": "s3",
+   "place": "school",
+   "text": "Under the red exit light, something stands at the end of the hallway.",
+   "light": "red",
+   "figure": "far",
+   "fx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "s4",
+   "view": "chat",
+   "who": "theo",
+   "text": "I'm outside the school. Where are you?"
+  },
+  {
+   "id": "s5",
+   "view": "chat",
+   "who": "me",
+   "chat": "theo",
+   "text": "Inside. Something's in here with me."
+  },
+  {
+   "id": "s6",
+   "place": "stairs",
+   "text": "Then footsteps come down the stairs. Slow. Getting closer.",
+   "figure": "far",
+   "fx": [
+    "steps@0.2"
+   ]
+  },
+  {
+   "id": "s7",
+   "place": "street",
+   "text": "You burst out onto the street. But Theo isn't here.",
+   "light": "on",
+   "fx": [
+    "slam@0.1"
+   ]
+  },
+  {
+   "id": "s8",
+   "view": "chat",
+   "who": "theo",
+   "text": "Wait. I never booked you a ride. My phone was dead all night.",
+   "strong": true,
+   "fx": [
+    "sting@0.5"
+   ]
+  },
+  {
+   "id": "s9",
+   "view": "chat",
+   "chat": "theo",
+   "text": "But the first text came from his number. Twenty minutes ago."
+  },
+  {
+   "id": "s10",
+   "view": "chat",
+   "chat": "ride",
+   "text": "Then one last trip update.",
+   "notif": "ride"
+  },
+  {
+   "id": "s11",
+   "view": "chat",
+   "who": "ride",
+   "text": "Passenger two's drop-off: your home address. Mom is waiting."
+  },
+  {
+   "id": "s12",
+   "place": "door",
+   "text": "Back at the school, the door slowly swings open behind you.",
+   "state": "open",
+   "figure": "near",
+   "fx": [
+    "creak@0.2"
+   ]
+  },
+  {
+   "id": "s13",
+   "place": "street",
+   "text": "What would you do? A, race home to warn Mom? Or B, call the police?",
+   "light": "flicker"
+  }
+ ]
+}
