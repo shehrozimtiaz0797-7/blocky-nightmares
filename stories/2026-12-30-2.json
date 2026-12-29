@@ -1,0 +1,473 @@
+{
+ "style": "town",
+ "series": "town_rule",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "id": "2026-12-30-2",
+ "part": 14,
+ "title": "I Found Out Why My Town Has the 9 PM Rule 😨 (Part 14) #shorts",
+ "hook": "A boy missing since 1976 told me why my town has the 9 PM rule. It was never there to protect us. Then fake Lily invited me in at 8:30.",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow",
+  "elias": "kid_green",
+  "spare": "boy",
+  "lily_fake": "girl"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "spare",
+  "graveyard",
+  "elias",
+  "rent",
+  "lily",
+  "mayor",
+  "door"
+ ],
+ "shots": [
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "old_grave",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "knock@0.7"
+   ],
+   "text": "In my town, you never open a door after 9 PM. Today, a boy missing since 1976 told me why. Would you still follow it?",
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I'm Max. Last night, my own voice knocked from under my bed. Every kid in Pinecrest has a spare down there. Mine wants my room.",
+   "id": "s2"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "heartbeat"
+   ],
+   "clock": "3:00",
+   "clock_to": "6:00",
+   "text": "I didn't open the hatch. I sat on my bed and watched the clock until the sun came up.",
+   "id": "s3"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "porch",
+     "face": "hero",
+     "mood": "neutral"
+    },
+    {
+     "who": "hero",
+     "at": "lawn",
+     "act": "talk",
+     "face": "dad",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "In the morning, I told Dad everything. I thought he'd laugh. He didn't.",
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "dad",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "porch",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "When I was traded, I wasn't outside, Max. I was under. A copy of our town. And the clock always said nine.",
+   "id": "s5"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "So that's where everyone goes. Everyone who ever opened. They're right under our feet.",
+   "id": "s6"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "path",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "gate",
+     "act": "walk",
+     "to": "path",
+     "mood": "scared"
+    },
+    {
+     "who": "dad",
+     "at": "gate",
+     "act": "walk",
+     "to": "left",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "After school, Dad drove me to the graveyard. If anyone knew the rules down there, it was Elias.",
+   "id": "s7"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "actors": [],
+   "fx": [
+    "knock@0.3",
+    "knock@0.42",
+    "knock@0.54",
+    "knock@0.8"
+   ],
+   "text": "I knocked three times on the empty grave. And something knocked back.",
+   "id": "s8"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "actors": [],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Max? You came. I'm under the town now. Outside forever, like the rule said. But I hear everything.",
+   "id": "s9"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "old_grave",
+     "face": "camera",
+     "mood": "scared"
+    },
+    {
+     "who": "dad",
+     "at": "left",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Then Elias told us the truth. When Pinecrest was built, the Crowe family made a deal with a woman in a yellow coat.",
+   "id": "s10"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "name",
+   "actors": [],
+   "fx": [
+    "rumble@0.3"
+   ],
+   "text": "It was her land. Her doors. The town could stay, as long as it paid rent.",
+   "id": "s11"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "actors": [],
+   "fx": [],
+   "voice_role": "child",
+   "text": "The rent is anyone who opens after nine. The rule never protected you. It's a bill. And she always collects.",
+   "id": "s12"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "old_grave",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "Then he said something worse. Mrs. Hale isn't our new mayor. The woman in the yellow coat is. Wearing Mrs. Hale.",
+   "id": "s13"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "actors": [],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "child",
+   "text": "And Max, the voice under your bed? That was never Lily. Lily is down here with me. Under the school.",
+   "id": "s14"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "old_grave",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "The spare had used Lily's voice. It knew about the key because it heard every word we ever said.",
+   "id": "s15"
+  },
+  {
+   "set": "graveyard",
+   "time": "dusk",
+   "cam": "grave",
+   "actors": [],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Spares learn your voice. Then your words. Then your family. When it knows enough, it takes your place.",
+   "id": "s16"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "door_5",
+     "act": "wave",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "We drove home at dusk. Lily's porch light was on. And Lily was waving at me.",
+   "id": "s17"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "lily_fake",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "door_5",
+     "face": "camera",
+     "mood": "happy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "Max! Grandma made pie. Come in, just for a minute. It's only eight thirty.",
+   "id": "s18"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Eight thirty. Before nine, a door is just a door. And her grandma was in there with that thing.",
+   "id": "s19"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "act": "walk",
+     "to": "door_5",
+     "face": "away",
+     "mood": "scared"
+    },
+    {
+     "who": "dad",
+     "at": "sidewalk_far",
+     "face": "hero",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.8"
+   ],
+   "text": "Dad said wait. I said it's fine, it isn't nine yet. And I walked inside.",
+   "id": "s20"
+  },
+  {
+   "set": "bedroom",
+   "time": "dusk",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "lily_fake",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "There was no grandma. No pie. Just Lily's room. And Lily in the doorway, not blinking.",
+   "id": "s21"
+  },
+  {
+   "set": "bedroom",
+   "time": "dusk",
+   "cam": "close",
+   "on": "lily_fake",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "door",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "whisper",
+   "text": "The new mayor said you'd come. She says you're very good at finding doors.",
+   "id": "s22"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "click@0.85"
+   ],
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "text": "Then the clock on her desk went eight fifty-nine. Nine. And every lock in the house clicked.",
+   "id": "s23"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "door_5",
+     "act": "knock",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.3",
+    "knock@0.4",
+    "knock@0.5"
+   ],
+   "text": "Outside, Dad pounded on Lily's door. Max! Open it! But we both knew I couldn't.",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "Locked inside after nine, with the thing that stole my best friend's face. How would you get out without a door? Follow for part fifteen.",
+   "id": "s25"
+  }
+ ]
+}
