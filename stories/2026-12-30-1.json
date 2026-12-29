@@ -1,0 +1,510 @@
+{
+ "style": "town",
+ "series": "town_rule",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "id": "2026-12-30-1",
+ "part": 13,
+ "title": "Lily Knocked From Under My Bed After 9 PM 😨 (Part 13) #shorts",
+ "hook": "At 9:14, my best friend Lily knocked from under my bed. But Lily was home in bed, and under the hatch, something with my face was sleeping.",
+ "cast": {
+  "hero": "boy",
+  "lily": "girl",
+  "neighbor": "woman",
+  "mayor": "old_man",
+  "fake": "woman",
+  "mom": "woman",
+  "dad": "man",
+  "shade": "shadow",
+  "elias": "kid_green",
+  "spare": "boy",
+  "lily_fake": "girl"
+ },
+ "keywords": [
+  "knock",
+  "nine",
+  "rule",
+  "bed",
+  "hatch",
+  "lily",
+  "spare",
+  "mayor",
+  "under",
+  "door"
+ ],
+ "shots": [
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "knock@0.55",
+    "knock@0.68"
+   ],
+   "text": "In my town, you never open a door after 9 PM. At 9:14, Lily knocked from under my bed. But Lily was home. So who knocked?",
+   "id": "s1"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I'm Max. Last night I got my dad back. But our neighbor, Mrs. Hale, became the new mayor. And her smile never moves.",
+   "id": "s2"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "pole",
+   "actors": [],
+   "fx": [
+    "drone"
+   ],
+   "text": "Her new rules went up on every pole. Never open a door after nine. Never open a window.",
+   "id": "s3"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "whisper",
+   "text": "Max, it's Lily. She moved me down here at eight fifty-eight. It's so cold. Please help me.",
+   "id": "s4"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "A bed isn't a door. So I grabbed my flashlight, held my breath, and looked under it.",
+   "id": "s5"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "act": "peek",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "creak@0.4"
+   ],
+   "text": "Under my bed was a square hatch in the floor, with a tiny brass knocker. Our house doesn't have a basement.",
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [],
+   "fx": [
+    "sting@0.4"
+   ],
+   "scratches": true,
+   "text": "Scratched into the wood, over and over, was one number. Thirteen.",
+   "id": "s7"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.3"
+   ],
+   "text": "I texted Lily. Are you home? She answered in one second. Yes, in bed. Don't open anything.",
+   "id": "s8"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "voice_role": "whisper",
+   "text": "That isn't me texting, Max. That's the thing wearing my face. Ask it something only I know.",
+   "id": "s9"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "ding@0.6"
+   ],
+   "text": "So I texted, what number was on the key from the grave? A long pause. Then, what key?",
+   "id": "s10"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "whisper",
+   "text": "Nine. It was a nine, Max. I held it in my hand.",
+   "id": "s11"
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "cam": "street",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "door_5",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [],
+   "text": "Across town, the Lily in her bed didn't know about the key. So the real Lily was right under me.",
+   "id": "s12"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "act": "peek",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I pressed my eye to a crack in the hatch. Just to see her.",
+   "id": "s13"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "bed",
+     "act": "sit",
+     "face": "away",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "sting@0.3",
+    "drone"
+   ],
+   "text": "Below was a bedroom. My bedroom. Same posters, same clock. And in my bed, a boy in a red hoodie. Sleeping.",
+   "id": "s14"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "spare",
+   "actors": [
+    {
+     "who": "spare",
+     "at": "bed",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.7"
+   ],
+   "text": "He was me. Same hoodie. Same face. Then he opened his eyes, and smiled up at me.",
+   "id": "s15"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "act": "peek",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "voice_role": "whisper",
+   "text": "That's your spare, Max. Every kid in Pinecrest has one down here. Waiting for a trade.",
+   "id": "s16"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "ding@0.8"
+   ],
+   "clock": "11:59",
+   "clock_to": "12:00",
+   "text": "Then the clock hit midnight, and the knocking stopped. Lily didn't answer again.",
+   "id": "s17"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "hall",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "crowd": {
+    "look": [
+     "kid_blue",
+     "kid_orange",
+     "kid_green",
+     "kid_blue"
+    ],
+    "at": [
+     "kid_1",
+     "kid_2",
+     "kid_3",
+     "kid_5"
+    ]
+   },
+   "text": "In the morning, Lily was waiting at my locker. Smiling. Exactly like the new mayor.",
+   "id": "s18"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "close",
+   "on": "lily_fake",
+   "actors": [
+    {
+     "who": "lily_fake",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "text": "Morning, Max. Did you sleep well? Mayor Hale says you've been looking under your bed.",
+   "id": "s19"
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "cam": "side",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lockers",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "I never told anyone. Nobody knew. Nobody but the real Lily.",
+   "id": "s20"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "pole",
+   "actors": [],
+   "fx": [
+    "drone",
+    "sting@0.7"
+   ],
+   "text": "On my way home, a new notice was glued to every pole. Rule Three. Never look under your bed.",
+   "id": "s21"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "dad",
+     "at": "porch",
+     "act": "wave",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "dad",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "Dad waved from the porch. Hey, Captain Noodle. Mayor Hale stopped by today. She checked your room.",
+   "id": "s22"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "click@0.85"
+   ],
+   "clock": "8:59",
+   "clock_to": "9:00",
+   "text": "Eight fifty-nine. Then nine. Every lock on our street clicked shut.",
+   "id": "s23"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "knock@0.5",
+    "knock@0.62",
+    "knock@0.74"
+   ],
+   "text": "The knocking came back, from under my bed. But it wasn't Lily's voice anymore.",
+   "id": "s24"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "voice_role": "child",
+   "text": "Max, it's me. It's you. Open the hatch. It's your turn to sleep down here.",
+   "id": "s25"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "It was my own voice. Would you open a door if it sounded like you? Follow for part fourteen.",
+   "id": "s26"
+  }
+ ]
+}
