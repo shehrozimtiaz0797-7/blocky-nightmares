@@ -19,7 +19,7 @@ jobs:
           import json, os, urllib.parse, urllib.request, urllib.error
           def run(name, i, s, r):
               try:
-                  t = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": i, "client_secret": s, "refresh_token": r, "grant_type": "refresh_token"}).encode())))["access_token"]
+                  t = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", urllib.parse.urlencode({"client_id": i, "client_secret": s, "refresh_token": r, "grant_type": "refresh_token"}).encode()))); print("SCOPES", name, t.get("scope"), "days left:", t.get("refresh_token_expires_in", 0) / 86400 or "no limit"); t = t["access_token"]
                   g = lambda p: json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/" + p, headers={"Authorization": "Bearer " + t})))
                   c = g("channels?part=snippet,status,statistics,contentDetails&mine=true")["items"][0]
                   print("==", name, c["snippet"]["title"], c["snippet"]["publishedAt"], c["snippet"].get("country"), c["status"], c["statistics"])
