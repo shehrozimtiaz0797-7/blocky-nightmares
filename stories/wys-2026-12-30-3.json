@@ -46,17 +46,11 @@
   {
    "id": "s3",
    "view": "chat",
-   "chat": "unk",
-   "text": "It says January first, 12:01 AM. Eleven minutes from now."
-  },
-  {
-   "id": "s4",
-   "view": "chat",
    "who": "unk",
    "text": "At 11:52, the lights go out."
   },
   {
-   "id": "s5",
+   "id": "s4",
    "place": "hallway",
    "text": "At 11:52 exactly, every light in the house goes out.",
    "light": "off",
@@ -65,20 +59,20 @@
    ]
   },
   {
-   "id": "s6",
+   "id": "s5",
    "view": "chat",
    "who": "me",
    "chat": "unk",
    "text": "Who is this? How did you know?"
   },
   {
-   "id": "s7",
+   "id": "s6",
    "view": "chat",
    "who": "unk",
    "text": "At 11:55, something knocks on your window."
   },
   {
-   "id": "s8",
+   "id": "s7",
    "place": "window",
    "text": "Your room is upstairs. At 11:55, something knocks on the window.",
    "figure": "near",
@@ -87,20 +81,20 @@
    ]
   },
   {
-   "id": "s9",
+   "id": "s8",
    "view": "chat",
    "chat": "nana",
    "text": "Then Nana texts from downstairs.",
    "notif": "nana"
   },
   {
-   "id": "s10",
+   "id": "s9",
    "view": "chat",
    "who": "nana",
-   "text": "Power's out, sweetie. Stay in your room. I'll find a flashlight."
+   "text": "Power's out, sweetie. Stay in your room."
   },
   {
-   "id": "s11",
+   "id": "s10",
    "view": "chat",
    "who": "unk",
    "text": "At midnight, when the fireworks start, it gets in.",
@@ -110,7 +104,7 @@
    ]
   },
   {
-   "id": "s12",
+   "id": "s11",
    "place": "livingroom",
    "text": "Outside, the neighbors start counting down. Ten. Nine. Eight.",
    "state": "off",
@@ -119,7 +113,7 @@
    ]
   },
   {
-   "id": "s13",
+   "id": "s12",
    "place": "window",
    "text": "What would you do? A, hide with Nana downstairs? Or B, block the window? Part two is coming today.",
    "figure": "near"
