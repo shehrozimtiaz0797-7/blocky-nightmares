@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 57.699,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 5.926,
+   "text": "Something whispered through your open window at 3 AM. So you ran downstairs to your cousin Ben."
+  },
+  {
+   "id": "s2",
+   "start": 6.606,
+   "dur": 4.531,
+   "text": "The stairs are pitch dark. Behind you, your window slams shut."
+  },
+  {
+   "id": "s3",
+   "start": 11.517,
+   "dur": 3.185,
+   "text": "Ben is on the couch, under a blanket. Fast asleep."
+  },
+  {
+   "id": "s4",
+   "start": 15.202,
+   "dur": 3.567,
+   "text": "Talking detected. Downstairs."
+  },
+  {
+   "id": "s5",
+   "start": 19.269,
+   "dur": 4.623,
+   "text": "Unknown voice, 3:20 AM: Shh. Don't wake him."
+  },
+  {
+   "id": "s6",
+   "start": 24.272,
+   "dur": 6.154,
+   "text": "The TV flicks on by itself. That whisper was recorded one second ago. Right beside you."
+  },
+  {
+   "id": "s7",
+   "start": 30.806,
+   "dur": 1.274,
+   "text": "Then Ben texts you."
+  },
+  {
+   "id": "s8",
+   "start": 32.58,
+   "dur": 5.478,
+   "text": "I came up to check on you. Your room is empty. Where are you?"
+  },
+  {
+   "id": "s9",
+   "start": 38.558,
+   "dur": 3.775,
+   "text": "Downstairs. Right next to you on the couch."
+  },
+  {
+   "id": "s10",
+   "start": 42.833,
+   "dur": 3.199,
+   "text": "I'm not on the couch. I'm in your bed."
+  },
+  {
+   "id": "s11",
+   "start": 46.412,
+   "dur": 3.978,
+   "text": "In the dark TV screen, you see it. Someone behind you, sitting up."
+  },
+  {
+   "id": "s12",
+   "start": 50.77,
+   "dur": 5.228,
+   "text": "What would you do? A, pull off the blanket? Or B, run back up to Ben?"
+  }
+ ]
+}
