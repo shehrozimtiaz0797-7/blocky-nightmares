@@ -1,0 +1,81 @@
+{
+ "id": "fk-dance-team",
+ "n": 9,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.45,
+   0.1,
+   0.5
+  ],
+  "pants": [
+   0.06,
+   0.06,
+   0.08
+  ],
+  "hair": [
+   0.55,
+   0.34,
+   0.08
+  ],
+  "size": 0.84,
+  "extra": [
+   "tails"
+  ]
+ },
+ "acts": [
+  "dance",
+  "dance",
+  "dance"
+ ],
+ "fake": 3,
+ "clue": "late",
+ "reveal": "dark",
+ "title": "The School Dance Team At Night. One Was NEVER On The Team 😨 #shorts",
+ "hook": "The dance team practices at night. One of them does not know the steps.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "dance horror"
+ ],
+ "shots": [
+  {
+   "text": "The dance team is still at school at midnight. One of them was never on the team."
+  },
+  {
+   "text": "Number one is dancing."
+  },
+  {
+   "text": "Number two is dancing."
+  },
+  {
+   "text": "Number three is dancing."
+  },
+  {
+   "text": "Watch their moves. One of them is always too late."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number three. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "THE DANCE TEAM",
+  "AT MIDNIGHT"
+ ],
+ "head2": [
+  "ONE WAS NEVER",
+  "ON THE TEAM"
+ ],
+ "look": [
+  "WATCH",
+  "THEIR MOVES"
+ ],
+ "answer": "ALWAYS TOO LATE",
+ "she": true
+}
