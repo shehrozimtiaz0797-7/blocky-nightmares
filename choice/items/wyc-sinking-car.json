@@ -1,0 +1,65 @@
+{
+ "id": "wyc-sinking-car",
+ "n": 1,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "car",
+ "title": "Your Car Is Sinking. Door, Window Or Phone? 🌊 #shorts",
+ "hook": "Your car is in the water and you have about sixty seconds. Which one do you choose first?",
+ "keywords": [
+  "sinking car",
+  "car in water",
+  "escape a sinking car",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Your car is sinking. You have about sixty seconds."
+  },
+  {
+   "text": "One. Open the door."
+  },
+  {
+   "text": "Two. Open the window."
+  },
+  {
+   "text": "Three. Call for help."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The door? The water is pushing it shut."
+  },
+  {
+   "text": "Calling first? That costs the seconds you need."
+  },
+  {
+   "text": "Seat belt off. Window down. Get out. Before the water reaches the glass."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "choices": [
+  [
+   "door",
+   "DOOR"
+  ],
+  [
+   "window",
+   "WINDOW"
+  ],
+  [
+   "phone",
+   "CALL 911"
+  ]
+ ],
+ "right": 2,
+ "steps": [
+  "1. SEAT BELT OFF",
+  "2. WINDOW DOWN",
+  "3. GET OUT"
+ ],
+ "source": "https://www.npr.org/2024/03/26/1241003930/car-submerged-underwater-escape"
+}
