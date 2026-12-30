@@ -1,0 +1,578 @@
+{
+ "id": "2026-12-31-3",
+ "style": "town",
+ "voice": "en-US-BrianMultilingualNeural",
+ "rate": "+28%",
+ "pitch": "+4Hz",
+ "pad": 0.08,
+ "cold_open": "none",
+ "title": "I Came Home and Had a New Little Sister 😨 #shorts",
+ "hook": "Owen is an only child. Yesterday he came home and had a little sister, and everyone says she has always been there.",
+ "cast": {
+  "hero": "kid_green",
+  "rosie": "kid_orange",
+  "mom": "woman",
+  "dad": "man",
+  "bell": "old_man",
+  "wilson": "woman"
+ },
+ "keywords": [
+  "sister",
+  "family",
+  "photos",
+  "lullaby",
+  "only",
+  "child",
+  "thief",
+  "porch",
+  "neighbor",
+  "erased"
+ ],
+ "shots": [
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "porch",
+     "act": "wave",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "bgm",
+    "sting@0.8"
+   ],
+   "text": "Would you notice a sister you never had? Yesterday I came home, and there she was. My family says she's lived here 8 years. But how?",
+   "id": "s1"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I'm Owen. I'm an only child. I've been an only child for twelve years.",
+   "id": "s2"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "sidewalk",
+     "act": "walk",
+     "to": "lawn",
+     "face": "away",
+     "mood": "neutral"
+    },
+    {
+     "who": "rosie",
+     "at": "porch",
+     "act": "wave",
+     "face": "hero",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "But there she was on our porch. Orange hair. Big smile. Waving like she'd done it a thousand times.",
+   "id": "s3"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "rosie",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "porch",
+     "face": "camera",
+     "mood": "happy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Hi, big brother! Mom made pancakes. Your favorite!",
+   "id": "s4"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "porch",
+     "act": "talk",
+     "face": "hero",
+     "mood": "happy"
+    },
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "mom",
+     "mood": "scared"
+    },
+    {
+     "who": "rosie",
+     "at": "porch_side",
+     "face": "hero",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "Mom came out, and I asked, who is that? She laughed. Don't tease Rosie, Owen.",
+   "id": "s5"
+  },
+  {
+   "set": "bedroom",
+   "time": "day",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "desk",
+     "act": "turn_head",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "In my room, every photo had changed. My fifth birthday. Our beach trip. Rosie was in all of them.",
+   "id": "s6"
+  },
+  {
+   "set": "bedroom",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "But I remember that birthday. I blew out the candles alone. There was no Rosie.",
+   "id": "s7"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "bell",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "drone"
+   ],
+   "text": "Only one person looked at her the way I did. Old Mr. Bell, across the street.",
+   "id": "s8"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "bell",
+   "actors": [
+    {
+     "who": "bell",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "Kid. The Parkers got a new little girl last summer. A week later, they didn't have a son anymore.",
+   "id": "s9"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "bell",
+   "actors": [
+    {
+     "who": "bell",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "man",
+   "text": "It takes the oldest child's place. Photos first. Then the family. Then the room.",
+   "id": "s10"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "So she wasn't my sister. She was a thief. And she was already living in my house.",
+   "id": "s11"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "clock",
+   "actors": [],
+   "fx": [
+    "creak@0.6"
+   ],
+   "clock": "11:59",
+   "clock_to": "12:00",
+   "text": "That night, I couldn't sleep. At midnight, my door creaked open.",
+   "id": "s12"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "door",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "door",
+     "act": "walk",
+     "to": "center",
+     "face": "camera",
+     "mood": "creepy"
+    },
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "rosie",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Rosie stood there in the dark, holding her pillow.",
+   "id": "s13"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "rosie",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "center",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Owen? Can I sleep in your room? Your bed is so much nicer than mine.",
+   "id": "s14"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I said no. She just smiled. That's okay. Soon it'll be my room anyway.",
+   "id": "s15"
+  },
+  {
+   "set": "bedroom",
+   "time": "day",
+   "cam": "window",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "window",
+     "act": "peek",
+     "face": "away",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "In the morning, I looked out the window. Our mailbox said: Mom, Dad, and Rosie. My name was gone.",
+   "id": "s16"
+  },
+  {
+   "set": "bedroom",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "center",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [],
+   "text": "I was being erased. I needed something only my real family knew. Something a thief couldn't copy.",
+   "id": "s17"
+  },
+  {
+   "set": "bedroom",
+   "time": "night",
+   "cam": "room",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "bed",
+     "act": "sit",
+     "face": "camera",
+     "mood": "neutral"
+    }
+   ],
+   "fx": [
+    "musicbox"
+   ],
+   "text": "Grandma's lullaby. Mom hummed it every night when I was little. Only our family knows how it ends.",
+   "id": "s18"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "act": "point",
+     "face": "rosie",
+     "mood": "angry"
+    },
+    {
+     "who": "rosie",
+     "at": "porch",
+     "face": "hero",
+     "mood": "neutral"
+    },
+    {
+     "who": "mom",
+     "at": "porch_side",
+     "face": "rosie"
+    }
+   ],
+   "fx": [],
+   "text": "After dinner, on the porch, I said, Rosie, if you're really my sister, sing the end of Grandma's song.",
+   "id": "s19"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "rosie",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "porch",
+     "face": "camera",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "She opened her mouth. Nothing came out. Her smile stayed perfectly still.",
+   "id": "s20"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "mom",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "porch_side",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "musicbox"
+   ],
+   "text": "Then Mom hummed the last line herself. And she looked at Rosie like she'd never seen her before.",
+   "id": "s21"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "on": "mom",
+   "actors": [
+    {
+     "who": "mom",
+     "at": "porch_side",
+     "face": "camera",
+     "mood": "scared",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "mom",
+   "text": "Owen... who is that little girl?",
+   "id": "s22"
+  },
+  {
+   "set": "street",
+   "time": "dusk",
+   "cam": "wide",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "porch",
+     "act": "run",
+     "to": "road_far",
+     "mood": "creepy"
+    }
+   ],
+   "fx": [
+    "sting@0.2",
+    "rumble@0.5"
+   ],
+   "text": "Rosie screamed. Not a little girl's scream. Then she ran down the street, into the dark.",
+   "id": "s23"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "house",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "porch",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "mom",
+     "at": "porch_side",
+     "face": "hero",
+     "mood": "happy"
+    },
+    {
+     "who": "dad",
+     "at": "lawn",
+     "face": "hero",
+     "mood": "happy"
+    }
+   ],
+   "fx": [],
+   "text": "The next morning, the photos were back. Just me, blowing out the candles alone. I never loved being an only child more.",
+   "id": "s24"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "neighbor",
+   "actors": [
+    {
+     "who": "wilson",
+     "at": "neighbor_porch",
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "rosie",
+     "at": "neighbor_lawn",
+     "act": "wave",
+     "face": "camera",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    "sting@0.6"
+   ],
+   "text": "Then I looked across the street. The Wilsons were on their porch. With a little girl. Orange hair.",
+   "id": "s25"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "rosie",
+   "actors": [
+    {
+     "who": "rosie",
+     "at": "neighbor_lawn",
+     "face": "camera",
+     "mood": "creepy",
+     "talk": true
+    }
+   ],
+   "fx": [],
+   "voice_role": "child",
+   "text": "Hi, Owen! I'm Rosie. I've always lived here.",
+   "id": "s26"
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "on": "hero",
+   "actors": [
+    {
+     "who": "hero",
+     "at": "lawn",
+     "face": "camera",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "sting@0.5"
+   ],
+   "text": "Would you notice if your family had one extra person? Count them tonight.",
+   "id": "s27"
+  }
+ ]
+}
