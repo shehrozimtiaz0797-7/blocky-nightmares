@@ -14,13 +14,13 @@ if CMD == 'voice':
         for i, t in enumerate(L):
             w = []
             with open(O + 's%d.mp3' % i, 'wb') as f:
-                async for c in edge_tts.Communicate(t, voice, rate='+10%', boundary='WordBoundary').stream():
+                async for c in edge_tts.Communicate(t, voice, rate=it.get('rate', '+18%' if it.get('style') == 'fake' else '+10%'), pitch=it.get('pitch', '+4Hz' if it.get('style') == 'fake' else '+0Hz'), boundary='WordBoundary').stream():
                     if c['type'] == 'audio': f.write(c['data'])
                     elif c['type'] == 'WordBoundary': w.append([c['text'], c['offset'] / 1e7, c['duration'] / 1e7])
             assert w, 'no words in line %d' % i
             out.append({'text': t, 'words': w})
         json.dump(out, open(O + 'words.json', 'w'))
-    for v in ([it['voice']] if it.get('voice') else []) + ['en-US-ChristopherNeural'] * 3 + ['en-US-EricNeural', 'en-US-BrianNeural', 'en-US-GuyNeural'] * 2:
+    for v in (['en-US-BrianMultilingualNeural'] * 3 if it.get('style') == 'fake' else [it['voice']] if it.get('voice') else []) + ['en-US-ChristopherNeural'] * 3 + ['en-US-EricNeural', 'en-US-BrianNeural', 'en-US-GuyNeural'] * 2:
         try: asyncio.run(go(v)); print('voice', v); break
         except Exception as e: print(v, type(e).__name__, str(e)[:100]); time.sleep(8)
     else: raise SystemExit('no voice')
@@ -43,9 +43,9 @@ if CMD == 'plan':
 
 if CMD == 'save':
     import base64, json, os, sys, time, urllib.error, urllib.request
-    sid = sys.argv[1]; mine = [h for h in json.load(open('history-wys.json')) if h.get('story') == sid and h.get('videoId')]
+    HIST = os.environ.get('HIST', 'history-wys.json'); sid = sys.argv[1]; mine = [h for h in json.load(open(HIST)) if h.get('story') == sid and h.get('videoId')]
     if not mine: raise SystemExit('nothing new to save')
-    u = 'https://api.github.com/repos/%s/contents/history-wys.json' % os.environ['GITHUB_REPOSITORY']; H = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'}
+    u = 'https://api.github.com/repos/%s/contents/%s' % (os.environ['GITHUB_REPOSITORY'], HIST); H = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'}
     for i in range(8):
         cur = json.load(urllib.request.urlopen(urllib.request.Request(u + '?ref=main', headers=H))); h = json.loads(base64.b64decode(cur['content']))
         if any(x.get('story') == sid and x.get('videoId') for x in h): print('already saved'); break
