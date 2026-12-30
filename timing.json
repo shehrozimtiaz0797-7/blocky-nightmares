@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "total": 54.798,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 4.062,
+   "text": "Something in your closet sent you a photo of your bed. And you texted it back."
+  },
+  {
+   "id": "s2",
+   "start": 4.862,
+   "dur": 1.0,
+   "text": "What do you want?"
+  },
+  {
+   "id": "s3",
+   "start": 6.362,
+   "dur": 4.857,
+   "text": "Shh. I'm hiding in here. From your teacher."
+  },
+  {
+   "id": "s4",
+   "start": 11.599,
+   "dur": 2.74,
+   "text": "Then your phone buzzes again. Your new teacher."
+  },
+  {
+   "id": "s5",
+   "start": 14.84,
+   "dur": 4.151,
+   "text": "Is it still in there? I'm outside. Let me help."
+  },
+  {
+   "id": "s6",
+   "start": 19.371,
+   "dur": 3.918,
+   "text": "Outside your window, someone stands in the yard. Staring up at you."
+  },
+  {
+   "id": "s7",
+   "start": 23.789,
+   "dur": 3.958,
+   "text": "She's not a teacher. Check the school website."
+  },
+  {
+   "id": "s8",
+   "start": 28.127,
+   "dur": 4.507,
+   "text": "You check. No Ms. Harlow. Nobody at your school has ever heard of her."
+  },
+  {
+   "id": "s9",
+   "start": 33.134,
+   "dur": 2.925,
+   "text": "Class starts now. Come downstairs."
+  },
+  {
+   "id": "s10",
+   "start": 36.439,
+   "dur": 4.663,
+   "text": "Downstairs, the front door clicks open. Slow steps start up the stairs."
+  },
+  {
+   "id": "s11",
+   "start": 41.602,
+   "dur": 5.13,
+   "text": "Quick. Hide in here with me. She can't open it."
+  },
+  {
+   "id": "s12",
+   "start": 47.113,
+   "dur": 5.986,
+   "text": "The steps stop. What would you do? A, hide with the new kid? Or B, lock your door?"
+  }
+ ]
+}
