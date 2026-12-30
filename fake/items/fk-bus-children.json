@@ -1,7 +1,7 @@
 {
  "id": "fk-bus-children",
  "n": 5,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "street",
  "cast": {
