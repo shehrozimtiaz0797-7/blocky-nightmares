@@ -1,7 +1,7 @@
 {
  "id": "fk-mom-sisters",
  "n": 8,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "street",
  "cast": {
