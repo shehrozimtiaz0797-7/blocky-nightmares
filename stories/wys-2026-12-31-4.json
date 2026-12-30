@@ -1,0 +1,126 @@
+{
+ "id": "wys-2026-12-31-4",
+ "style": "wys_phone",
+ "title": "My Cousin Texted From Upstairs… So Who's on the Couch? 😨 (Part 2) #shorts",
+ "hook": "A whisper came through your open window at 3 AM, so you ran to your cousin on the couch. Then he texts you from upstairs.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "sleep": {
+   "name": "Sleep Report",
+   "voice": "robot",
+   "color": "blue"
+  },
+  "ben": {
+   "name": "Cousin Ben",
+   "voice": "boy",
+   "color": "green"
+  }
+ },
+ "choice": {
+  "a": "Pull off the blanket",
+  "b": "Run back up to Ben"
+ },
+ "keywords": [
+  "sleep app",
+  "cousin ben",
+  "couch",
+  "blanket",
+  "whisper"
+ ],
+ "shots": [
+  {
+   "place": "window",
+   "figure": "near",
+   "fx": [
+    "static@0.1"
+   ],
+   "text": "Something whispered through your open window at 3 AM. So you ran downstairs to your cousin Ben.",
+   "id": "s1"
+  },
+  {
+   "place": "stairs",
+   "fx": [
+    "slam@0.6"
+   ],
+   "text": "The stairs are pitch dark. Behind you, your window slams shut.",
+   "id": "s2"
+  },
+  {
+   "place": "livingroom",
+   "state": "off",
+   "text": "Ben is on the couch, under a blanket. Fast asleep.",
+   "id": "s3"
+  },
+  {
+   "view": "chat",
+   "who": "sleep",
+   "text": "Talking detected. Downstairs.",
+   "id": "s4"
+  },
+  {
+   "view": "chat",
+   "who": "sleep",
+   "strong": true,
+   "text": "Unknown voice, 3:20 AM: Shh. Don't wake him.",
+   "id": "s5"
+  },
+  {
+   "place": "livingroom",
+   "state": "static",
+   "fx": [
+    "static"
+   ],
+   "text": "The TV flicks on by itself. That whisper was recorded one second ago. Right beside you.",
+   "id": "s6"
+  },
+  {
+   "view": "chat",
+   "chat": "sleep",
+   "notif": "ben",
+   "text": "Then Ben texts you.",
+   "id": "s7"
+  },
+  {
+   "view": "chat",
+   "who": "ben",
+   "text": "I came up to check on you. Your room is empty. Where are you?",
+   "id": "s8"
+  },
+  {
+   "view": "chat",
+   "who": "me",
+   "chat": "ben",
+   "text": "Downstairs. Right next to you on the couch.",
+   "id": "s9"
+  },
+  {
+   "view": "chat",
+   "who": "ben",
+   "strong": true,
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "I'm not on the couch. I'm in your bed.",
+   "id": "s10"
+  },
+  {
+   "place": "livingroom",
+   "state": "off",
+   "figure": "near",
+   "fx": [
+    "creak@0.3"
+   ],
+   "text": "Behind you, the blanket moves. Someone is sitting up.",
+   "id": "s11"
+  },
+  {
+   "place": "livingroom",
+   "state": "static",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "What would you do? A, pull off the blanket? Or B, run back up to Ben?",
+   "id": "s12"
+  }
+ ]
+}
