@@ -1,0 +1,78 @@
+{
+ "id": "fk-three-cousins",
+ "n": 6,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.08,
+   0.42,
+   0.4
+  ],
+  "pants": [
+   0.2,
+   0.15,
+   0.1
+  ],
+  "hair": [
+   0.45,
+   0.22,
+   0.05
+  ],
+  "size": 0.86,
+  "extra": []
+ },
+ "acts": [
+  "laugh",
+  "cry",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "horns",
+ "reveal": "lunge",
+ "title": "My 3 Cousins Came To Sleep Over. One Is NOT My Cousin 😨 #shorts",
+ "hook": "Three cousins came to sleep over. Their shadows tell you who one of them really is.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "shadow horror",
+  "sleepover horror"
+ ],
+ "shots": [
+  {
+   "text": "My three cousins came to sleep over. One of them is not my cousin."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is crying."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Do not look at them. Look at their shadows."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3",
+  "COUSINS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "MY COUSIN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SHADOWS"
+ ],
+ "answer": "THAT IS NO HUMAN SHADOW"
+}
