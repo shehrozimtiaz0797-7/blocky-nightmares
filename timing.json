@@ -1,0 +1,90 @@
+{
+ "fps": 30,
+ "total": 62.342,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 5.661,
+   "text": "At 3 AM, your sleep app recorded you talking. So why did someone answer you?"
+  },
+  {
+   "id": "s2",
+   "start": 6.461,
+   "dur": 5.29,
+   "text": "Sleep report ready. Talking detected: 40 minutes."
+  },
+  {
+   "id": "s3",
+   "start": 12.131,
+   "dur": 2.656,
+   "text": "It shows everything it heard. Word for word."
+  },
+  {
+   "id": "s4",
+   "start": 15.287,
+   "dur": 6.113,
+   "text": "You, 2:41 AM: Okay. I'll leave the window open."
+  },
+  {
+   "id": "s5",
+   "start": 21.9,
+   "dur": 4.105,
+   "text": "Unknown voice, 2:42 AM: Thank you."
+  },
+  {
+   "id": "s6",
+   "start": 26.385,
+   "dur": 3.329,
+   "text": "Your window is wide open. You locked it before bed."
+  },
+  {
+   "id": "s7",
+   "start": 30.094,
+   "dur": 3.762,
+   "text": "Your cousin Ben is sleeping over. He's on the couch downstairs."
+  },
+  {
+   "id": "s8",
+   "start": 34.356,
+   "dur": 1.788,
+   "text": "Ben, were you in my room?"
+  },
+  {
+   "id": "s9",
+   "start": 36.643,
+   "dur": 5.11,
+   "text": "No. But I heard you talking up there. Who was answering?"
+  },
+  {
+   "id": "s10",
+   "start": 42.134,
+   "dur": 1.538,
+   "text": "Then the sleep app pings again."
+  },
+  {
+   "id": "s11",
+   "start": 44.172,
+   "dur": 3.262,
+   "text": "Talking detected. Right now."
+  },
+  {
+   "id": "s12",
+   "start": 47.814,
+   "dur": 2.885,
+   "text": "But you're wide awake. And you haven't said a word."
+  },
+  {
+   "id": "s13",
+   "start": 51.079,
+   "dur": 2.332,
+   "text": "Then a whisper comes from the open window."
+  },
+  {
+   "id": "s14",
+   "start": 53.791,
+   "dur": 6.851,
+   "text": "What would you do? A, answer the whisper? Or B, run down to Ben? Part two is coming today."
+  }
+ ]
+}
