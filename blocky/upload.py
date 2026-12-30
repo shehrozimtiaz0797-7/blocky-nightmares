@@ -69,8 +69,14 @@ if CHOICE:
             f"#wouldyousurvive #survival {_ht} #shorts")
 tags = (_kw[:10] + ["would you survive", "survival quiz", "survival tips", "what would you do", "which one would you choose", "safety tips"]) if CHOICE else (_kw[:10] + ["would you survive", "what would you do", "horror story", "scary story"]) if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
                                "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
+FAKE = DATA.get("style") == "fake"   # 31 Dec 2026: the only style of Blocky Nightmares now
+if FAKE:
+    desc = (f"{hook}\n\nPick a number before the time runs out and write it in the comments: 1, 2 or 3? 👇\nNew \"find the fake\" horror every day. Subscribe and see if you can fool them all.\n\n"
+            "Original characters and 3D animation. The story is fiction, the voice is an AI voice.\n\n"
+            "#horror #findthefake #scary " + _ht + " #shorts")
+    tags = _kw[:10] + ["find the fake", "spot the fake", "horror quiz", "which one is not human", "blocky horror", "scary animation", "horror shorts"]
 try:   # 26 Dec: also what people search worldwide now
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags = tags if CHOICE else searched.plus(tags, ['would you survive', 'scary text messages', 'what would you do scary', 'text message horror story'] if WYS else ['blocky horror', 'animated horror stories', 'scary stories animated', 'horror shorts'])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags = tags if CHOICE or FAKE else searched.plus(tags, ['would you survive', 'scary text messages', 'what would you do scary', 'text message horror story'] if WYS else ['blocky horror', 'animated horror stories', 'scary stories animated', 'horror shorts'])
 except Exception as e: print('own tags only:', e)
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
 if PUBLISH_AT:
