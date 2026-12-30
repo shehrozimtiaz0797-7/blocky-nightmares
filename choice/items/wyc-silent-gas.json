@@ -1,0 +1,179 @@
+{
+ "id": "wyc-silent-gas",
+ "n": 12,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "An Alarm At Night And You Smell Nothing. Why? 😵 #shorts",
+ "hook": "An alarm wakes you up. Your head hurts but you smell nothing. What do you do?",
+ "keywords": [
+  "carbon monoxide",
+  "co alarm",
+  "home safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "An alarm wakes you. Your head hurts. You smell nothing."
+  },
+  {
+   "text": "One. Open the window and stay."
+  },
+  {
+   "text": "Two. Leave the house."
+  },
+  {
+   "text": "Three. Go back to sleep."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Open the window and stay? The gas can keep coming."
+  },
+  {
+   "text": "Back to sleep? You may never wake up."
+  },
+  {
+   "text": "It is carbon monoxide. Wake everybody. Go outside. Then call for help."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "AN ALARM. NO SMOKE.",
+  "NO SMELL."
+ ],
+ "choices": [
+  [
+   "window",
+   "WINDOW"
+  ],
+  [
+   "door",
+   "GO OUT"
+  ],
+  [
+   "bed",
+   "SLEEP"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "WINDOW AND STAY?",
+   [
+    "THE GAS CAN",
+    "KEEP COMING"
+   ]
+  ],
+  [
+   3,
+   "BACK TO SLEEP?",
+   [
+    "YOU MAY NOT",
+    "WAKE UP"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. WAKE EVERYBODY",
+  "2. GO OUTSIDE",
+  "3. CALL FOR HELP"
+ ],
+ "cues": [
+  4,
+  6,
+  8
+ ],
+ "note": "do not go back in until they say it is safe",
+ "focus": "bed",
+ "source": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dizzy",
+   "p": [
+    [
+     0,
+     0.9
+    ],
+    [
+     1,
+     0.35
+    ],
+    [
+     5,
+     0.45
+    ],
+    [
+     5.9,
+     1
+    ],
+    [
+     6,
+     0.6
+    ],
+    [
+     6.9,
+     1.4
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.3
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     6.2,
+     0.15
+    ],
+    [
+     6.9,
+     0.85
+    ],
+    [
+     6.98,
+     0.05
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "alarm",
+  "hits": []
+ }
+}
