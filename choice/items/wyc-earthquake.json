@@ -1,0 +1,236 @@
+{
+ "id": "wyc-earthquake",
+ "n": 9,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "Earthquake! Doorway, Desk Or Window? 🏚️ #shorts",
+ "hook": "The whole room is shaking. Most people still choose the old myth. Which one protects you?",
+ "keywords": [
+  "earthquake",
+  "drop cover hold on",
+  "earthquake safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The whole room is shaking. It is an earthquake."
+  },
+  {
+   "text": "One. Stand in the doorway."
+  },
+  {
+   "text": "Two. Get under the desk."
+  },
+  {
+   "text": "Three. Go to the window."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The doorway? That is an old myth. It does not protect you."
+  },
+  {
+   "text": "The window? The glass can break and fly at you."
+  },
+  {
+   "text": "Drop down. Get under the desk. And hold on until the shaking stops."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "EARTHQUAKE",
+  "RIGHT NOW"
+ ],
+ "choices": [
+  [
+   "door",
+   "DOORWAY"
+  ],
+  [
+   "desk",
+   "DESK"
+  ],
+  [
+   "window",
+   "WINDOW"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "THE DOORWAY?",
+   [
+    "AN OLD",
+    "MYTH"
+   ]
+  ],
+  [
+   3,
+   "THE WINDOW?",
+   [
+    "GLASS CAN",
+    "FLY AT YOU"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. DROP",
+  "2. COVER",
+  "3. HOLD ON"
+ ],
+ "cues": [
+  0,
+  2,
+  7
+ ],
+ "note": "until the shaking stops",
+ "clock": [
+  20,
+  16,
+  13,
+  2,
+  19,
+  12
+ ],
+ "focus": "desk",
+ "source": "https://www.ready.gov/earthquakes",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     1.1
+    ],
+    [
+     1,
+     0.45
+    ],
+    [
+     4,
+     0.55
+    ],
+    [
+     5,
+     0.6
+    ],
+    [
+     5.4,
+     1.2
+    ],
+    [
+     6.3,
+     0.7
+    ],
+    [
+     6.45,
+     1.4
+    ],
+    [
+     6.95,
+     1.1
+    ],
+    [
+     7,
+     0.5
+    ],
+    [
+     8,
+     0.35
+    ],
+    [
+     8.5,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dust",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     5,
+     0.6
+    ],
+    [
+     5.4,
+     1
+    ],
+    [
+     7,
+     0.8
+    ],
+    [
+     8.4,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "window",
+   "at": 6.42,
+   "c": [
+    0.8,
+    0.95,
+    1.1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "window",
+   "at": 6.52,
+   "c": [
+    0.9,
+    1,
+    1.1
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "quake",
+  "hits": [
+   [
+    0,
+    "boom"
+   ],
+   [
+    5.4,
+    "boom"
+   ],
+   [
+    6.42,
+    "crack"
+   ],
+   [
+    6.5,
+    "crack"
+   ]
+  ]
+ }
+}
