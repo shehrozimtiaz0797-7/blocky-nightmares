@@ -1,19 +1,19 @@
 {
  "id": "fk-new-teachers",
  "n": 4,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "school",
  "cast": {
   "shirt": [
-   0.1,
-   0.32,
-   0.2
+   0.16,
+   0.55,
+   0.32
   ],
   "pants": [
-   0.12,
-   0.1,
-   0.09
+   0.78,
+   0.74,
+   0.62
   ],
   "hair": [
    0.06,
