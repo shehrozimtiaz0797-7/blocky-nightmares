@@ -60,10 +60,17 @@ desc = (f"{hook}\n\n" + _ab +
         "🔔 Subscribe so you don't miss the next part!\n\n"
         "This story is fiction. Narration uses an AI voice.\n\n"
         "#horror #scarystories #horrorstory #animation #3danimation #creepy #shorts")
-tags = (_kw[:10] + ["would you survive", "what would you do", "horror story", "scary story"]) if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
+CHOICE = DATA.get("style") == "wys_choice"   # 31 Dec 2026: the only style of Would You Survive? now
+if CHOICE:
+    desc = (f"{hook}\n\n" + "\n".join(f"{i + 1}. {c[1].capitalize()}" for i, c in enumerate(DATA["choices"])) +
+            "\n\nPick your number before the time runs out and write it in the comments. 👇\nFour new survival choices every day.\n\n"
+            f"Source of the safety advice: {DATA['source']}\nGeneral information only. In a real emergency call your local emergency number.\n"
+            "Pictures are 3D animation, the voice is an AI voice.\n\n"
+            f"#wouldyousurvive #survival {_ht} #shorts")
+tags = (_kw[:10] + ["would you survive", "survival quiz", "survival tips", "what would you do", "which one would you choose", "safety tips"]) if CHOICE else (_kw[:10] + ["would you survive", "what would you do", "horror story", "scary story"]) if WYS else getattr(story, "TAGS", ["horror stories", "scary stories", "3d animation", "animated horror", "horror shorts",
                                "creepy stories", "scary story animation", "horror story with twist", "blocky nightmares"])
 try:   # 26 Dec: also what people search worldwide now
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags = searched.plus(tags, ['would you survive', 'scary text messages', 'what would you do scary', 'text message horror story'] if WYS else ['blocky horror', 'animated horror stories', 'scary stories animated', 'horror shorts'])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import searched; tags = tags if CHOICE else searched.plus(tags, ['would you survive', 'scary text messages', 'what would you do scary', 'text message horror story'] if WYS else ['blocky horror', 'animated horror stories', 'scary stories animated', 'horror shorts'])
 except Exception as e: print('own tags only:', e)
 status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
 if PUBLISH_AT:
