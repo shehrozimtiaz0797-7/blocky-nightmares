@@ -1,7 +1,7 @@
 {
  "id": "wyc-tornado",
  "n": 10,
- "ok": false,
+ "ok": true,
  "style": "wys_choice",
  "set": "field",
  "title": "A Tornado Is Coming At You. Car, Tree Or House? 🌪️ #shorts",
@@ -97,7 +97,7 @@
   58,
   40
  ],
- "focus": "tree",
+ "focus": "house",
  "sky": "storm",
  "rfocus": [
   "house",
