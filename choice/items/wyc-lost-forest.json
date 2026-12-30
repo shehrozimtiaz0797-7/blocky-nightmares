@@ -1,0 +1,190 @@
+{
+ "id": "wyc-lost-forest",
+ "n": 11,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "forest",
+ "title": "Lost In The Forest At Night. Walk Or Stay? 🌲 #shorts",
+ "hook": "It is dark and you are lost in the forest. Most people do the wrong thing first.",
+ "keywords": [
+  "lost in the woods",
+  "forest survival",
+  "hiking safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "It is night. You are lost in the forest."
+  },
+  {
+   "text": "One. Stay by this tree."
+  },
+  {
+   "text": "Two. Keep walking on the path."
+  },
+  {
+   "text": "Three. Follow the stream."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Keep walking? In the dark you get hurt, or even further away."
+  },
+  {
+   "text": "The stream? That is the very last resort. The way can be dangerous."
+  },
+  {
+   "text": "Stay in one place. Keep warm. Make noise. Three whistles mean: I need help."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "LOST IN THE",
+  "FOREST"
+ ],
+ "choices": [
+  [
+   "tree",
+   "STAY"
+  ],
+  [
+   "path",
+   "WALK"
+  ],
+  [
+   "stream",
+   "STREAM"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "KEEP WALKING?",
+   [
+    "FURTHER AWAY",
+    "FROM HELP"
+   ]
+  ],
+  [
+   3,
+   "THE STREAM?",
+   [
+    "ONLY THE",
+    "LAST RESORT"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. STAY IN ONE PLACE",
+  "2. KEEP WARM",
+  "3. THREE WHISTLES"
+ ],
+ "cues": [
+  0,
+  4,
+  8
+ ],
+ "note": "three signals mean: I need help",
+ "focus": "path",
+ "sky": "night",
+ "source": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "breath",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.05
+    ],
+    [
+     5.3,
+     0.1
+    ],
+    [
+     5.95,
+     0.6
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     6.95,
+     0.35
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.4,
+     0.6
+    ],
+    [
+     5.95,
+     0.6
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "forest",
+  "hits": [
+   [
+    0.5,
+    "crack"
+   ],
+   [
+    5.5,
+    "crack"
+   ],
+   [
+    6.5,
+    "plunge"
+   ]
+  ]
+ }
+}
