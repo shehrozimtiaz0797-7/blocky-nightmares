@@ -225,8 +225,146 @@ def ice():
     k=1 if not alt else .35;light('SUN',(-20,40,14),1.5*k,(1,.62,.42),.1,(0,2,0));light('AREA',(0,-2,3.5),70*k,(.55,.72,1),3,(0,1.4,0));light('POINT',(cx,cy-4,cz+1.6),220*k,(1,.6,.25),.3)
     if alt:light('AREA',(-1.5,.2,1.6),40,(.10,.55,.85),1,(0,1,0))
     cam((0,.12,.40),(0,2.0,.30),16.5)
-TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board']
-PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25)]
+def bedroom():
+    DMAX[0]=6;alt=MODE=='alt';world((.06,.08,.15),.35);WL=mat('wl',(.26,.30,.36),.9,c2=(.22,.26,.32),cs=2);FL=mat('fl',(.22,.13,.07),.5,c2=(.15,.09,.05),cs=6);WH=mat('wh',(.62,.60,.56),.55);WD=mat('wd',(.30,.17,.08),.5,c2=(.20,.11,.05),cs=9);BR=mat('br',(.6,.48,.22),.25,1);SHT=mat('sht',(.16,.24,.42),.95,c2=(.13,.20,.37),cs=6,bump=.4,sc_=60)
+    box((0,2,-.02),(5,7,.04),FL,None,0);box((0,4.0,1.4),(5,.06,2.8),WL,None,0);box((-1.95,2,1.4),(.06,7,2.8),WL,None,0);box((1.95,2,1.4),(.06,7,2.8),WL,None,0);box((0,2,2.72),(5,7,.05),WH,None,0);box((0,3.96,.07),(4,.04,.14),WH,None,.008)
+    # the door, middle left of the far wall
+    for d in(-.52,.52):box((-.62+d,3.95,1.06),(.10,.08,2.14),WH,None,.01)
+    box((-.62,3.95,2.15),(1.14,.08,.10),WH,None,.01);box((-.62,3.955,1.05),(.94,.05,2.07),WD,'door',.008)
+    for z,h_ in((.55,.68),(1.48,.85)):box((-.62,3.925,z),(.66,.02,h_),mat('w3',(.26,.145,.07),.5),'door',.012)
+    ball((-.24,3.88,1.02),(.040,.040,.040),BR,'door',sub=4);box((-.62,3.92,.012),(.92,.012,.016),mat('gap',(1,.35,.08),.5,em=9 if alt else .5,ec=(1,.33,.07)),None,0)
+    # window with curtains, night town outside, right side of the far wall
+    box((.98,3.97,1.55),(1.10,.07,1.30),WH,'window',.01);box((.98,3.93,1.55),(.98,.02,1.18),mat('gl',(.01,.02,.05),.06,em=.55,ec=(.10,.16,.34)),'window',0)
+    for x,z,q in((.70,1.15,.05),(.82,1.10,.035),(1.12,1.18,.05),(1.28,1.08,.035),(.98,1.25,.03)):box((x,3.918,z),(q,.004,q*1.3),mat('ln',(1,.8,.4),.5,em=5,ec=(1,.70,.30)),'window',0)
+    box((.98,3.91,1.55),(.045,.04,1.18),WH,'window');box((.98,3.91,1.55),(.98,.04,.045),WH,'window')
+    for sd in(-1,1):mesh([(.98+sd*(.50+.04*i),3.86-.055*(i%2),z) for i in range(9) for z in(2.32,.55)],[(2*i,2*i+2,2*i+3,2*i+1) for i in range(8)],mat('cu',(.45,.16,.12),.95),None,.012,smooth=True)
+    tube([(.35,3.84,2.34),(1.62,3.84,2.34)],.014,BR)
+    # sturdy desk with a chair pushed in, right side, nearer
+    for x,y in((.70,1.62),(1.72,1.62),(.70,2.30),(1.72,2.30)):box((x,y,.36),(.075,.075,.72),WD,'desk',.006)
+    box((1.21,1.96,.745),(1.16,.80,.055),WD,'desk',.01);box((1.21,2.30,.62),(.98,.03,.20),WD,'desk')
+    lathe([(0,0),(.085,0),(.090,.015),(.02,.03),(.014,.26),(0,.27)],(1.52,2.14,.775),BR,'lamp');lathe([(.055,.25),(.125,.10),(.120,.10),(.050,.245)],(1.52,2.14,.875),mat('ls',(.9,.75,.45),.8,em=1.5,ec=(1,.68,.32)),'lamp')
+    for i,c in enumerate(((.5,.1,.08),(.1,.25,.4),(.6,.5,.2))):box((1.00,2.05,.79+i*.032),(.22,.16,.03),mat('bk%d'%i,c,.7),None,.003,(0,0,.2*i))
+    # bed, left, foot towards you
+    box((-1.22,1.75,.26),(1.18,2.0,.22),WD,'bed',.02);box((-1.22,1.75,.46),(1.12,1.94,.24),mat('ma',(.7,.68,.64),.9),'bed',.06);box((-1.22,1.50,.555),(1.20,1.55,.13),SHT,'bed',.055);box((-1.22,2.48,.63),(.72,.40,.15),WH,'bed',.06,(.12,0,0));box((-1.22,2.79,.68),(1.22,.06,.95),WD,'bed',.02)
+    # alarm on the ceiling above the door, rug, phone on the desk
+    cyl((-.10,3.2,2.655),.085,.045,WH,'alarm',.01);ball((-.06,3.13,2.640),(.011,.011,.008),mat('led',(1,.05,.03),.4,em=20,ec=(1,.04,.02)),'alarm',sub=2)
+    v=[(.05+.62*math.cos(a),2.75+.62*math.sin(a),.006) for a in [2*math.pi*i/40 for i in range(40)]];mesh(v,[tuple(range(40))],mat('rug',(.38,.34,.28),1,bump=.7,sc_=180));box((.90,1.78,.780),(.085,.165,.010),mat('ph',(.01,.01,.012),.1),'phone',.008,(0,0,.4));box((.90,1.78,.7865),(.076,.150,.001),mat('phs',(.05,.08,.12),.1,em=1.6,ec=(.45,.65,.95)),'phone',.006,(0,0,.4))
+    for i,(x,z,w,h_,c) in enumerate(((.12,1.75,.26,.34,(.5,.35,.2)),(.12,1.36,.26,.24,(.2,.35,.4)))):box((x,3.955,z),(w,.02,h_),WD,None,.004);box((x,3.94,z),(w*.82,.01,h_*.84),mat('pi%d'%i,c,.6,c2=tuple(q*.4 for q in c),cs=5),None,0)
+    k=.40 if alt else 1;light('POINT',(1.52,2.10,1.02),16*k,(1,.70,.38),.06);light('AREA',(.98,3.75,1.6),16,(.35,.52,1),.9,(.1,1.2,.2));light('AREA',(0,.6,2.6),20*k,(.75,.80,1),1.5,(0,2.8,.6))
+    if alt:light('POINT',(-.62,3.70,.10),13,(1,.32,.06),.12);light('POINT',(-.10,2.9,2.45),7,(1,.12,.06),.08)
+    cam((.02,-.72,1.62),(.0,2.9,1.08),17.5)
+def lift():
+    DMAX[0]=3;alt=MODE=='alt';world((.05,.055,.06),.25);ST_=mat('ste',(.42,.43,.45),.30,1,bump=.04,sc_=700);DKS=mat('dks',(.16,.165,.175),.35,1);WP=mat('wp',(.17,.10,.055),.4,c2=(.12,.07,.04),cs=7);FL=mat('fl',(.10,.10,.105),.4,c2=(.06,.06,.065),cs=12);BK=mat('bk',(.012,.012,.014),.3);LM=mat('lm',(1,1,1),.5,em=.7 if alt else 5,ec=(1,.96,.88))
+    box((0,1,-.02),(1.9,2.6,.04),FL,None,0)
+    for sd in(-1,1):
+        box((sd*.93,.6,1.25),(.05,2.6,2.5),ST_,None,0)
+        for y in(-.1,.55,1.2):box((sd*.90,y,1.32),(.02,.58,1.55),WP,None,.012)
+        tube([(sd*.835,-.4,.92),(sd*.835,1.45,.92)],.020,ST_,'rail')
+    box((0,1.86,2.31),(1.9,.08,.42),ST_,None,.006)
+    for sd in(-1,1):box((sd*.70,1.86,1.08),(.44,.08,2.16),ST_,None,.006)
+    for sd in(-1,1):box((sd*.2425,1.885,1.05),(.480,.03,2.10),DKS,'doors',.004);box((sd*.2425,1.868,1.05),(.36,.006,1.9),mat('dkk',(.21,.215,.225),.28,1),'doors',.004)
+    box((0,1.88,1.05),(.006,.05,2.10),BK,'doors',0);box((0,1.80,2.30),(.34,.03,.15),BK,None,.01);text('7' if not alt else '- -',(0,1.782,2.30),.115,mat('num',(1,.2,.05),.4,em=9,ec=(1,.14,.03)),(math.pi/2,0,0))
+    # button board with the yellow bell
+    box((.70,1.805,1.22),(.29,.03,.98),mat('pn',(.30,.31,.33),.25,1),'panel',.008);bl=mat('btl',(.9,.88,.8),.4,em=1.1,ec=(1,.9,.7))
+    for i in range(8):
+        x,z=.64+.12*(i%2),1.52-.10*(i//2);cyl((x,1.785,z),.031,.014,ST_,'panel',.002,(math.pi/2,0,0),v=28);cyl((x,1.777,z),.025,.008,bl,'panel',.002,(math.pi/2,0,0),v=28);text(str(8-i),(x,1.7715,z),.030,BK,(math.pi/2,0,0),'panel')
+    YL=mat('yl',(1,.55,.03),.4,em=2.4,ec=(1,.50,.02));cyl((.70,1.782,1.04),.055,.018,ST_,'panel',.003,(math.pi/2,0,0));cyl((.70,1.772,1.04),.046,.012,YL,'panel',.003,(math.pi/2,0,0))
+    lathe([(0,.030),(.008,.029),(.013,.020),(.015,.006),(.021,-.004),(0,-.004)],(.70,1.764,1.036),BK,'panel');ball((.70,1.764,1.027),(.005,.004,.005),BK,'panel',sub=2)
+    for i in range(4):
+        for j in range(5):cyl((.655+j*.0225,1.787,.86-i*.022),.0055,.006,BK,'panel',0,(math.pi/2,0,0),v=10)
+    # ceiling with four lamps and the hatch
+    box((0,.7,2.48),(1.9,2.6,.04),ST_,None,0)
+    for x in(-.58,.58):
+        for y in(.35,1.30):box((x,y,2.452),(.40,.40,.02),DKS,None,.006);box((x,y,2.442),(.34,.34,.012),LM,None,.004)
+    box((0,.98,2.450),(.56,.62,.030),mat('hf',(.09,.09,.095),.4,.8),'hatch',.006);box((0,.98,2.432),(.49,.55,.022),mat('hp',(.32,.33,.35),.4,.9),'hatch',.006);tube([(-.08,.80,2.418),(-.08,.80,2.39),(.08,.80,2.39),(.08,.80,2.418)],.008,BK,'hatch')
+    for x in(-.21,.21):
+        for y in(.74,1.22):cyl((x,y,2.418),.014,.010,BK,'hatch',0,v=6)
+    k=.12 if alt else 1
+    for x in(-.58,.58):light('AREA',(x,.35,2.42),9*k,(1,.94,.84),.32,(x,.35,0));light('AREA',(x,1.30,2.42),9*k,(1,.94,.84),.32,(x,1.3,0))
+    if alt:light('POINT',(0,.6,2.30),9,(1,.16,.06),.08);light('POINT',(.70,1.60,1.04),.7,(1,.6,.1),.03)
+    cam((-.08,-.66,1.46),(.07,1.86,1.47),14.2)
+def forest():
+    DMAX[0]=30;alt=MODE=='alt';world((.035,.060,.12),.50);BK=mat('bk',(.075,.052,.036),.95,bump=1.4,sc_=11,c2=(.045,.032,.024),cs=5);GR=mat('gr',(.050,.062,.028),.95,c2=(.075,.052,.030),cs=1.6,bump=.8,sc_=16);PT=mat('pt',(.17,.125,.085),.95,c2=(.12,.09,.06),cs=3,bump=.5,sc_=24);LF=mat('lf',(.018,.045,.022),.9);WA=mat('wa',(.02,.05,.07),.05,bump=.5,sc_=9);RK=mat('rk',(.16,.16,.165),.85,bump=.6,sc_=12)
+    h=lambda x,y:.16*noise.noise(Vector((x*.25,y*.25,0)))+.05*noise.noise(Vector((x*1.1,y*1.1,4)))+max(0,y-9)*.03;grid(-22,22,-1,40,120,90,h,GR)
+    pc=lambda y:-.55-.10*y-.55*math.sin(y*.32);v=[];n=60
+    for i in range(n+1):
+        y=.3+24*(i/n)**1.6
+        for q in(-.55,-.2,.2,.55):v.append((pc(y)+q*(1+.15*noise.noise(Vector((y,q,2)))),y,h(pc(y)+q,y)+(.035 if abs(q)<.3 else .012)))
+    mesh(v,[(i*4+j,i*4+j+1,(i+1)*4+j+1,(i+1)*4+j) for i in range(n) for j in range(3)],PT,'path',smooth=True)
+    sx=lambda y:1.75+.10*y+.30*math.sin(y*.5+.6);v=[]
+    for i in range(n+1):
+        y=.6+20*(i/n)**1.6
+        for q in(-.62,0,.62):v.append((sx(y)+q,y,h(sx(y),y)+.075))
+    mesh(v,[(i*3+j,i*3+j+1,(i+1)*3+j+1,(i+1)*3+j) for i in range(n) for j in range(2)],WA,'stream',smooth=True)
+    for i in range(70):y=.8+16*R.random()**1.6;sd=R.choice((-1,1));x=sx(y)+sd*R.uniform(.55,.85);ball((x,y,h(x,y)+.06),(R.uniform(.08,.22),R.uniform(.08,.2),R.uniform(.06,.14)),RK,'stream' if abs(x-sx(y))<.7 else None,sub=3,rough=.35)
+    # the big tree in the middle right, roots, and a backpack against it
+    def trunk(x,y,r_,hh,tag=None,roots=0):
+        z=h(x,y)-.1;P=[(x+.05*r_*math.sin(k*1.3),y,z+hh*k/7) for k in range(8)];tube(P,r_,BK,tag,r2=r_*.62)
+        for k in range(roots):a=2*math.pi*k/roots+.3;L_=[(x+math.cos(a)*r_*.6,y+math.sin(a)*r_*.6,z+.55),(x+math.cos(a)*r_*1.25,y+math.sin(a)*r_*1.25,z+.25),(x+math.cos(a+.2)*r_*2.2,y+math.sin(a+.2)*r_*2.2,z+.09)];tube(L_,r_*.42,BK,tag,r2=r_*.10)
+    trunk(.92,3.6,.40,9,'tree',8);PK=mat('pk',(.62,.13,.04),.8,bump=.3,sc_=200);z=h(.70,2.98);box((.66,2.98,z+.30),(.40,.24,.52),PK,'pack',.07,(-.14,0,-.15));box((.655,2.85,z+.22),(.30,.11,.24),mat('pk2',(.50,.09,.03),.8),'pack',.04,(-.14,0,-.15));box((.66,2.95,z+.565),(.38,.27,.07),mat('pk3',(.08,.08,.09),.7),'pack',.03,(-.14,0,-.15));tube([(.62,3.0,z+.60),(.66,3.0,z+.67),(.70,3.0,z+.60)],.012,mat('pk4',(.05,.05,.06),.7),'pack')
+    for _ in range(85):
+        y=R.uniform(5,30);x=R.uniform(-1,1)*(2+y*.62)
+        if abs(x-pc(y))<1.0 or abs(x-sx(y))<1.0 or (abs(x-.92)<1.2 and y<6):continue
+        trunk(x,y,R.uniform(.13,.30),R.uniform(9,13),None,0)
+        if R.random()<.6:pine(x,y,h(x,y)+1.8,R.uniform(7,11),LF,BK)
+    fr=([(0,0,0),(-.05,.10,.22),(0,.30,.36),(.05,.10,.22),(0,.12,.25)],[(0,1,4),(0,4,3),(1,2,4),(4,2,3)]);P=[]
+    for _ in range(420):
+        y=1.9+15*R.random()**1.5;x=R.uniform(-1,1)*(1.4+y*.7)
+        if abs(x-pc(y))<.75 or abs(x-sx(y))<.85:continue
+        for k in range(7):P.append((x,y,h(x,y),R.uniform(.45,.95),2*math.pi*k/7+R.uniform(-.2,.2),0))
+    scatter(fr,P,mat('fe',(.035,.095,.035),.8))
+    # two eyes on the path, far enough
+    ey=6.0;ex=pc(ey)
+    if alt or MODE=='mask':
+        FU=mat('fu',(.20,.125,.065),.95,bump=.5,sc_=90);z=h(ex,ey);E2=mat('e2',(1,.9,.4),.3,em=16,ec=(.75,1,.35))
+        ball((ex,ey+.42,z+.60),(.21,.52,.25),FU,'eyes',sub=4);ball((ex,ey+.0,z+.70),(.19,.24,.24),FU,'eyes',sub=4);ball((ex,ey-.24,z+.86),(.125,.15,.125),FU,'eyes',sub=4);ball((ex,ey-.37,z+.81),(.065,.07,.055),mat('mz',(.42,.34,.25),.9),'eyes',sub=3);ball((ex,ey-.44,z+.835),(.022,.012,.016),BK,'eyes',sub=2)
+        for sd in(-1,1):ball((ex+sd*.095,ey-.20,z+.975),(.042,.03,.052),FU,'eyes',sub=3);ball((ex+sd*.050,ey-.365,z+.885),(.016,.010,.014),E2,'eyes',sub=2);tube([(ex+sd*.12,ey-.06,z+.62),(ex+sd*.13,ey-.12,z+.30),(ex+sd*.13,ey-.14,z+.03)],.062,FU,'eyes',r2=.050);tube([(ex+sd*.14,ey+.80,z+.55),(ex+sd*.15,ey+.78,z+.28),(ex+sd*.15,ey+.72,z+.03)],.070,FU,'eyes',r2=.050)
+        tube([(ex+.02,ey+.92,z+.66),(ex+.30,ey+1.05,z+.52),(ex+.48,ey+1.0,z+.62)],.038,FU,'eyes',r2=.03)
+    # torch light from your hand, moon from behind the trees
+    if not FLAT:
+        l=bpy.data.lights.new('t','SPOT');l.energy=900;l.color=(1,.93,.78);l.spot_size=1.25;l.spot_blend=.75;l.shadow_soft_size=.03;o=bpy.data.objects.new('t',l);bpy.context.collection.objects.link(o);o.location=(.35,-.7,1.30);o.rotation_euler=(Vector((-.10,6.0,.55))-o.location).to_track_quat('-Z','Y').to_euler()
+    light('SUN',(-8,24,18),2.6,(.42,.58,1),.04,(0,4,0));light('AREA',(0,-1.2,3.2),75,(.40,.52,.9),3,(0,3,0))
+    cam((.02,-.95,1.60),(.02,5.0,1.45),18.5)
+def sea():
+    DMAX[0]=120;alt=MODE=='alt';world((.42,.62,.85),.85 if not alt else .55);n=150
+    def wv(x,y):
+        a=.16*math.sin(y*1.0+.8*math.sin(x*.35))+.10*math.sin(y*2.3+x*.5+1)+.06*noise.noise(Vector((x*1.6,y*1.6,0)))+.03*noise.noise(Vector((x*5,y*5,2)));return a*(1-.55*math.exp(-((x-0)/2.4)**2))*max(.2,1-y/70)-.02
+    SE=mat('se',(.012,.150,.190),.07,c2=(.010,.115,.165),cs=.5,bump=.28,sc_=7);v=[];nx,ny=150,190
+    for i in range(nx+1):
+        for j in range(ny+1):y=-1.2+62*(j/ny)**2.1;w=2.2+(y+1.2)*1.0;x=(2*i/nx-1)*w;v.append((x,y,wv(x,y)))
+    mesh(v,[(i*(ny+1)+j,(i+1)*(ny+1)+j,(i+1)*(ny+1)+j+1,i*(ny+1)+j+1) for i in range(nx) for j in range(ny)],SE,smooth=True)
+    # the current: a smooth, sandy lane straight out from the beach; foam left and right of it
+    FO=mat('fo',(.90,.95,.97),.7);LN=mat('lnn',(.045,.215,.235),.08,bump=.12,sc_=5);v=[];m_=50
+    for i in range(m_+1):
+        y=4.2+46*(i/m_)**1.6;w=(.5+.075*y)*min(1,(i/m_*6)**.6+.02)*min(1,((1-i/m_)*7)**.6+.02)
+        for q in(-1,-.5,0,.5,1):x=q*w+.3*math.sin(y*.3);v.append((x,y,wv(x,y)+.012))
+    for k in range(7):
+        y0=9+k*7.2
+        for sd in(-1,1):
+            v=[];w0_=1.4+.085*y0;L_=(8+y0*.95)
+            for i in range(41):
+                q=i/40;x=sd*(w0_+L_*q);yy_=y0+.8*math.sin(q*7+k)+.5*math.sin(q*17+k*2);t_=.36+.30*abs(noise.noise(Vector((x*.8,k*3,1))))+.020*y0
+                for e in(0,1):v.append((x,yy_+e*t_*1.7,wv(x,yy_)+.07+.10*(1-e)))
+            mesh(v,[(2*i,2*i+2,2*i+3,2*i+1) for i in range(40)],FO,None,.05,smooth=True)
+    # beach with people, umbrellas, a tower; a rocky point on the right; a yellow buoy to the left = along the shore
+    SA=mat('sa',(.72,.56,.36),.95,c2=(.62,.48,.31),cs=.4);hb=lambda x,y:-.35+max(0,y-55)*.10+.25*noise.noise(Vector((x*.05,y*.05,3)));grid(-90,90,54,110,70,30,hb,SA,'beach')
+    PL_=mat('pl',(.05,.13,.06),.9)
+    for i in range(60):x=R.uniform(-85,85);y=R.uniform(84,104);ball((x,y,hb(x,y)+1.2),(R.uniform(2.5,5),2,R.uniform(2,4)),PL_,None,sub=3,rough=.45)
+    C=[(.85,.12,.08),(.95,.75,.10),(.10,.35,.75),(.95,.95,.92)]
+    for i in range(11):x=-34+i*6.6+R.uniform(-1.5,1.5);y=R.uniform(61,69);z=hb(x,y);cyl((x,y,z+1.1),.05,2.2,FO,'beach');lathe([(0,2.7),(1.3,2.1),(1.28,2.06),(0,2.6)],(x,y,z),mat('um%d'%i,C[i%4],.7),'beach',n=10)
+    for i in range(16):x=R.uniform(-30,30);y=R.uniform(57,62);z=hb(x,y);tube([(x,y,z),(x,y,z+1.25)],.20,mat('pe%d'%i,C[(i+1)%4],.8),'beach');ball((x,y,z+1.55),.19,mat('hd',(.55,.35,.24),.7),'beach',sub=2)
+    WT=mat('wt',(.85,.84,.80),.6);RD=mat('rd',(.80,.08,.05),.6);x,y=3.2,58;z=hb(x,y);[tube([(x+a*1.1,y+b*1.0,z-.2),(x+a*.8,y+b*.8,z+2.6)],.09,WT,'beach') for a in(-1,1) for b in(-1,1)];box((x,y,z+3.3),(2.0,2.0,1.4),WT,'beach',.03);box((x,y,z+4.1),(2.6,2.6,.22),RD,'beach',.03);tube([(x+1.2,y,z+4),(x+1.2,y,z+6.6)],.05,WT,'beach');mesh([(x+1.2,y,z+6.6),(x+3.0,y+.1,z+6.4),(x+3.0,y,z+5.5),(x+1.2,y,z+5.6)],[(0,1,2,3)],RD,'beach',.02)
+    RK=mat('rk',(.15,.14,.135),.85,bump=.8,sc_=2,c2=(.09,.085,.085),cs=.7)
+    for i in range(24):q=i/23;x=9.5+q*15+R.uniform(-1,1);y=19+q*14+R.uniform(-2,2);s_=R.uniform(1.0,2.4)*(.7+q*.7);ball((x,y,.15*s_),(s_,s_*.8,s_*R.uniform(.6,1.0)),RK,'rocks',sub=4,rough=.55,rs=1.6)
+    for i in range(16):q=i/15;x=8.0+q*13;y=17.2+q*12;ball((x,y,.18),(R.uniform(.7,1.6),.45,R.uniform(.15,.55)),FO,None,sub=3,rough=.5)
+    BY=mat('by',(1,.55,.02),.35)
+    for x,y in((-6.2,12.5),(-10.5,14.5),(-15.5,16.5)):s_=1;lathe([(0,-.25),(.42,-.2),(.50,.10),(.30,.55),(.10,1.05),(0,1.08)],(x,y,wv(x,y)),BY,'side');cyl((x,y,wv(x,y)+.16),.47,.10,WT,'side')
+    SKN=mat('skn',(.52,.31,.20),.55)
+    for sd in(-1,1):tube([(sd*.62,-.35,-.22),(sd*.52,.10,.03),(sd*.36,.62,.10)],.068,SKN,r2=.045);ball((sd*.335,.72,.105),(.048,.078,.026),SKN,sub=4);[tube([(sd*.335+(i-1.5)*.022,.78,.105),(sd*.335+(i-1.5)*.030,.875,.100)],.0105,SKN,r2=.007) for i in range(4)];tube([(sd*.300,.70,.105),(sd*.262,.755,.108)],.013,SKN,r2=.009)
+    k=1 if not alt else .55;light('SUN',(-14,-8,16),3.2*k,(1,.90,.74),.02,(0,10,0))
+    cam((0,-.95,.62),(0,14,.35),17)
+TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks']
+PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3)]
 def emis(c):
     m=bpy.data.materials.new('x');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(*c,1);u=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],u.inputs[0]);return m
 if __name__=='__main__':

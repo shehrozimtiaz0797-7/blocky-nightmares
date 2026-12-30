@@ -1,226 +1,133 @@
 Would You Survive choice items, to be split in single files (choice/items/<id>.json)
-=== wyc-grease-fire.json
+=== wyc-smoke-door.json
 {
- "id": "wyc-grease-fire",
- "n": 2,
+ "id": "wyc-smoke-door",
+ "n": 5,
  "ok": false,
- "set": "kitchen",
- "title": "Your Pan Is On Fire. Water, Flour Or The Lid? 🔥 #shorts",
- "hook": "A pan of oil is burning and you have ten seconds. Only one of these three things is safe.",
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "Smoke Is Coming Under Your Door. What Now? 🚪 #shorts",
+ "hook": "You wake up at night and smoke comes under your bedroom door. Door, bed or window?",
  "keywords": [
-  "grease fire",
-  "kitchen fire",
+  "house fire",
   "fire safety",
+  "smoke under door",
   "survival choices"
  ],
  "shots": [
   {
-   "text": "Your pan is on fire. You have ten seconds."
+   "text": "You wake up. Smoke is coming under your door."
   },
   {
-   "text": "One. Throw water on it."
+   "text": "One. Open the door."
   },
   {
-   "text": "Two. Pour flour on it."
+   "text": "Two. Hide under the bed."
   },
   {
-   "text": "Three. Cover it with the lid."
+   "text": "Three. Go to the window."
   },
   {
    "text": "Choose. Now."
   },
   {
-   "text": "Water? It turns to steam and throws burning oil at you."
+   "text": "The door? The fire is right behind it. You let it in."
   },
   {
-   "text": "Flour? Flour burns too. It feeds the fire."
+   "text": "Under the bed? The smoke finds you. The firefighters do not."
   },
   {
-   "text": "Slide the lid on. Turn off the heat. And leave it on until the pan is cold."
+   "text": "Keep the door shut. Block the gap with clothes. Then signal at the window."
   },
   {
    "text": "Did you pick number three?"
   }
  ],
  "head": [
-  "YOUR PAN IS",
-  "ON FIRE"
+  "SMOKE UNDER",
+  "YOUR DOOR"
  ],
  "choices": [
   [
-   "jug",
-   "WATER"
+   "door",
+   "DOOR"
   ],
   [
-   "jar",
-   "FLOUR"
+   "bed",
+   "UNDER BED"
   ],
   [
-   "lid",
-   "LID"
+   "window",
+   "WINDOW"
   ]
  ],
  "right": 3,
  "wrong": [
   [
    1,
-   "WATER?",
+   "THE DOOR?",
    [
-    "IT THROWS",
-    "BURNING OIL"
+    "YOU LET THE",
+    "FIRE IN"
    ]
   ],
   [
    2,
-   "FLOUR?",
+   "UNDER THE BED?",
    [
-    "FLOUR BURNS",
-    "TOO"
+    "NOBODY",
+    "FINDS YOU"
    ]
   ]
  ],
  "steps": [
-  "1. LID ON",
-  "2. HEAT OFF",
-  "3. DO NOT LIFT IT"
+  "1. KEEP DOOR SHUT",
+  "2. BLOCK THE GAP",
+  "3. SIGNAL FOR HELP"
  ],
  "cues": [
   0,
   4,
-  8
+  9
  ],
- "note": "until the pan is completely cold",
+ "note": "and call the fire department",
  "clock": [
-  10,
-  7,
+  60,
+  50,
+  42,
   5,
-  1,
-  9,
-  4
+  58,
+  45
  ],
- "focus": "pan",
- "source": "https://usf.edu/administrative-services/environmental-health-safety/programs-services/fire-safety/cooking-safety.aspx",
+ "focus": "door",
+ "source": "https://www.ready.gov/home-fires",
  "fx": [
   {
    "k": "alt",
    "p": [
     [
      0,
-     0.55
+     0.9
     ],
     [
-     4,
-     0.75
-    ],
-    [
-     5.3,
-     0.8
-    ],
-    [
-     5.42,
-     1.25
-    ],
-    [
-     6,
+     5,
      1
     ],
     [
-     6.3,
-     0.8
-    ],
-    [
-     6.45,
-     1.2
-    ],
-    [
-     6.95,
-     1.1
-    ],
-    [
-     7,
-     0.6
-    ],
-    [
-     7.12,
-     0.6
-    ],
-    [
-     7.2,
-     0
-    ],
-    [
-     8.9,
-     0
-    ]
-   ]
-  },
-  {
-   "k": "fire",
-   "on": "pan",
-   "dy": -18,
-   "w": 150,
-   "h": 430,
-   "p": [
-    [
-     0,
-     0.8
-    ],
-    [
-     4,
-     1
-    ],
-    [
-     5.32,
-     1
-    ],
-    [
-     5.42,
-     2.5
-    ],
-    [
-     5.9,
-     2.2
-    ],
-    [
-     6.2,
-     1.2
-    ],
-    [
-     6.4,
+     5.4,
      1.3
     ],
     [
-     6.5,
-     2.3
-    ],
-    [
-     6.95,
-     2.1
+     6.9,
+     1.1
     ],
     [
      7,
      0.9
     ],
     [
-     7.08,
-     0.8
-    ],
-    [
-     7.17,
-     0
-    ]
-   ]
-  },
-  {
-   "k": "done",
-   "p": [
-    [
-     7.09,
-     0
-    ],
-    [
-     7.12,
-     1
+     8.9,
+     0.75
     ]
    ]
   },
@@ -229,31 +136,68 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    "p": [
     [
      0,
-     0.25
+     0.22
     ],
     [
      4,
      0.45
     ],
     [
-     5.4,
+     5.35,
+     0.6
+    ],
+    [
+     5.5,
+     1.25
+    ],
+    [
+     5.95,
+     1.2
+    ],
+    [
+     6,
      0.6
     ],
     [
      6.9,
-     0.95
+     1.3
     ],
     [
      7,
      0.35
     ],
     [
-     8,
-     0.1
+     7.6,
+     0.25
     ],
     [
      8.9,
-     0.05
+     0.18
+    ]
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "door",
+   "dy": 330,
+   "w": 150,
+   "h": 640,
+   "p": [
+    [
+     5.33,
+     0
+    ],
+    [
+     5.42,
+     1.5
+    ],
+    [
+     5.95,
+     1.9
+    ],
+    [
+     6,
+     0
     ]
    ]
   },
@@ -261,7 +205,7 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    "k": "shake",
    "p": [
     [
-     5.35,
+     5.33,
      0
     ],
     [
@@ -270,252 +214,7 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
     ],
     [
      5.8,
-     0.2
-    ],
-    [
-     6.4,
-     0.2
-    ],
-    [
-     6.5,
-     1
-    ],
-    [
-     6.9,
-     0.2
-    ],
-    [
-     7,
-     0
-    ]
-   ]
-  },
-  {
-   "k": "splash",
-   "on": "pan",
-   "at": 5.3,
-   "c": [
-    0.7,
-    0.9,
-    1
-   ]
-  },
-  {
-   "k": "splash",
-   "on": "pan",
-   "at": 6.36,
-   "c": [
-    1,
-    1,
-    0.95
-   ]
-  }
- ],
- "snd": {
-  "bed": "fire",
-  "hits": [
-   [
-    5.4,
-    "boom"
-   ],
-   [
-    6.47,
-    "boom"
-   ],
-   [
-    7.11,
-    "clang"
-   ]
-  ]
- },
- "style": "wys_choice"
-}
-=== wyc-lightning.json
-{
- "id": "wyc-lightning",
- "n": 3,
- "ok": false,
- "set": "field",
- "title": "Your Hair Stands Up In A Storm. Car, Tree Or Ground? ⚡ #shorts",
- "hook": "When your hair stands up in a storm, lightning is about to strike. Which one keeps you safe?",
- "keywords": [
-  "lightning",
-  "thunderstorm",
-  "lightning safety",
-  "survival choices"
- ],
- "shots": [
-  {
-   "text": "Your hair is standing up. Lightning is about to strike."
-  },
-  {
-   "text": "One. Run to the car."
-  },
-  {
-   "text": "Two. Hide under the tree."
-  },
-  {
-   "text": "Three. Lie flat on the grass."
-  },
-  {
-   "text": "Choose. Now."
-  },
-  {
-   "text": "The tree? Lightning hits the tallest thing. Then it jumps to you."
-  },
-  {
-   "text": "Lying flat? The strike runs through the ground, straight into you."
-  },
-  {
-   "text": "Get in the car. Close the doors. Windows up. And do not touch the metal."
-  },
-  {
-   "text": "Did you pick number one?"
-  }
- ],
- "head": [
-  "YOUR HAIR IS",
-  "STANDING UP"
- ],
- "choices": [
-  [
-   "car",
-   "CAR"
-  ],
-  [
-   "tree",
-   "TREE"
-  ],
-  [
-   "ground",
-   "LIE FLAT"
-  ]
- ],
- "right": 1,
- "wrong": [
-  [
-   2,
-   "THE TREE?",
-   [
-    "IT JUMPS",
-    "TO YOU"
-   ]
-  ],
-  [
-   3,
-   "LIE FLAT?",
-   [
-    "IT RUNS THROUGH",
-    "THE GROUND"
-   ]
-  ]
- ],
- "steps": [
-  "1. GET IN THE CAR",
-  "2. WINDOWS UP",
-  "3. TOUCH NO METAL"
- ],
- "cues": [
-  0,
-  7,
-  9
- ],
- "note": "stay inside for 30 minutes after the last thunder",
- "clock": [
-  30,
-  22,
-  16,
-  3,
-  28,
-  18
- ],
- "focus": "tree",
- "sky": "storm",
- "source": "https://www.weather.gov/safety/lightning-tips",
- "fx": [
-  {
-   "k": "alt",
-   "p": [
-    [
-     0,
-     0.24
-    ],
-    [
-     8.9,
-     0.24
-    ]
-   ]
-  },
-  {
-   "k": "rain",
-   "p": [
-    [
-     0,
-     0.8
-    ],
-    [
-     5,
-     1
-    ],
-    [
-     8.9,
-     0.8
-    ]
-   ]
-  },
-  {
-   "k": "bolt",
-   "at": [
-    0.06,
-    1.3,
-    3.2,
-    4.1
-   ],
-   "x": [
-    620,
-    930,
-    260,
-    760
-   ],
-   "y": 760,
-   "s": [
-    1,
-    0.55,
-    0.6,
-    0.8
-   ]
-  },
-  {
-   "k": "bolt",
-   "at": [
-    5.5,
-    5.57
-   ],
-   "on": "tree",
-   "top": 1,
-   "s": [
-    1.3,
-    1.1
-   ]
-  },
-  {
-   "k": "fire",
-   "on": "tree",
-   "dy": -60,
-   "w": 90,
-   "h": 170,
-   "p": [
-    [
-     5.5,
-     0
-    ],
-    [
-     5.56,
-     1
-    ],
-    [
-     5.95,
-     0.8
+     0.1
     ],
     [
      6,
@@ -524,289 +223,571 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    ]
   },
   {
-   "k": "bolt",
-   "at": [
-    6.42
-   ],
-   "x": [
-    560
-   ],
-   "y": 1010,
-   "s": [
-    1.3
-   ]
-  },
-  {
-   "k": "ground",
-   "on": "ground",
+   "k": "dark",
    "p": [
     [
-     6.42,
+     6.3,
      0
-    ],
-    [
-     6.47,
-     1
     ],
     [
      6.9,
-     0.8
+     0.55
     ],
     [
-     6.95,
-     0
-    ]
-   ]
-  },
-  {
-   "k": "bolt",
-   "at": [
-    7.45,
-    8.3
-   ],
-   "x": [
-    900,
-    300
-   ],
-   "y": 760,
-   "s": [
-    0.6,
-    0.5
-   ]
-  },
-  {
-   "k": "shake",
-   "p": [
-    [
-     5.48,
-     0
-    ],
-    [
-     5.52,
-     1
-    ],
-    [
-     5.8,
-     0
-    ],
-    [
-     6.4,
-     0
-    ],
-    [
-     6.45,
-     1
-    ],
-    [
-     6.8,
+     6.98,
      0
     ]
    ]
   }
  ],
  "snd": {
-  "bed": "rain",
+  "bed": "alarm",
   "hits": [
    [
-    0.06,
-    "thunder"
-   ],
-   [
-    1.3,
-    "far"
-   ],
-   [
-    3.2,
-    "far"
-   ],
-   [
-    4.1,
-    "far"
-   ],
-   [
-    5.5,
-    "thunder"
-   ],
-   [
-    6.42,
-    "thunder"
-   ],
-   [
-    7.45,
-    "far"
+    5.36,
+    "boom"
    ]
   ]
- },
- "style": "wys_choice"
+ }
 }
-=== wyc-sinking-car.json
+=== wyc-elevator.json
 {
- "id": "wyc-sinking-car",
- "n": 1,
+ "id": "wyc-elevator",
+ "n": 6,
  "ok": false,
  "style": "wys_choice",
- "set": "car",
- "title": "Your Car Is Sinking. Door, Window Or Phone? 🌊 #shorts",
- "hook": "Your car is in the water and you have about sixty seconds. Which one do you choose first?",
+ "set": "lift",
+ "title": "Stuck In An Elevator In The Dark. Which One? 🛗 #shorts",
+ "hook": "The elevator stops between two floors and the lights go out. Doors, bell or roof hatch?",
  "keywords": [
-  "sinking car",
-  "car in water",
-  "escape a sinking car",
+  "stuck in elevator",
+  "elevator safety",
+  "trapped",
   "survival choices"
  ],
  "shots": [
   {
-   "text": "Your car is sinking. You have about sixty seconds."
+   "text": "The elevator stops between two floors. The lights go out."
   },
   {
-   "text": "One. Open the door."
+   "text": "One. Pull the doors open."
   },
   {
-   "text": "Two. Open the window."
+   "text": "Two. Press the bell."
   },
   {
-   "text": "Three. Call for help."
+   "text": "Three. Climb out of the hatch."
   },
   {
    "text": "Choose. Now."
   },
   {
-   "text": "The door? The water is pushing it shut."
+   "text": "The doors? It can start moving while you climb out."
   },
   {
-   "text": "Calling first? That costs the seconds you need."
+   "text": "The hatch? Outside there are moving cables and a deep fall."
   },
   {
-   "text": "Seat belt off. Window down. Get out. Before the water reaches the glass."
-  },
-  {
-   "text": "Did you pick number two?"
-  }
- ],
- "choices": [
-  [
-   "door",
-   "DOOR"
-  ],
-  [
-   "window",
-   "WINDOW"
-  ],
-  [
-   "phone",
-   "CALL 911"
-  ]
- ],
- "right": 2,
- "steps": [
-  "1. SEAT BELT OFF",
-  "2. WINDOW DOWN",
-  "3. GET OUT"
- ],
- "source": "https://www.npr.org/2024/03/26/1241003930/car-submerged-underwater-escape"
-}
-=== wyc-thin-ice.json
-{
- "id": "wyc-thin-ice",
- "n": 4,
- "ok": false,
- "set": "ice",
- "title": "The Ice Just Broke Under You. Which Way Out? 🧊 #shorts",
- "hook": "You fell through the ice. You have about ten minutes before your arms stop working. Which way do you go?",
- "keywords": [
-  "fell through ice",
-  "thin ice",
-  "cold water",
-  "survival choices"
- ],
- "shots": [
-  {
-   "text": "The ice just broke. You are in the water."
-  },
-  {
-   "text": "One. Climb out straight ahead."
-  },
-  {
-   "text": "Two. Go back to your footprints."
-  },
-  {
-   "text": "Three. Shout and wait for help."
-  },
-  {
-   "text": "Choose. Now."
-  },
-  {
-   "text": "Straight ahead? You never tested that ice. It breaks again."
-  },
-  {
-   "text": "Only waiting? In about ten minutes your arms stop working."
-  },
-  {
-   "text": "Go back the way you came. That ice held you. Kick your legs. Then roll away. Do not stand up."
+   "text": "Press the bell. Stay inside. There is enough air. Wait for help."
   },
   {
    "text": "Did you pick number two?"
   }
  ],
  "head": [
-  "THE ICE JUST",
-  "BROKE"
+  "STUCK BETWEEN",
+  "TWO FLOORS"
  ],
  "choices": [
   [
-   "front",
-   "AHEAD"
+   "doors",
+   "DOORS"
   ],
   [
-   "trail",
-   "GO BACK"
+   "panel",
+   "BELL"
   ],
   [
-   "cabin",
-   "WAIT"
+   "hatch",
+   "HATCH"
   ]
  ],
  "right": 2,
  "wrong": [
   [
    1,
-   "AHEAD?",
+   "THE DOORS?",
    [
-    "THIN ICE",
-    "BREAKS AGAIN"
+    "IT CAN START",
+    "MOVING"
    ]
   ],
   [
    3,
-   "JUST WAIT?",
+   "THE HATCH?",
    [
-    "YOUR ARMS",
-    "STOP WORKING"
+    "CABLES AND",
+    "A DEEP FALL"
    ]
   ]
  ],
  "steps": [
-  "1. BACK TO YOUR PATH",
-  "2. KICK YOUR LEGS",
-  "3. ROLL AWAY"
+  "1. PRESS THE BELL",
+  "2. STAY INSIDE",
+  "3. WAIT FOR HELP"
  ],
  "cues": [
   0,
-  9,
+  3,
+  9
+ ],
+ "note": "there is enough air in there",
+ "focus": "doors",
+ "source": "https://www.nyc.gov/site/buildings/safety/elevator-safety.page",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     0.28,
+     0
+    ],
+    [
+     0.3,
+     1
+    ],
+    [
+     0.36,
+     0.2
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8.3,
+     0.2
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     1.2
+    ],
+    [
+     0.25,
+     0.2
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     5.4,
+     0
+    ],
+    [
+     5.5,
+     1.3
+    ],
+    [
+     5.85,
+     0.2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.45,
+     0
+    ],
+    [
+     6.5,
+     0.9
+    ],
+    [
+     6.8,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     0.28,
+     0
+    ],
+    [
+     0.3,
+     0.5
+    ],
+    [
+     0.5,
+     0.12
+    ],
+    [
+     6.4,
+     0.12
+    ],
+    [
+     6.9,
+     0.4
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    0.08,
+    "boom"
+   ],
+   [
+    0.3,
+    "creak"
+   ],
+   [
+    1.4,
+    "creak"
+   ],
+   [
+    5.42,
+    "boom"
+   ],
+   [
+    6.45,
+    "creak"
+   ],
+   [
+    7.12,
+    "bell"
+   ],
+   [
+    7.3,
+    "bell"
+   ]
+  ]
+ }
+}
+=== wyc-mountain-lion.json
+{
+ "id": "wyc-mountain-lion",
+ "n": 7,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "forest",
+ "title": "A Mountain Lion Is Watching You. Run Or Stay? 🐾 #shorts",
+ "hook": "Two eyes shine on the trail in front of you. It is a mountain lion. What do you do?",
+ "keywords": [
+  "mountain lion",
+  "cougar encounter",
+  "wildlife safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Two eyes on the trail. It is a mountain lion."
+  },
+  {
+   "text": "One. Face it and look big."
+  },
+  {
+   "text": "Two. Turn around and run."
+  },
+  {
+   "text": "Three. Climb the tree."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Run? Now you look like prey. And it is much faster."
+  },
+  {
+   "text": "The tree? It climbs better than you do."
+  },
+  {
+   "text": "Face it. Stand tall. Raise your arms. Be loud. And back away slowly."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "TWO EYES ON",
+  "THE TRAIL"
+ ],
+ "choices": [
+  [
+   "eyes",
+   "LOOK BIG"
+  ],
+  [
+   "path",
+   "RUN"
+  ],
+  [
+   "tree",
+   "CLIMB"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "RUN?",
+   [
+    "NOW YOU LOOK",
+    "LIKE PREY"
+   ]
+  ],
+  [
+   3,
+   "THE TREE?",
+   [
+    "IT CLIMBS",
+    "BETTER"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. FACE IT",
+  "2. ARMS UP, BE LOUD",
+  "3. BACK AWAY SLOWLY"
+ ],
+ "cues": [
+  0,
+  4,
+  9
+ ],
+ "note": "never run, never crouch down",
+ "focus": "eyes",
+ "sky": "night",
+ "zoom": 1.5,
+ "source": "https://www.nps.gov/articles/mountain-lion-safety.htm",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     8.9,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.4,
+     0.9
+    ],
+    [
+     5.95,
+     0.9
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.12
+    ],
+    [
+     5.5,
+     0.15
+    ],
+    [
+     5.95,
+     0.5
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "wfocus": {
+  "0": [
+   "eyes",
+   2.4
+  ],
+  "1": [
+   "tree",
+   1.35
+  ]
+ },
+ "rfocus": [
+  "eyes",
+  1.7
+ ],
+ "snd": {
+  "bed": "forest",
+  "hits": [
+   [
+    0.1,
+    "growl"
+   ],
+   [
+    3.4,
+    "growl"
+   ],
+   [
+    5.45,
+    "growl"
+   ],
+   [
+    6.5,
+    "growl"
+   ]
+  ]
+ }
+}
+=== wyc-rip-current.json
+{
+ "id": "wyc-rip-current",
+ "n": 8,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "sea",
+ "title": "The Sea Pulls You Out. Which Way Do You Swim? 🌊 #shorts",
+ "hook": "A rip current pulls you away from the beach. Which way do you swim?",
+ "keywords": [
+  "rip current",
+  "beach safety",
+  "ocean",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The sea is pulling you out. You cannot touch the ground."
+  },
+  {
+   "text": "One. Swim straight to the beach."
+  },
+  {
+   "text": "Two. Swim to the rocks."
+  },
+  {
+   "text": "Three. Swim along the shore."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Straight back? You fight the current until you have no strength left."
+  },
+  {
+   "text": "The rocks? The waves throw you against them."
+  },
+  {
+   "text": "Do not fight it. Swim along the shore, out of the current. Then back in. Too tired? Float and wave."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "THE SEA PULLS",
+  "YOU OUT"
+ ],
+ "choices": [
+  [
+   "beach",
+   "STRAIGHT"
+  ],
+  [
+   "rocks",
+   "ROCKS"
+  ],
+  [
+   "side",
+   "SIDEWAYS"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "STRAIGHT BACK?",
+   [
+    "IT TAKES ALL",
+    "YOUR STRENGTH"
+   ]
+  ],
+  [
+   2,
+   "THE ROCKS?",
+   [
+    "WAVES THROW YOU",
+    "AGAINST THEM"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. DO NOT FIGHT IT",
+  "2. SWIM SIDEWAYS",
+  "3. THEN BACK IN"
+ ],
+ "cues": [
+  0,
+  4,
   12
  ],
- "note": "do not stand up near the hole",
- "clock": [
-  600,
-  560,
-  530,
-  20,
-  590,
-  540
- ],
- "focus": "front",
- "sky": "dusk",
- "source": "https://dnr.state.mn.us/safety/ice/survival.html",
+ "note": "too tired? float and wave for help",
+ "focus": "beach",
+ "sky": "day",
+ "zoom": 1.7,
+ "source": "https://www.weather.gov/safety/ripcurrent-surviving",
  "fx": [
   {
    "k": "alt",
@@ -817,15 +798,7 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
     ],
     [
      5,
-     0.3
-    ],
-    [
-     5.5,
-     0.6
-    ],
-    [
-     6,
-     0.6
+     0.4
     ],
     [
      6.9,
@@ -837,83 +810,6 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
     ],
     [
      8.9,
-     0
-    ]
-   ]
-  },
-  {
-   "k": "snow",
-   "p": [
-    [
-     0,
-     0.8
-    ],
-    [
-     8.9,
-     0.8
-    ]
-   ]
-  },
-  {
-   "k": "frost",
-   "p": [
-    [
-     0,
-     0.15
-    ],
-    [
-     4,
-     0.35
-    ],
-    [
-     6,
-     0.55
-    ],
-    [
-     6.9,
-     1.1
-    ],
-    [
-     7,
-     0.2
-    ],
-    [
-     8.9,
-     0.1
-    ]
-   ]
-  },
-  {
-   "k": "breath",
-   "p": [
-    [
-     0,
-     1
-    ],
-    [
-     8.9,
-     1
-    ]
-   ]
-  },
-  {
-   "k": "crack",
-   "on": "front",
-   "p": [
-    [
-     5.45,
-     0
-    ],
-    [
-     5.6,
-     1
-    ],
-    [
-     5.98,
-     1
-    ],
-    [
-     6,
      0
     ]
    ]
@@ -923,30 +819,38 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    "p": [
     [
      0,
-     1420
-    ],
-    [
-     0.12,
-     2050
-    ],
-    [
-     5.5,
-     2050
-    ],
-    [
-     5.62,
-     900
-    ],
-    [
-     5.85,
      1500
     ],
     [
-     6,
+     0.15,
+     1980
+    ],
+    [
+     2,
+     2100
+    ],
+    [
+     4,
+     1960
+    ],
+    [
+     5.3,
      1900
     ],
     [
-     6.9,
+     5.9,
+     950
+    ],
+    [
+     6,
+     1850
+    ],
+    [
+     6.5,
+     700
+    ],
+    [
+     6.75,
      1500
     ],
     [
@@ -964,26 +868,968 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    "p": [
     [
      0,
-     1
+     0.4
     ],
     [
      0.2,
      0
     ],
     [
-     5.45,
+     6.4,
      0
     ],
     [
-     5.52,
+     6.5,
+     1.1
+    ],
+    [
+     6.9,
+     0.1
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "arrow",
+   "a": [
+    620,
+    1330
+   ],
+   "b": [
+    120,
+    1180
+   ],
+   "p": [
+    [
+     7,
+     0
+    ],
+    [
+     7.15,
+     1
+    ],
+    [
+     7.9,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "arrow",
+   "a": [
+    540,
+    1080
+   ],
+   "b": [
+    540,
+    1500
+   ],
+   "c": [
+    1.05,
+    0.35,
+    0.25
+   ],
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5.15,
      1
     ],
     [
      5.9,
-     0.2
+     1
     ],
     [
      6,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "sea",
+  "hits": [
+   [
+    0,
+    "plunge"
+   ],
+   [
+    5.7,
+    "plunge"
+   ],
+   [
+    6.46,
+    "plunge"
+   ]
+  ]
+ },
+ "rfocus": [
+  "side",
+  1.35
+ ]
+}
+=== wyc-earthquake.json
+{
+ "id": "wyc-earthquake",
+ "n": 9,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "Earthquake! Doorway, Desk Or Window? 🏚️ #shorts",
+ "hook": "The whole room is shaking. Most people still choose the old myth. Which one protects you?",
+ "keywords": [
+  "earthquake",
+  "drop cover hold on",
+  "earthquake safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The whole room is shaking. It is an earthquake."
+  },
+  {
+   "text": "One. Stand in the doorway."
+  },
+  {
+   "text": "Two. Get under the desk."
+  },
+  {
+   "text": "Three. Go to the window."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The doorway? That is an old myth. It does not protect you."
+  },
+  {
+   "text": "The window? The glass can break and fly at you."
+  },
+  {
+   "text": "Drop down. Get under the desk. And hold on until the shaking stops."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "EARTHQUAKE",
+  "RIGHT NOW"
+ ],
+ "choices": [
+  [
+   "door",
+   "DOORWAY"
+  ],
+  [
+   "desk",
+   "DESK"
+  ],
+  [
+   "window",
+   "WINDOW"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "THE DOORWAY?",
+   [
+    "AN OLD",
+    "MYTH"
+   ]
+  ],
+  [
+   3,
+   "THE WINDOW?",
+   [
+    "GLASS CAN",
+    "FLY AT YOU"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. DROP",
+  "2. COVER",
+  "3. HOLD ON"
+ ],
+ "cues": [
+  0,
+  2,
+  7
+ ],
+ "note": "until the shaking stops",
+ "clock": [
+  20,
+  16,
+  13,
+  2,
+  19,
+  12
+ ],
+ "focus": "desk",
+ "source": "https://www.ready.gov/earthquakes",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     1.1
+    ],
+    [
+     1,
+     0.45
+    ],
+    [
+     4,
+     0.55
+    ],
+    [
+     5,
+     0.6
+    ],
+    [
+     5.4,
+     1.2
+    ],
+    [
+     6.3,
+     0.7
+    ],
+    [
+     6.45,
+     1.4
+    ],
+    [
+     6.95,
+     1.1
+    ],
+    [
+     7,
+     0.5
+    ],
+    [
+     8,
+     0.35
+    ],
+    [
+     8.5,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dust",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     5,
+     0.6
+    ],
+    [
+     5.4,
+     1
+    ],
+    [
+     7,
+     0.8
+    ],
+    [
+     8.4,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "window",
+   "at": 6.42,
+   "c": [
+    0.8,
+    0.95,
+    1.1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "window",
+   "at": 6.52,
+   "c": [
+    0.9,
+    1,
+    1.1
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "quake",
+  "hits": [
+   [
+    0,
+    "boom"
+   ],
+   [
+    5.4,
+    "boom"
+   ],
+   [
+    6.42,
+    "crack"
+   ],
+   [
+    6.5,
+    "crack"
+   ]
+  ]
+ }
+}
+=== wyc-tornado.json
+{
+ "id": "wyc-tornado",
+ "n": 10,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "field",
+ "title": "A Tornado Is Coming At You. Car, Tree Or House? 🌪️ #shorts",
+ "hook": "A tornado is coming straight at you and you have seconds. Car, tree or house?",
+ "keywords": [
+  "tornado",
+  "tornado safety",
+  "extreme weather",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "A tornado is coming straight at you."
+  },
+  {
+   "text": "One. Race it in the car."
+  },
+  {
+   "text": "Two. Hold on to the tree."
+  },
+  {
+   "text": "Three. Run to the house."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The car? A tornado can throw a car through the air."
+  },
+  {
+   "text": "The tree? Nothing protects you from the things that fly around."
+  },
+  {
+   "text": "Get into the house. Lowest floor. A small room without windows. And cover your head."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "A TORNADO IS",
+  "COMING AT YOU"
+ ],
+ "choices": [
+  [
+   "car",
+   "CAR"
+  ],
+  [
+   "tree",
+   "TREE"
+  ],
+  [
+   "house",
+   "HOUSE"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "THE CAR?",
+   [
+    "IT CAN THROW",
+    "A CAR"
+   ]
+  ],
+  [
+   2,
+   "THE TREE?",
+   [
+    "NOTHING",
+    "PROTECTS YOU"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. LOWEST FLOOR",
+  "2. ROOM, NO WINDOWS",
+  "3. COVER YOUR HEAD"
+ ],
+ "cues": [
+  4,
+  7,
+  12
+ ],
+ "note": "a basement is the best place of all",
+ "clock": [
+  60,
+  48,
+  38,
+  4,
+  58,
+  40
+ ],
+ "focus": "tree",
+ "sky": "storm",
+ "rfocus": [
+  "house",
+  2.6
+ ],
+ "source": "https://www.weather.gov/safety/tornado-during",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.26
+    ],
+    [
+     8.9,
+     0.26
+    ]
+   ]
+  },
+  {
+   "k": "tornado",
+   "p": [
+    [
+     0,
+     0.35
+    ],
+    [
+     5,
+     0.75
+    ],
+    [
+     6.9,
+     1.5
+    ],
+    [
+     7,
+     0.6
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "rain",
+   "p": [
+    [
+     0,
+     0.35
+    ],
+    [
+     6.9,
+     0.6
+    ],
+    [
+     8.9,
+     0.35
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    1.2,
+    3.3,
+    6.3
+   ],
+   "x": [
+    850,
+    200,
+    900
+   ],
+   "y": 760,
+   "s": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "k": "dust",
+   "p": [
+    [
+     5.3,
+     0
+    ],
+    [
+     5.5,
+     0.9
+    ],
+    [
+     6.9,
+     1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0.1
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.3
+    ],
+    [
+     0.3,
+     0.1
+    ],
+    [
+     5.4,
+     0.1
+    ],
+    [
+     5.5,
+     1.1
+    ],
+    [
+     5.9,
+     0.5
+    ],
+    [
+     6.5,
+     0.9
+    ],
+    [
+     6.9,
+     1.1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "storm",
+  "hits": [
+   [
+    1.2,
+    "far"
+   ],
+   [
+    3.3,
+    "far"
+   ],
+   [
+    5.45,
+    "boom"
+   ],
+   [
+    6.3,
+    "thunder"
+   ]
+  ]
+ }
+}
+=== wyc-lost-forest.json
+{
+ "id": "wyc-lost-forest",
+ "n": 11,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "forest",
+ "title": "Lost In The Forest At Night. Walk Or Stay? 🌲 #shorts",
+ "hook": "It is dark and you are lost in the forest. Most people do the wrong thing first.",
+ "keywords": [
+  "lost in the woods",
+  "forest survival",
+  "hiking safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "It is night. You are lost in the forest."
+  },
+  {
+   "text": "One. Stay by this tree."
+  },
+  {
+   "text": "Two. Keep walking on the path."
+  },
+  {
+   "text": "Three. Follow the stream."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Keep walking? In the dark you get hurt, or even further away."
+  },
+  {
+   "text": "The stream? That is the very last resort. The way can be dangerous."
+  },
+  {
+   "text": "Stay in one place. Keep warm. Make noise. Three whistles mean: I need help."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "LOST IN THE",
+  "FOREST"
+ ],
+ "choices": [
+  [
+   "tree",
+   "STAY"
+  ],
+  [
+   "path",
+   "WALK"
+  ],
+  [
+   "stream",
+   "STREAM"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "KEEP WALKING?",
+   [
+    "FURTHER AWAY",
+    "FROM HELP"
+   ]
+  ],
+  [
+   3,
+   "THE STREAM?",
+   [
+    "ONLY THE",
+    "LAST RESORT"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. STAY IN ONE PLACE",
+  "2. KEEP WARM",
+  "3. THREE WHISTLES"
+ ],
+ "cues": [
+  0,
+  4,
+  8
+ ],
+ "note": "three signals mean: I need help",
+ "focus": "path",
+ "sky": "night",
+ "source": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "breath",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.05
+    ],
+    [
+     5.3,
+     0.1
+    ],
+    [
+     5.95,
+     0.6
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     6.95,
+     0.35
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.4,
+     0.6
+    ],
+    [
+     5.95,
+     0.6
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "forest",
+  "hits": [
+   [
+    0.5,
+    "crack"
+   ],
+   [
+    5.5,
+    "crack"
+   ],
+   [
+    6.5,
+    "plunge"
+   ]
+  ]
+ }
+}
+=== wyc-silent-gas.json
+{
+ "id": "wyc-silent-gas",
+ "n": 12,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "An Alarm At Night And You Smell Nothing. Why? 😵 #shorts",
+ "hook": "An alarm wakes you up. Your head hurts but you smell nothing. What do you do?",
+ "keywords": [
+  "carbon monoxide",
+  "co alarm",
+  "home safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "An alarm wakes you. Your head hurts. You smell nothing."
+  },
+  {
+   "text": "One. Open the window and stay."
+  },
+  {
+   "text": "Two. Leave the house."
+  },
+  {
+   "text": "Three. Go back to sleep."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Open the window and stay? The gas can keep coming."
+  },
+  {
+   "text": "Back to sleep? You may never wake up."
+  },
+  {
+   "text": "It is carbon monoxide. Wake everybody. Go outside. Then call for help."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "AN ALARM. NO SMOKE.",
+  "NO SMELL."
+ ],
+ "choices": [
+  [
+   "window",
+   "WINDOW"
+  ],
+  [
+   "door",
+   "GO OUT"
+  ],
+  [
+   "bed",
+   "SLEEP"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "WINDOW AND STAY?",
+   [
+    "THE GAS CAN",
+    "KEEP COMING"
+   ]
+  ],
+  [
+   3,
+   "BACK TO SLEEP?",
+   [
+    "YOU MAY NOT",
+    "WAKE UP"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. WAKE EVERYBODY",
+  "2. GO OUTSIDE",
+  "3. CALL FOR HELP"
+ ],
+ "cues": [
+  4,
+  6,
+  8
+ ],
+ "note": "do not go back in until they say it is safe",
+ "focus": "bed",
+ "source": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dizzy",
+   "p": [
+    [
+     0,
+     0.9
+    ],
+    [
+     1,
+     0.35
+    ],
+    [
+     5,
+     0.45
+    ],
+    [
+     5.9,
+     1
+    ],
+    [
+     6,
+     0.6
+    ],
+    [
+     6.9,
+     1.4
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
      0
     ]
    ]
@@ -992,36 +1838,34 @@ Would You Survive choice items, to be split in single files (choice/items/<id>.j
    "k": "dark",
    "p": [
     [
+     0,
+     0.3
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
      6.2,
-     0
+     0.15
     ],
     [
      6.9,
-     0.55
+     0.85
     ],
     [
      6.98,
+     0.05
+    ],
+    [
+     8.9,
      0
     ]
    ]
   }
  ],
  "snd": {
-  "bed": "wind",
-  "hits": [
-   [
-    0.0,
-    "crack"
-   ],
-   [
-    5.47,
-    "crack"
-   ],
-   [
-    5.55,
-    "plunge"
-   ]
-  ]
- },
- "style": "wys_choice"
+  "bed": "alarm",
+  "hits": []
+ }
 }
