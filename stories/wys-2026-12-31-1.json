@@ -1,0 +1,125 @@
+{
+ "id": "wys-2026-12-31-1",
+ "style": "wys_phone",
+ "title": "My Teacher Texted at 11:40 PM: Who Is Student 25? 😨 #shorts",
+ "hook": "At 11:40 PM, your new teacher texts you. Your class has 24 kids, but her list says 25, and number 25 has your name.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "teach": {
+   "name": "Ms. Harlow",
+   "voice": "woman",
+   "color": "purple",
+   "status": "new teacher"
+  },
+  "kid": {
+   "name": "New Classmate",
+   "voice": "girl",
+   "color": "grey"
+  }
+ },
+ "choice": {
+  "a": "Text it back",
+  "b": "Run out of your room"
+ },
+ "keywords": [
+  "new teacher",
+  "student 25",
+  "class list",
+  "closet",
+  "new kid"
+ ],
+ "shots": [
+  {
+   "place": "bedroom",
+   "clock": "23:40",
+   "buzz": 2.4,
+   "text": "At 11:40 PM, your new teacher texts you. Your class has 24 kids. So why does her list say 25?",
+   "id": "s1"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "text": "Sorry it's late. I'm checking tomorrow's seating chart.",
+   "id": "s2"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "text": "Student 25 has your name. Written twice.",
+   "id": "s3"
+  },
+  {
+   "place": "school",
+   "light": "flicker",
+   "text": "Today there was an extra desk behind yours. You thought it was empty.",
+   "id": "s4"
+  },
+  {
+   "view": "chat",
+   "who": "me",
+   "chat": "teach",
+   "text": "There's only one of me.",
+   "id": "s5"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "strong": true,
+   "fx": [
+    "sting@0.4"
+   ],
+   "text": "Then who sat behind you all day?",
+   "id": "s6"
+  },
+  {
+   "view": "chat",
+   "chat": "teach",
+   "notif": "kid",
+   "text": "Then a text from a number you don't know.",
+   "id": "s7"
+  },
+  {
+   "view": "chat",
+   "who": "kid",
+   "text": "Hi! I'm the new kid. I sit right behind you.",
+   "id": "s8"
+  },
+  {
+   "view": "chat",
+   "chat": "kid",
+   "photo": {
+    "place": "bedroom"
+   },
+   "text": "It sends a photo. It's your bed. Taken one minute ago.",
+   "id": "s9"
+  },
+  {
+   "place": "closet",
+   "figure": "near",
+   "fx": [
+    "creak@0.3",
+    "heartbeat"
+   ],
+   "text": "Taken from inside your closet. The door is open a crack.",
+   "id": "s10"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "text": "Don't answer it. Get out of that room.",
+   "id": "s11"
+  },
+  {
+   "view": "chat",
+   "who": "kid",
+   "text": "Don't listen to her. Please.",
+   "id": "s12"
+  },
+  {
+   "place": "door",
+   "state": "closed",
+   "text": "What would you do? A, text it back? Or B, run out of your room? Part two is coming today.",
+   "id": "s13"
+  }
+ ]
+}
