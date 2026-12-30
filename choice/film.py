@@ -66,7 +66,13 @@ def sky(t):
     if not SKY:return 0
     if SKY=='storm':
         d=np.clip(1-yy/1050,.10,1);u=(xx-W/2)/d*.10;v=60/d;c=noise(n3,u+t*9,v*1.4+t*5)+.55*noise(n1,u*2+t*15,v*3);c=np.clip(c*.28+.45,0,1)[...,None];g=np.clip(yy/900,0,1)[...,None]
-        return ((np.array([.030,.040,.060])+c*np.array([.085,.100,.125]))*(1-.3*g)+g**4*np.array([.10,.13,.13])).astype(np.float32)*(1+3.2*flash(t))+flash(t)*.10*c
+        o=((np.array([.030,.040,.060])+c*np.array([.085,.100,.125]))*(1-.3*g)+g**4*np.array([.10,.13,.13])).astype(np.float32)*(1+3.2*flash(t))+flash(t)*.10*c
+        p=val('tornado',t)
+        if p>0:
+            hz=1010;o=o+(np.exp(-((yy-hz)/330)**2)*(.75+.25*noise(n3,xx*.12+t*6,yy*.3)))[...,None]*np.array([.21,.23,.17]);v=np.clip(yy/hz,0,1);cx=W*.43+90*np.sin(v*3.2+t*.7)*(1-v*.4)+60*np.sin(t*.5);wd=(26+330*(1-v)**1.9)*(.55+.75*p);q=(xx-cx)/wd;ed=noise(n2,q*60+t*260,yy*.35-t*40)*.12;al=np.clip((1.02-np.abs(q)+ed)*5,0,1)*(yy<hz+8);tw=noise(n1,np.arcsin(np.clip(q,-1,1))*110+t*300,yy*.30+q*30-t*60);lm=(.55+.35*q)*(.75+.20*tw)
+            o=o*(1-al[...,None]*.96)+(lm[...,None]*np.array([.040,.044,.050]))*al[...,None]*(1+2.4*flash(t));ds=np.exp(-((xx-cx)/(wd*3.4+60))**2-((yy-hz+20)/(70+50*p))**2)*np.clip(.65+.4*noise(n2,xx*.4-t*200,yy*.4),0,1);o=o*(1-ds[...,None]*.85)+ds[...,None]*np.array([.135,.115,.095])*.85
+            for i in range(26):e=(i*2.4+t*(3.2+i%5*.4));r_=wd[hz-120-(i%9)*70,0]*(1.3+.5*(i%4));X,Y=cx[hz-120-(i%9)*70,0]+r_*math.cos(e),hz-60-(i%9)*70+26*math.sin(e);cv2.rectangle(o,(int(X),int(Y)),(int(X+5+i%7),int(Y+4+i%4)),(.03,.03,.035),-1)
+        return o.astype(np.float32)
     if SKY=='day':c=np.clip(noise(n3,xx*.09+t*4,yy*.22)*.5+.1,0,1)[...,None]*np.clip(1-yy/1000,0,1)[...,None];return sk0*(1-.6*c)+.6*c
     return sk0
 def fire(im,cx,cy,w,h,p,t):
@@ -157,7 +163,7 @@ def track():
     return [[(t,v[i]) for t,v in K] for i in range(3)]
 KX,KY,KZ=track()
 def matrix(t):
-    z=lerp(t,KZ);fx,fy=lerp(t,KX),lerp(t,KY);q=val('shake',t);sx=3*math.sin(t*9.1)+2.5*math.sin(t*15.7)+20*q*math.sin(t*61);sy=3*math.sin(t*8.3+1)+2.5*math.sin(t*17.1)+20*q*math.cos(t*55);hit=max(0,1-t/.45);sx+=24*hit*math.sin(t*60);sy+=26*hit*math.cos(t*55)
+    z=lerp(t,KZ);fx,fy=lerp(t,KX),lerp(t,KY);q=val('shake',t);sx=3*math.sin(t*9.1)+2.5*math.sin(t*15.7)+(20 if q<1.5 else 26)*q*math.sin(t*61);sy=3*math.sin(t*8.3+1)+2.5*math.sin(t*17.1)+20*q*math.cos(t*55);hit=max(0,1-t/.45);sx+=24*hit*math.sin(t*60);sy+=26*hit*math.cos(t*55)
     r=.7*math.sin(t*1.1)+1.4*q*math.sin(t*33);m=26;cx=min(max(fx,W/2/z+m),W-W/2/z-m) if z>1.05 else W/2;cy=min(max(fy,H/2/z+m),H-H/2/z-m) if z>1.05 else H/2;M=cv2.getRotationMatrix2D((cx,cy),r,z*1.02);M[0,2]+=W/2-cx+sx;M[1,2]+=H/2-cy+sy;return M
 FT={}
 def f(p,s):
@@ -183,6 +189,14 @@ def frame(t):
         if a<=t<b:q=1-sm((t-a-.9)/.5);im+=(GL[k][0]*.6+GL[k][1])*RE*q
     k=CH[IT['right']-1][3]
     if t>=S[7]:q=(1-sm((t-S[8]+.3)/.4))*(.7+.3*math.sin(t*6));im+=(GL[k][0]*.45+GL[k][1])*GR*q*(1-val('done',t))
+    for f_ in IT['fx']:
+        if f_['k']=='arrow':
+            q=lerp(t,f_['p'])
+            if q>.02:
+                (ax,ay),(bx,by)=f_['a'],f_['b']
+                for i in range(4):
+                    u=((t*.55+i/4)%1);x,y=ax+(bx-ax)*u,ay+(by-ay)*u;d_=math.atan2(by-ay,bx-ax);w=q*math.sin(u*math.pi);z=46
+                    P_=np.int32([(x+math.cos(d_+a_)*z,y+math.sin(d_+a_)*z*.75) for a_ in(2.45,0,-2.45)]);l_=np.zeros((H,W),np.float32);cv2.polylines(l_,[P_],False,1.,17,cv2.LINE_AA);im=im*(1-l_[...,None]*w)+l_[...,None]*w*np.array(f_.get('c',[.3,1.05,.5]),np.float32)
     M=matrix(t);im=cv2.warpAffine(im.astype(np.float32),M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     p=val('smoke',t)
     if p>.01:
@@ -200,6 +214,12 @@ def frame(t):
             if Y>lv+20:cv2.circle(im,(int(x),int(Y)),int(s*1.6),(.25,.55,.62),2,cv2.LINE_AA)
     p=val('frost',t)
     if p>.01:e=np.maximum(np.abs(xx/W-.5)*2,np.abs(yy/H-.5)*2);n=noise(n1,xx*.8,yy*.8)*.10+noise(n2,xx*.6,yy*.6)*.08;a=np.clip((e+n-1.12+.42*p)*2.6,0,1)[...,None]*.85;im=im*(1-a)+a*(np.array([.62,.78,.92])+np.clip(noise(n1,xx*2.2,yy*2.2),-1,1)[...,None]*.10)
+    d=val('dizzy',t)
+    if d>.02:
+        k=int(4+26*d*(.6+.4*math.sin(t*2.2)))|1;b=cv2.blur(im.astype(np.float32),(k,1));o_=int(20*d*math.sin(t*1.7));im=b*.55+np.roll(b,o_,1)*.45;im=im*(1-.35*d*(.5+.5*math.sin(t*2.2)))
+    if val('dust',t)>0:
+        p=val('dust',t)
+        for i in range(int(90*p)):x,y,s_,v,q=FL[i];Y=(y+t*v*4.2)%H;cv2.circle(im,(int(x+8*math.sin(t*20+q)),int(Y)),int(s_*(1.4 if i%6 else 3.2)),(.40,.38,.35) if i%2 else (.55,.53,.50),-1)
     d=val('dark',t);im=im*(1-d)
     sml=cv2.resize(np.clip(im-.62,0,1).astype(np.float32),(270,480),interpolation=cv2.INTER_AREA);im=im+cv2.resize(cv2.GaussianBlur(sml,(0,0),9),(W,H))*.7
     im=im*np.clip(1.12-.55*(((xx/W-.5)*1.45)**2+((yy/H-.5)*1.3)**2),0,1)[...,None]
@@ -263,6 +283,11 @@ def sound():
     elif bed=='forest':
         o+=mid*.006*(1+.5*sl)+rum*.010
         for q in np.arange(.2,TEND,.5):k=int(.22*sr);u=np.arange(k)/sr;add(np.sin(2*np.pi*4300*u)*(np.sin(2*np.pi*34*u)>0)*np.sin(np.pi*u/.22),q,.012)
+    elif bed=='quake':
+        pw=np.interp(tt,np.arange(0,TEND,.05),[val('shake',q) for q in np.arange(0,TEND,.05)]);o+=rum*(.012+.075*np.clip(pw,0,1.4))+mid*.020*pw
+        for q in np.arange(0,TEND,.11):
+            if r.random()<pw[min(n-1,int(q*sr))]*.5:k=int(r.uniform(500,2600));add(r.standard_normal(k)*np.exp(-np.arange(k)/(k/5)),q,r.uniform(.03,.10))
+    elif bed=='storm':o+=mid*.024*(1+.5*sl)+rum*.060*(1+.3*sl)+hi*.004
     elif bed=='sea':o+=mid*.018*(1+.7*np.sin(2*np.pi*tt/4.5))+hi*.005*(1+np.sin(2*np.pi*tt/4.5))
     elif bed=='alarm':
         o+=rum*.014
@@ -304,7 +329,7 @@ if __name__=='__main__':
         for i,t in enumerate(ts):o.paste(Image.fromarray(frame(t)).resize((320,569),Image.LANCZOS),(i*320,0))
         o.save(OD+'sheet.jpg',quality=90)
     elif CMD[0]=='part':
-        a,b=int(CMD[1]),int(CMD[2]);p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p',OD+f'p{a:05d}.mp4'],stdin=subprocess.PIPE)
+        a,b=int(CMD[1]),int(CMD[2]);p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','19','-maxrate','12M','-bufsize','24M','-preset','fast','-pix_fmt','yuv420p',OD+f'p{a:05d}.mp4'],stdin=subprocess.PIPE)
         for i in range(a,min(b,int(TEND*30))):p.stdin.write(frame(i/30).tobytes())
         p.stdin.close();p.wait()
     else:sound()

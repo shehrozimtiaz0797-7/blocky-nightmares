@@ -182,7 +182,7 @@ if __name__=='__main__':
         for i,t in enumerate(ts):o.paste(Image.fromarray(frame(t)).resize((320,569),Image.LANCZOS),(i*320,0))
         o.save('sheet.jpg',quality=90)
     elif sys.argv[1]=='part':
-        a,b_=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p',f'p{a:05d}.mp4'],stdin=subprocess.PIPE)
+        a,b_=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','19','-maxrate','12M','-bufsize','24M','-preset','fast','-pix_fmt','yuv420p',f'p{a:05d}.mp4'],stdin=subprocess.PIPE)
         for i in range(a,min(b_,int(TEND*30))):p.stdin.write(frame(i/30).tobytes())
         p.stdin.close();p.wait()
     else:sound()
