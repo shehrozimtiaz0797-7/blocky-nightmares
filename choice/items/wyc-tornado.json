@@ -1,0 +1,270 @@
+{
+ "id": "wyc-tornado",
+ "n": 10,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "field",
+ "title": "A Tornado Is Coming At You. Car, Tree Or House? 🌪️ #shorts",
+ "hook": "A tornado is coming straight at you and you have seconds. Car, tree or house?",
+ "keywords": [
+  "tornado",
+  "tornado safety",
+  "extreme weather",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "A tornado is coming straight at you."
+  },
+  {
+   "text": "One. Race it in the car."
+  },
+  {
+   "text": "Two. Hold on to the tree."
+  },
+  {
+   "text": "Three. Run to the house."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The car? A tornado can throw a car through the air."
+  },
+  {
+   "text": "The tree? Nothing protects you from the things that fly around."
+  },
+  {
+   "text": "Get into the house. Lowest floor. A small room without windows. And cover your head."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "A TORNADO IS",
+  "COMING AT YOU"
+ ],
+ "choices": [
+  [
+   "car",
+   "CAR"
+  ],
+  [
+   "tree",
+   "TREE"
+  ],
+  [
+   "house",
+   "HOUSE"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "THE CAR?",
+   [
+    "IT CAN THROW",
+    "A CAR"
+   ]
+  ],
+  [
+   2,
+   "THE TREE?",
+   [
+    "NOTHING",
+    "PROTECTS YOU"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. LOWEST FLOOR",
+  "2. ROOM, NO WINDOWS",
+  "3. COVER YOUR HEAD"
+ ],
+ "cues": [
+  4,
+  7,
+  12
+ ],
+ "note": "a basement is the best place of all",
+ "clock": [
+  60,
+  48,
+  38,
+  4,
+  58,
+  40
+ ],
+ "focus": "tree",
+ "sky": "storm",
+ "rfocus": [
+  "house",
+  2.6
+ ],
+ "source": "https://www.weather.gov/safety/tornado-during",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.26
+    ],
+    [
+     8.9,
+     0.26
+    ]
+   ]
+  },
+  {
+   "k": "tornado",
+   "p": [
+    [
+     0,
+     0.35
+    ],
+    [
+     5,
+     0.75
+    ],
+    [
+     6.9,
+     1.5
+    ],
+    [
+     7,
+     0.6
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "rain",
+   "p": [
+    [
+     0,
+     0.35
+    ],
+    [
+     6.9,
+     0.6
+    ],
+    [
+     8.9,
+     0.35
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    1.2,
+    3.3,
+    6.3
+   ],
+   "x": [
+    850,
+    200,
+    900
+   ],
+   "y": 760,
+   "s": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "k": "dust",
+   "p": [
+    [
+     5.3,
+     0
+    ],
+    [
+     5.5,
+     0.9
+    ],
+    [
+     6.9,
+     1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0.1
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.3
+    ],
+    [
+     0.3,
+     0.1
+    ],
+    [
+     5.4,
+     0.1
+    ],
+    [
+     5.5,
+     1.1
+    ],
+    [
+     5.9,
+     0.5
+    ],
+    [
+     6.5,
+     0.9
+    ],
+    [
+     6.9,
+     1.1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "storm",
+  "hits": [
+   [
+    1.2,
+    "far"
+   ],
+   [
+    3.3,
+    "far"
+   ],
+   [
+    5.45,
+    "boom"
+   ],
+   [
+    6.3,
+    "thunder"
+   ]
+  ]
+ }
+}
