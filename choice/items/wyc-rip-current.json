@@ -1,0 +1,297 @@
+{
+ "id": "wyc-rip-current",
+ "n": 8,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "sea",
+ "title": "The Sea Pulls You Out. Which Way Do You Swim? 🌊 #shorts",
+ "hook": "A rip current pulls you away from the beach. Which way do you swim?",
+ "keywords": [
+  "rip current",
+  "beach safety",
+  "ocean",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The sea is pulling you out. You cannot touch the ground."
+  },
+  {
+   "text": "One. Swim straight to the beach."
+  },
+  {
+   "text": "Two. Swim to the rocks."
+  },
+  {
+   "text": "Three. Swim along the shore."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Straight back? You fight the current until you have no strength left."
+  },
+  {
+   "text": "The rocks? The waves throw you against them."
+  },
+  {
+   "text": "Do not fight it. Swim along the shore, out of the current. Then back in. Too tired? Float and wave."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "THE SEA PULLS",
+  "YOU OUT"
+ ],
+ "choices": [
+  [
+   "beach",
+   "STRAIGHT"
+  ],
+  [
+   "rocks",
+   "ROCKS"
+  ],
+  [
+   "side",
+   "SIDEWAYS"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "STRAIGHT BACK?",
+   [
+    "IT TAKES ALL",
+    "YOUR STRENGTH"
+   ]
+  ],
+  [
+   2,
+   "THE ROCKS?",
+   [
+    "WAVES THROW YOU",
+    "AGAINST THEM"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. DO NOT FIGHT IT",
+  "2. SWIM SIDEWAYS",
+  "3. THEN BACK IN"
+ ],
+ "cues": [
+  0,
+  4,
+  12
+ ],
+ "note": "too tired? float and wave for help",
+ "focus": "beach",
+ "sky": "day",
+ "zoom": 1.7,
+ "source": "https://www.weather.gov/safety/ripcurrent-surviving",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.1
+    ],
+    [
+     5,
+     0.4
+    ],
+    [
+     6.9,
+     1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "water",
+   "p": [
+    [
+     0,
+     1500
+    ],
+    [
+     0.15,
+     1980
+    ],
+    [
+     2,
+     2100
+    ],
+    [
+     4,
+     1960
+    ],
+    [
+     5.3,
+     1900
+    ],
+    [
+     5.9,
+     950
+    ],
+    [
+     6,
+     1850
+    ],
+    [
+     6.5,
+     700
+    ],
+    [
+     6.75,
+     1500
+    ],
+    [
+     7,
+     2050
+    ],
+    [
+     8.9,
+     2300
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     6.4,
+     0
+    ],
+    [
+     6.5,
+     1.1
+    ],
+    [
+     6.9,
+     0.1
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "arrow",
+   "a": [
+    620,
+    1330
+   ],
+   "b": [
+    120,
+    1180
+   ],
+   "p": [
+    [
+     7,
+     0
+    ],
+    [
+     7.15,
+     1
+    ],
+    [
+     7.9,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "arrow",
+   "a": [
+    540,
+    1080
+   ],
+   "b": [
+    540,
+    1500
+   ],
+   "c": [
+    1.05,
+    0.35,
+    0.25
+   ],
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5.15,
+     1
+    ],
+    [
+     5.9,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "sea",
+  "hits": [
+   [
+    0,
+    "plunge"
+   ],
+   [
+    5.7,
+    "plunge"
+   ],
+   [
+    6.46,
+    "plunge"
+   ]
+  ]
+ },
+ "rfocus": [
+  "side",
+  1.35
+ ]
+}
