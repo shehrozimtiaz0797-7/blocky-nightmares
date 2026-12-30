@@ -11,7 +11,7 @@ OWNER, REPO = "shehrozimtiaz0797-7", "blocky-nightmares"
 LEDGER = "xposted-wys.json"
 FB_ACC, PAGE = "wys-page", "1540435052486811"
 IG_ACC, IG_ID = "wys-ig", "30852714194317147"
-TAGS = "#wouldyousurvive #whatwouldyoudo #horror #scarystories #horrorstory #animation #shorts"
+TAGS = "#wouldyousurvive #whatwouldyoudo #survival #survivaltips #safetytips #quiz #shorts"
 MAX_AGE_H = 48
 
 
@@ -60,7 +60,7 @@ def next_due():
         if not _public(h["videoId"]):
             continue
         c = _gh("GET", f"/commits/v/{sid}")
-        st, _ = _file(f"stories/{sid}.json")
+        st, _ = _file(f"choice/items/{sid}.json" if sid.startswith("wyc-") else f"stories/{sid}.json")
         return {"key": sid, "videoId": h["videoId"], "title": h.get("title", ""), "hook": (st or {}).get("hook", ""),
                 "url": f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{c['sha']}/final.mp4",
                 "fb": v.get("fb"), "ig": v.get("ig")}
@@ -72,7 +72,7 @@ def _clean(t):
 
 
 def _caption(item):
-    return f"{_clean(item['title'])}\n\n{item.get('hook', '')}\n\nWhat would YOU do? Comment your choice 👇 New story every day.\n\n{TAGS}"
+    return f"{_clean(item['title'])}\n\n{item.get('hook', '')}\n\nComment your number 👇 New survival choices every day.\n\n{TAGS}"
 
 
 def _find(d, *keys):
