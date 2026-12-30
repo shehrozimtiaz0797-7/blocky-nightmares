@@ -1,7 +1,6 @@
 name: Daily - Blocky stories for tomorrow (town style from 27 Dec; write if missing, render, schedule)
 on:
-  schedule:
-    - cron: "30 14 * * *"   # 22:30 Malaysia, renders tomorrow's 4 videos
+  # 31 Dec 2026: schedule removed. Owner: only the new style (blocky-fake.yml). Town stories are over.
   workflow_dispatch:
     inputs:
       date:
