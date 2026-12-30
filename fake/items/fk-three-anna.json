@@ -1,0 +1,87 @@
+{
+ "id": "fk-three-anna",
+ "n": 12,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.75,
+   0.2,
+   0.35
+  ],
+  "pants": [
+   0.3,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.75,
+   0.5,
+   0.15
+  ],
+  "size": 0.8,
+  "extra": [
+   "tails",
+   "dress"
+  ]
+ },
+ "names": [
+  "ANИA",
+  "ANNA",
+  "ANNA"
+ ],
+ "acts": [
+  "smile",
+  "cry",
+  "wave"
+ ],
+ "fake": 1,
+ "clue": "name",
+ "reveal": "dark",
+ "title": "3 Girls Called Anna. One Of Them Copied The Name 😨 #shorts",
+ "hook": "Three girls say that their name is Anna. One of them only copied the name.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "winter horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three girls say that their name is Anna. One of them only copied it."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is crying."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Read their names very carefully."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 GIRLS",
+  "CALLED ANNA"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "COPIED THE NAME"
+ ],
+ "look": [
+  "READ THEIR",
+  "NAMES"
+ ],
+ "answer": "WRONG LETTER",
+ "she": true
+}
