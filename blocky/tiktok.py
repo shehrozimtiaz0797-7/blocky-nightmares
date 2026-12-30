@@ -97,7 +97,7 @@ def main():
     if not tt:
         sys.exit("No Blocky TikTok channel in Buffer")
     title = re.sub(r"\s*#shorts\s*$", "", st.TITLE, flags=re.I).strip()
-    text = f"{title}\n\n{TAGS}"
+    text = f"{title}\n\n{TAGS if st.DATA.get('style') != 'wys_choice' else '#wouldyousurvive #survival #survivaltips #safetytips #quiz #whatwouldyoudo #fyp #foryou'}"
     base = "text: %s, channelId: %s, schedulingType: automatic, assets: [ { video: { url: %s } } ]" % (q(text), q(tt["id"]), q(url))
     tries = [f"mode: customScheduled, dueAt: {q(due)}", "mode: addToQueue"]
     for extra in tries:
