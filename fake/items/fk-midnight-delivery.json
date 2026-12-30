@@ -1,0 +1,85 @@
+{
+ "id": "fk-midnight-delivery",
+ "n": 7,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.62,
+   0.3,
+   0.05
+  ],
+  "pants": [
+   0.14,
+   0.1,
+   0.07
+  ],
+  "hair": [
+   0.05,
+   0.03,
+   0.02
+  ],
+  "cap": [
+   0.5,
+   0.22,
+   0.03
+  ],
+  "extra": [
+   "cap",
+   "box"
+  ]
+ },
+ "acts": [
+  "smile",
+  "nod",
+  "stare"
+ ],
+ "fake": 3,
+ "clue": "feet",
+ "reveal": "tall",
+ "title": "3 Delivery Men Came At Midnight. Check Their Feet 😨 #shorts",
+ "hook": "Three delivery men ring your bell at midnight. Something is wrong with the feet of one of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "midnight horror",
+  "delivery horror"
+ ],
+ "shots": [
+  {
+   "text": "Three delivery men came at midnight. One of them does not bring a package."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is nodding."
+  },
+  {
+   "text": "Number three is staring."
+  },
+  {
+   "text": "Look at their feet. One of them wears them backwards."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 DELIVERY MEN",
+  "AT MIDNIGHT"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "FEET BACKWARDS"
+}
