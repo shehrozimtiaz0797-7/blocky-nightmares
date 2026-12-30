@@ -1,0 +1,75 @@
+{
+ "id": "fk-dad-brothers",
+ "n": 1,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.28,
+   0.62
+  ],
+  "pants": [
+   0.09,
+   0.09,
+   0.12
+  ],
+  "extra": [
+   "tie",
+   "moustache"
+  ]
+ },
+ "acts": [
+  "smile",
+  "wave",
+  "cry"
+ ],
+ "fake": 2,
+ "clue": "shadow",
+ "reveal": "lunge",
+ "title": "Dad And His 2 Brothers Came Home. One Is NOT Human 😨 #shorts",
+ "hook": "Dad and his two brothers came home tonight. One of them is not human. Can you find him in time?",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "horror game",
+  "who is not human"
+ ],
+ "shots": [
+  {
+   "text": "Dad and his brothers came home tonight. One of them is not human."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is crying."
+  },
+  {
+   "text": "Look at the floor. One of them has no shadow."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "DAD AND HIS",
+  "2 BROTHERS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE FLOOR"
+ ],
+ "answer": "NO SHADOW"
+}
