@@ -1,0 +1,122 @@
+{
+ "id": "wys-2026-12-31-2",
+ "style": "wys_phone",
+ "title": "The Kid Hiding in My Closet Says My Teacher Isn't Real 😨 (Part 2) #shorts",
+ "hook": "Something in your closet texted you a photo of your bed. You texted back, and it says your new teacher was never real.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "contacts": {
+  "teach": {
+   "name": "Ms. Harlow",
+   "voice": "woman",
+   "color": "purple",
+   "status": "new teacher"
+  },
+  "kid": {
+   "name": "New Classmate",
+   "voice": "girl",
+   "color": "grey"
+  }
+ },
+ "choice": {
+  "a": "Hide with the new kid",
+  "b": "Lock your door"
+ },
+ "keywords": [
+  "new teacher",
+  "closet",
+  "new kid",
+  "class photo",
+  "fake teacher"
+ ],
+ "shots": [
+  {
+   "place": "closet",
+   "figure": "near",
+   "fx": [
+    "heartbeat"
+   ],
+   "text": "Something in your closet sent you a photo of your bed. And you texted it back.",
+   "id": "s1"
+  },
+  {
+   "view": "chat",
+   "who": "me",
+   "chat": "kid",
+   "text": "What do you want?",
+   "id": "s2"
+  },
+  {
+   "view": "chat",
+   "who": "kid",
+   "text": "Shh. I'm hiding in here. From your teacher.",
+   "id": "s3"
+  },
+  {
+   "place": "bedroom",
+   "clock": "23:47",
+   "buzz": 1.6,
+   "text": "Then your phone buzzes again. Your new teacher.",
+   "id": "s4"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "text": "Is it still in there? I'm outside. Let me help.",
+   "id": "s5"
+  },
+  {
+   "place": "window",
+   "figure": "near",
+   "text": "Outside your window, someone stands in the yard. Staring up at you.",
+   "id": "s6"
+  },
+  {
+   "view": "chat",
+   "who": "kid",
+   "text": "She's not a teacher. Check the class photo.",
+   "id": "s7"
+  },
+  {
+   "view": "chat",
+   "chat": "kid",
+   "photo": {
+    "place": "school",
+    "light": "on"
+   },
+   "text": "It sends this year's class photo. No Ms. Harlow. Nobody at school knows her.",
+   "id": "s8"
+  },
+  {
+   "view": "chat",
+   "who": "teach",
+   "strong": true,
+   "text": "Class starts now. Come downstairs.",
+   "id": "s9"
+  },
+  {
+   "place": "stairs",
+   "figure": "far",
+   "fx": [
+    "creak@0.2",
+    "steps@0.5"
+   ],
+   "text": "Downstairs, the front door clicks open. Slow steps start up the stairs.",
+   "id": "s10"
+  },
+  {
+   "view": "chat",
+   "who": "kid",
+   "text": "Quick. Hide in here with me. She can't open it.",
+   "id": "s11"
+  },
+  {
+   "place": "door",
+   "state": "feet",
+   "fx": [
+    "sting@0.2"
+   ],
+   "text": "The steps stop. What would you do? A, hide with the new kid? Or B, lock your door?",
+   "id": "s12"
+  }
+ ]
+}
