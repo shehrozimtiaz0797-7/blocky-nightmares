@@ -1,7 +1,7 @@
 {
  "id": "fk-snow-friends",
  "n": 10,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "snow",
  "cast": {
