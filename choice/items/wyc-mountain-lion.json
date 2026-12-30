@@ -1,0 +1,192 @@
+{
+ "id": "wyc-mountain-lion",
+ "n": 7,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "forest",
+ "title": "A Mountain Lion Is Watching You. Run Or Stay? 🐾 #shorts",
+ "hook": "Two eyes shine on the trail in front of you. It is a mountain lion. What do you do?",
+ "keywords": [
+  "mountain lion",
+  "cougar encounter",
+  "wildlife safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Two eyes on the trail. It is a mountain lion."
+  },
+  {
+   "text": "One. Face it and look big."
+  },
+  {
+   "text": "Two. Turn around and run."
+  },
+  {
+   "text": "Three. Climb the tree."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Run? Now you look like prey. And it is much faster."
+  },
+  {
+   "text": "The tree? It climbs better than you do."
+  },
+  {
+   "text": "Face it. Stand tall. Raise your arms. Be loud. And back away slowly."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "TWO EYES ON",
+  "THE TRAIL"
+ ],
+ "choices": [
+  [
+   "eyes",
+   "LOOK BIG"
+  ],
+  [
+   "path",
+   "RUN"
+  ],
+  [
+   "tree",
+   "CLIMB"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "RUN?",
+   [
+    "NOW YOU LOOK",
+    "LIKE PREY"
+   ]
+  ],
+  [
+   3,
+   "THE TREE?",
+   [
+    "IT CLIMBS",
+    "BETTER"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. FACE IT",
+  "2. ARMS UP, BE LOUD",
+  "3. BACK AWAY SLOWLY"
+ ],
+ "cues": [
+  0,
+  4,
+  9
+ ],
+ "note": "never run, never crouch down",
+ "focus": "eyes",
+ "sky": "night",
+ "zoom": 1.5,
+ "source": "https://www.nps.gov/articles/mountain-lion-safety.htm",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     8.9,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.4,
+     0.9
+    ],
+    [
+     5.95,
+     0.9
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.12
+    ],
+    [
+     5.5,
+     0.15
+    ],
+    [
+     5.95,
+     0.5
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "wfocus": {
+  "0": [
+   "eyes",
+   2.4
+  ],
+  "1": [
+   "tree",
+   1.35
+  ]
+ },
+ "rfocus": [
+  "eyes",
+  1.7
+ ],
+ "snd": {
+  "bed": "forest",
+  "hits": [
+   [
+    0.1,
+    "growl"
+   ],
+   [
+    3.4,
+    "growl"
+   ],
+   [
+    5.45,
+    "growl"
+   ],
+   [
+    6.5,
+    "growl"
+   ]
+  ]
+ }
+}
