@@ -1,7 +1,7 @@
 {
  "id": "fk-three-cousins",
  "n": 6,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "porch",
  "cast": {
