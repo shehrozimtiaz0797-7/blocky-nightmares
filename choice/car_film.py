@@ -2,7 +2,7 @@
 import json,math,os,subprocess,sys
 import numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont
-W,H,FPS=1080,1920,30;V='sv/';PB='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf';PM=PB.replace('Bold','Medium')
+W,H,FPS=1080,1920,30;V='sv/';PB=next(p for p in('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf',os.path.expanduser('~/.fonts/Poppins-Bold.ttf')) if os.path.exists(p));PM=PB.replace('Bold','Medium')
 w0=json.load(open(V+'words.json'));SP=1.2
 for x in w0:
     for q in x['words']:q[1]/=SP;q[2]/=SP
@@ -52,7 +52,7 @@ def lerp(t,P):
 def level(t):return lerp(t,[(0,1080),(S[1],1040),(S[4],1000),(S[5]-.1,985),(S[5]+1.0,840),(S[6]-.05,800),(S[7]-.45,560),(S[7]-.05,1030),(S[7]+end[7],985),(TEND,970)])
 def inside(t):return lerp(t,[(0,2100),(S[1],1990),(S[4],1900),(S[5],1860),(S[6],1690),(S[7]-.45,1390),(S[7]-.05,1930),(TEND,1880)])
 def glow(m,c,s=10):return cv2.GaussianBlur(cv2.dilate(m,np.ones((9,9))),(0,0),s)[...,None]*np.array(c,np.float32)
-GL={k:(glow(m,c),np.clip(cv2.dilate(m,np.ones((7,7)))-m,0,1)[...,None]*np.array(c,np.float32)) for k,m,c in(('d',MD,(1,.25,.18)),('w',MW,(.25,1,.45)),('p',MP,(1,.80,.20)),('D',MD,(1,1,1)),('W',MW,(1,1,1)),('P',MP,(1,1,1)))}
+GL={k:(glow(m,c),np.clip(cv2.dilate(m,np.ones((7,7)))-m,0,1)[...,None]*np.array(c,np.float32)) for k,m,c in(('d',MD,(1,.25,.18)),('w',MW,(.25,1,.45)),('p',MP,(1,.25,.18)),('D',MD,(1,.86,.30)),('W',MW,(1,.86,.30)),('P',MP,(1,.86,.30)))}
 topy=np.where(SIDE.any(0),SIDE.argmax(0),0)
 def scene(t):
     lv=level(t);wob=lv+9*np.sin(xx*.011+t*2.6)+5*np.sin(xx*.027-t*3.4)+18*math.sin(t*1.3)*(xx/W-.5);out=above(t);un=below(t,lv);m=np.clip((yy-wob)/3,0,1)[...,None];out=out*(1-m)+un*m
@@ -77,7 +77,8 @@ FT={}
 def f(p,s):
     if (p,s) not in FT:FT[p,s]=ImageFont.truetype(p,s)
     return FT[p,s]
-CARD=[('1','DOOR',(255,84,64),CD),('2','WINDOW',(70,230,120),CWI),('3','CALL 911',(255,200,60),CP)];SHOWN=[S[1],S[2],S[3]]
+NEU=(255,226,80)
+CARD=[('1','DOOR',NEU,CD),('2','WINDOW',NEU,CWI),('3','CALL 911',NEU,CP)];SHOWN=[S[1],S[2],S[3]]
 def phone(t):
     p=np.zeros((400,220,3),np.uint8);im=Image.fromarray(p);d=ImageDraw.Draw(im);d.rectangle((0,0,220,400),fill=(16,20,30));
     if t<S[6]-.2 or t>S[7]-.3:d.text((110,80),'11:47',font=f(PB,58),fill=(235,240,250),anchor='mm');d.rounded_rectangle((30,300,190,360),30,fill=(210,50,45));d.text((110,331),'SOS',font=f(PB,34),fill=(255,255,255),anchor='mm')
@@ -101,7 +102,7 @@ def frame(t):
         if i==0 and S[5]-.1<=t<S[6]-.1:on=1
         if i==2 and S[6]-.1<=t<S[7]-.4:on=1
         if i==1 and t>=S[7]:on=1-sm((t-S[7]-end[7]+1.6)/.4)
-        if on>0:im+=GL[k][0]*on*pu*.75+GL[k][1]*on
+        if on>0:g=GL[k.upper() if t<S[5]-.1 else k];im+=g[0]*on*pu*.75+g[1]*on
     ps=phone(t);PM_=cv2.getPerspectiveTransform(np.float32([(0,0),(220,0),(220,400),(0,400)]),QUAD);pw=cv2.warpPerspective(ps,PM_,(W,H));pm=cv2.warpPerspective(np.ones((400,220),np.float32),PM_,(W,H))[...,None]*MP[...,None];im=im*(1-pm)+pw*pm*1.05
     if S[5]+.1<t<S[6]-.1:      # the water pushes on the door from outside
         u=t-S[5]
@@ -179,7 +180,7 @@ if __name__=='__main__':
     if sys.argv[1]=='st':
         ts=[float(x) for x in sys.argv[2:]] or [.5,S[2]+.6,S[4]-.2,S[5]-1.2,S[5]+.7,S[5]+1.8,S[6]+.8,S[6]+2.1,S[7]+.8,S[7]+2.0,S[7]+end[7]-.8,TEND-.6];o=Image.new('RGB',(320*len(ts),569))
         for i,t in enumerate(ts):o.paste(Image.fromarray(frame(t)).resize((320,569),Image.LANCZOS),(i*320,0))
-        o.save('st.jpg',quality=90)
+        o.save('sheet.jpg',quality=90)
     elif sys.argv[1]=='part':
         a,b_=int(sys.argv[2]),int(sys.argv[3]);p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p',f'p{a:05d}.mp4'],stdin=subprocess.PIPE)
         for i in range(a,min(b_,int(TEND*30))):p.stdin.write(frame(i/30).tobytes())

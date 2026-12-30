@@ -1,0 +1,43 @@
+name: Would You Survive - places for the choice Shorts
+# Renders the 3D places of choice/sets.py (and the car) once and keeps them on branch choice-plates. Run again only when a place is added or changed.
+on:
+  workflow_dispatch:
+    inputs:
+      sets: {description: "JSON list, e.g. [\"kitchen\",\"field\"]", required: true}
+permissions: {contents: write}
+concurrency: {group: wys-plates}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, max-parallel: 3, matrix: {s: "${{ fromJSON(inputs.sets) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - env: {S: "${{ matrix.s }}"}
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq || true; timeout 200 sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null && break; sleep 5; done
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          mkdir png; q() { grep -vE "^Fra:|^Saved|^ Time|^$|Deprecat|use_nodes" | tail -4; }
+          if [ "$S" = car ]; then
+            for m in night red teal mask; do python choice/car.py $m 56 1080 $PWD/png/car_$m.png 2>&1 | q; done; NOBELT=1 python choice/car.py night 56 1080 $PWD/png/car_nobelt.png 2>&1 | q
+          else
+            M="base alt mask"; grep -q "^# done: .*\b$S\b" choice/sets.py && M="$M done"
+            for m in $M; do python choice/sets.py $S $m 56 1080 $PWD/png/${S}_$m.png 2>&1 | q; done
+          fi; ls -la png
+      - uses: actions/upload-artifact@v4
+        with: {name: "p-${{ matrix.s }}", path: png, retention-days: 5}
+  keep:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: new, merge-multiple: true}
+      - run: |
+          mkdir all; git fetch -q --depth 1 origin choice-plates && git archive FETCH_HEAD | tar -x -C all || echo "first time"
+          cp new/*.png all/; ls all; cd all; git init -q -b choice-plates; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "places"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" choice-plates

@@ -1,0 +1,57 @@
+name: Would You Survive - choice Shorts
+# Owner 31 Dec 2026: "bs yehi style lagao ab sy wys par isi time par old na chaly ab". The only style of this channel now.
+# Runs on the clock, needs nobody: takes the next checked items (choice/items, "ok": true), fills the free slots of phone/slots.json for the next 38 hours,
+# renders, uploads (scheduled) to YouTube and TikTok. dry = only render to branch v/<id> (to look at a new item).
+on:
+  schedule: [{cron: "41 21 * * *"}, {cron: "11 6 * * *"}]
+  workflow_dispatch:
+    inputs:
+      most: {description: "how many at most", default: "4"}
+      item: {description: "only these ids (comma list); needed with dry", default: ""}
+      dry: {description: "true = render only, upload nothing", default: "true"}
+permissions: {contents: write}
+concurrency: {group: "wys-choice-${{ inputs.dry == 'true' && github.run_id || 'live' }}"}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: {todo: "${{ steps.p.outputs.todo }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: p
+        env: {MOST: "${{ inputs.most }}", ITEM: "${{ inputs.item }}", DRY: "${{ inputs.dry }}"}
+        run: X=$(python3 choice/tools.py plan "${MOST:-4}" "$ITEM" "$DRY"); echo "$X"; echo "todo=$X" >> $GITHUB_OUTPUT
+  make:
+    needs: plan
+    if: needs.plan.outputs.todo != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, max-parallel: 2, matrix: {x: "${{ fromJSON(needs.plan.outputs.todo) }}"}}
+    env: {ID: "${{ matrix.x.item }}", AT: "${{ matrix.x.at }}", STORY: "choice/items/${{ matrix.x.item }}.json", CHANNEL: wys}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq || true; timeout 300 sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null && break; sleep 8; done
+          pip install -q --break-system-packages edge-tts numpy opencv-python-headless pillow
+          mkdir -p ~/.fonts pl; for f in Bold Medium; do curl -fsSL --retry 6 --retry-all-errors -o ~/.fonts/Poppins-$f.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$f.ttf; done
+          git fetch -q --depth 1 origin choice-plates && git archive FETCH_HEAD | tar -x -C pl
+          bash choice/make.sh "$ID"
+      - name: Keep on branch v/<id>
+        run: |
+          mkdir pub && cp out/final.mp4 out/sheet.jpg pub/ && cd pub && git init -q -b "v/$ID" && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "choice $ID"
+          for i in 1 2 3 4; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "v/$ID" && break; sleep 10; done; echo "OUT_SHA=$(git rev-parse HEAD)" >> $GITHUB_ENV
+      - name: Upload to YouTube
+        if: matrix.x.at != ''
+        env:
+          WYS_YT_REFRESH_TOKEN: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          WYS_YT_CLIENT_ID: ${{ secrets.WYS_YT_CLIENT_ID }}
+          WYS_YT_CLIENT_SECRET: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --rebase origin main || true; python3 blocky/upload.py out "$AT" && python3 choice/tools.py save "$ID"
+      - name: Schedule on TikTok
+        if: matrix.x.at != ''
+        continue-on-error: true
+        env: {BUFFER_API_KEY: "${{ secrets.WYS_BUFFER_API_KEY }}"}
+        run: python3 blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/$OUT_SHA/final.mp4" "$AT"
