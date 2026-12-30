@@ -1,0 +1,319 @@
+{
+ "id": "wyc-thin-ice",
+ "n": 4,
+ "ok": false,
+ "set": "ice",
+ "title": "The Ice Just Broke Under You. Which Way Out? 🧊 #shorts",
+ "hook": "You fell through the ice. You have about ten minutes before your arms stop working. Which way do you go?",
+ "keywords": [
+  "fell through ice",
+  "thin ice",
+  "cold water",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The ice just broke. You are in the water."
+  },
+  {
+   "text": "One. Climb out straight ahead."
+  },
+  {
+   "text": "Two. Go back to your footprints."
+  },
+  {
+   "text": "Three. Shout and wait for help."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Straight ahead? You never tested that ice. It breaks again."
+  },
+  {
+   "text": "Only waiting? In about ten minutes your arms stop working."
+  },
+  {
+   "text": "Go back the way you came. That ice held you. Kick your legs. Then roll away. Do not stand up."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "THE ICE JUST",
+  "BROKE"
+ ],
+ "choices": [
+  [
+   "front",
+   "AHEAD"
+  ],
+  [
+   "trail",
+   "GO BACK"
+  ],
+  [
+   "cabin",
+   "WAIT"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "AHEAD?",
+   [
+    "THIN ICE",
+    "BREAKS AGAIN"
+   ]
+  ],
+  [
+   3,
+   "JUST WAIT?",
+   [
+    "YOUR ARMS",
+    "STOP WORKING"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. BACK TO YOUR PATH",
+  "2. KICK YOUR LEGS",
+  "3. ROLL AWAY"
+ ],
+ "cues": [
+  0,
+  9,
+  12
+ ],
+ "note": "do not stand up near the hole",
+ "clock": [
+  600,
+  560,
+  530,
+  20,
+  590,
+  540
+ ],
+ "focus": "front",
+ "sky": "dusk",
+ "source": "https://dnr.state.mn.us/safety/ice/survival.html",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.1
+    ],
+    [
+     5,
+     0.3
+    ],
+    [
+     5.5,
+     0.6
+    ],
+    [
+     6,
+     0.6
+    ],
+    [
+     6.9,
+     1
+    ],
+    [
+     7,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "snow",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "frost",
+   "p": [
+    [
+     0,
+     0.15
+    ],
+    [
+     4,
+     0.35
+    ],
+    [
+     6,
+     0.55
+    ],
+    [
+     6.9,
+     1.1
+    ],
+    [
+     7,
+     0.2
+    ],
+    [
+     8.9,
+     0.1
+    ]
+   ]
+  },
+  {
+   "k": "breath",
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     8.9,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "crack",
+   "on": "front",
+   "p": [
+    [
+     5.45,
+     0
+    ],
+    [
+     5.6,
+     1
+    ],
+    [
+     5.98,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "water",
+   "p": [
+    [
+     0,
+     1420
+    ],
+    [
+     0.12,
+     2050
+    ],
+    [
+     5.5,
+     2050
+    ],
+    [
+     5.62,
+     900
+    ],
+    [
+     5.85,
+     1500
+    ],
+    [
+     6,
+     1900
+    ],
+    [
+     6.9,
+     1500
+    ],
+    [
+     7,
+     2050
+    ],
+    [
+     8.9,
+     2300
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     5.45,
+     0
+    ],
+    [
+     5.52,
+     1
+    ],
+    [
+     5.9,
+     0.2
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     6.2,
+     0
+    ],
+    [
+     6.9,
+     0.55
+    ],
+    [
+     6.98,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "wind",
+  "hits": [
+   [
+    0.0,
+    "crack"
+   ],
+   [
+    5.47,
+    "crack"
+   ],
+   [
+    5.55,
+    "plunge"
+   ]
+  ]
+ },
+ "style": "wys_choice"
+}
