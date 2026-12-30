@@ -1,0 +1,85 @@
+{
+ "id": "fk-three-max",
+ "n": 2,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.62,
+   0.14,
+   0.08
+  ],
+  "pants": [
+   0.1,
+   0.13,
+   0.25
+  ],
+  "hair": [
+   0.28,
+   0.13,
+   0.04
+  ],
+  "size": 0.8,
+  "extra": [
+   "backpack"
+  ]
+ },
+ "names": [
+  "MAX",
+  "MAX",
+  "MXA"
+ ],
+ "acts": [
+  "wave",
+  "smile",
+  "nod"
+ ],
+ "fake": 3,
+ "clue": "name",
+ "reveal": "dark",
+ "title": "3 Boys Say They Are Max. One Of Them Is LYING 😨 #shorts",
+ "hook": "Three boys at school say that their name is Max. One of them is lying. Can you find him?",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three boys at my school are called Max. One of them is lying."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Read their name tags. One of them made a mistake."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 BOYS",
+  "CALLED MAX"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "IS LYING"
+ ],
+ "look": [
+  "READ THE",
+  "NAME TAGS"
+ ],
+ "answer": "M - X - A"
+}
