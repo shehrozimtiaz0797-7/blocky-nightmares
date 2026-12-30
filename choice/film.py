@@ -69,7 +69,7 @@ def sky(t):
         o=((np.array([.030,.040,.060])+c*np.array([.085,.100,.125]))*(1-.3*g)+g**4*np.array([.10,.13,.13])).astype(np.float32)*(1+3.2*flash(t))+flash(t)*.10*c
         p=val('tornado',t)
         if p>0:
-            hz=1010;o=o+(np.exp(-((yy-hz)/330)**2)*(.75+.25*noise(n3,xx*.12+t*6,yy*.3)))[...,None]*np.array([.21,.23,.17]);v=np.clip(yy/hz,0,1);cx=W*.43+90*np.sin(v*3.2+t*.7)*(1-v*.4)+60*np.sin(t*.5);wd=(26+330*(1-v)**1.9)*(.55+.75*p);q=(xx-cx)/wd;ed=noise(n2,q*60+t*260,yy*.35-t*40)*.12;al=np.clip((1.02-np.abs(q)+ed)*5,0,1)*(yy<hz+8);tw=noise(n1,np.arcsin(np.clip(q,-1,1))*110+t*300,yy*.30+q*30-t*60);lm=(.55+.35*q)*(.75+.20*tw)
+            hz=1010;o=o*1.25+((np.exp(-((yy-hz)/420)**2)+.28)*(.78+.22*noise(n3,xx*.12+t*6,yy*.3)))[...,None]*np.array([.30,.33,.25]);v=np.clip(yy/hz,0,1);cx=W*.43+90*np.sin(v*3.2+t*.7)*(1-v*.4)+60*np.sin(t*.5);wd=(26+330*(1-v)**1.9)*(.55+.75*p);q=(xx-cx)/wd;ed=noise(n2,q*60+t*260,yy*.35-t*40)*.12;al=np.clip((1.02-np.abs(q)+ed)*5,0,1)*(yy<hz+8);tw=noise(n1,np.arcsin(np.clip(q,-1,1))*110+t*300,yy*.30+q*30-t*60);lm=(.55+.35*q)*(.75+.20*tw)
             o=o*(1-al[...,None]*.96)+(lm[...,None]*np.array([.040,.044,.050]))*al[...,None]*(1+2.4*flash(t));ds=np.exp(-((xx-cx)/(wd*3.4+60))**2-((yy-hz+20)/(70+50*p))**2)*np.clip(.65+.4*noise(n2,xx*.4-t*200,yy*.4),0,1);o=o*(1-ds[...,None]*.85)+ds[...,None]*np.array([.135,.115,.095])*.85
             for i in range(26):e=(i*2.4+t*(3.2+i%5*.4));r_=wd[hz-120-(i%9)*70,0]*(1.3+.5*(i%4));X,Y=cx[hz-120-(i%9)*70,0]+r_*math.cos(e),hz-60-(i%9)*70+26*math.sin(e);cv2.rectangle(o,(int(X),int(Y)),(int(X+5+i%7),int(Y+4+i%4)),(.03,.03,.035),-1)
         return o.astype(np.float32)
