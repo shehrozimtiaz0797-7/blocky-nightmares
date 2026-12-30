@@ -1,0 +1,995 @@
+Blocky items, to be split in single files (fake/items/<id>.json)
+=== fk-bus-children.json
+{
+ "id": "fk-bus-children",
+ "n": 5,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.85,
+   0.55,
+   0.06
+  ],
+  "pants": [
+   0.08,
+   0.14,
+   0.28
+  ],
+  "hair": [
+   0.05,
+   0.03,
+   0.02
+  ],
+  "size": 0.76,
+  "extra": [
+   "backpack"
+  ]
+ },
+ "acts": [
+  "wave",
+  "stare",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "float",
+ "reveal": "dark",
+ "title": "3 Children Wait For The Bus At 3 AM. One Is NOT A Child 😨 #shorts",
+ "hook": "Three children wait at the bus stop at three in the morning. One of them does not touch the ground.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "3 am horror",
+  "bus stop"
+ ],
+ "shots": [
+  {
+   "text": "Three children are waiting for the bus at three in the morning. One of them is not a child."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is staring."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "Look at their feet. One of them does not touch the ground."
+  },
+  {
+   "text": "Did you find it?"
+  },
+  {
+   "text": "It's number one. And now, it knows that you know."
+  }
+ ],
+ "head": [
+  "3 AM AT THE",
+  "BUS STOP"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT A CHILD"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "IT IS FLOATING"
+}
+=== fk-dad-brothers.json
+{
+ "id": "fk-dad-brothers",
+ "n": 1,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.28,
+   0.62
+  ],
+  "pants": [
+   0.09,
+   0.09,
+   0.12
+  ],
+  "extra": [
+   "tie",
+   "moustache"
+  ]
+ },
+ "acts": [
+  "smile",
+  "wave",
+  "cry"
+ ],
+ "fake": 2,
+ "clue": "shadow",
+ "reveal": "lunge",
+ "title": "Dad And His 2 Brothers Came Home. One Is NOT Human 😨 #shorts",
+ "hook": "Dad and his two brothers came home tonight. One of them is not human. Can you find him in time?",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "horror game",
+  "who is not human"
+ ],
+ "shots": [
+  {
+   "text": "Dad and his brothers came home tonight. One of them is not human."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is crying."
+  },
+  {
+   "text": "Look at the floor. One of them has no shadow."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "DAD AND HIS",
+  "2 BROTHERS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE FLOOR"
+ ],
+ "answer": "NO SHADOW"
+}
+=== fk-dance-team.json
+{
+ "id": "fk-dance-team",
+ "n": 9,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.45,
+   0.1,
+   0.5
+  ],
+  "pants": [
+   0.06,
+   0.06,
+   0.08
+  ],
+  "hair": [
+   0.55,
+   0.34,
+   0.08
+  ],
+  "size": 0.84,
+  "extra": [
+   "tails"
+  ]
+ },
+ "acts": [
+  "dance",
+  "dance",
+  "dance"
+ ],
+ "fake": 3,
+ "clue": "late",
+ "reveal": "dark",
+ "title": "The School Dance Team At Night. One Was NEVER On The Team 😨 #shorts",
+ "hook": "The dance team practices at night. One of them does not know the steps.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "dance horror"
+ ],
+ "shots": [
+  {
+   "text": "The dance team is still at school at midnight. One of them was never on the team."
+  },
+  {
+   "text": "Number one is dancing."
+  },
+  {
+   "text": "Number two is dancing."
+  },
+  {
+   "text": "Number three is dancing."
+  },
+  {
+   "text": "Watch their moves. One of them is always too late."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number three. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "THE DANCE TEAM",
+  "AT MIDNIGHT"
+ ],
+ "head2": [
+  "ONE WAS NEVER",
+  "ON THE TEAM"
+ ],
+ "look": [
+  "WATCH",
+  "THEIR MOVES"
+ ],
+ "answer": "ALWAYS TOO LATE",
+ "she": true
+}
+=== fk-grandma-sisters.json
+{
+ "id": "fk-grandma-sisters",
+ "n": 3,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.4,
+   0.16,
+   0.42
+  ],
+  "pants": [
+   0.16,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.62,
+   0.62,
+   0.64
+  ],
+  "size": 0.94,
+  "extra": [
+   "bun",
+   "glasses",
+   "dress",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "laugh",
+  "wave",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "breath",
+ "reveal": "lunge",
+ "title": "Grandma And Her Sisters Are Outside. One Is NOT Alive 😨 #shorts",
+ "hook": "Grandma and her sisters stand outside in the cold. One of them is not breathing.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "grandma horror",
+  "winter horror"
+ ],
+ "shots": [
+  {
+   "text": "Grandma and her sisters are standing in the snow. One of them is not alive."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "It is freezing cold. Look at their breath."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "GRANDMA AND",
+  "HER SISTERS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT ALIVE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR BREATH"
+ ],
+ "answer": "NO BREATH",
+ "she": true
+}
+=== fk-midnight-delivery.json
+{
+ "id": "fk-midnight-delivery",
+ "n": 7,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.62,
+   0.3,
+   0.05
+  ],
+  "pants": [
+   0.14,
+   0.1,
+   0.07
+  ],
+  "hair": [
+   0.05,
+   0.03,
+   0.02
+  ],
+  "cap": [
+   0.5,
+   0.22,
+   0.03
+  ],
+  "extra": [
+   "cap",
+   "box"
+  ]
+ },
+ "acts": [
+  "smile",
+  "nod",
+  "stare"
+ ],
+ "fake": 3,
+ "clue": "feet",
+ "reveal": "tall",
+ "title": "3 Delivery Men Came At Midnight. Check Their Feet 😨 #shorts",
+ "hook": "Three delivery men ring your bell at midnight. Something is wrong with the feet of one of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "midnight horror",
+  "delivery horror"
+ ],
+ "shots": [
+  {
+   "text": "Three delivery men came at midnight. One of them does not bring a package."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is nodding."
+  },
+  {
+   "text": "Number three is staring."
+  },
+  {
+   "text": "Look at their feet. One of them wears them backwards."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 DELIVERY MEN",
+  "AT MIDNIGHT"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "FEET BACKWARDS"
+}
+=== fk-mom-sisters.json
+{
+ "id": "fk-mom-sisters",
+ "n": 8,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.7,
+   0.1,
+   0.22
+  ],
+  "pants": [
+   0.12,
+   0.12,
+   0.16
+  ],
+  "hair": [
+   0.16,
+   0.07,
+   0.03
+  ],
+  "size": 0.95,
+  "extra": [
+   "long",
+   "dress"
+  ]
+ },
+ "acts": [
+  "smile",
+  "smile",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "eyes",
+ "reveal": "lunge",
+ "title": "Mom And Her Sisters Smile At You. One NEVER Blinks 😨 #shorts",
+ "hook": "Mom and her sisters stand outside and smile. Look into their eyes for five seconds.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "mom horror",
+  "she never blinks"
+ ],
+ "shots": [
+  {
+   "text": "Mom and her sisters are waiting outside. One of them is not her sister."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is smiling too."
+  },
+  {
+   "text": "Look into their eyes. One of them never blinks."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "MOM AND",
+  "HER SISTERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "HER SISTER"
+ ],
+ "look": [
+  "LOOK INTO",
+  "THEIR EYES"
+ ],
+ "answer": "SHE NEVER BLINKS",
+ "she": true
+}
+=== fk-new-teachers.json
+{
+ "id": "fk-new-teachers",
+ "n": 4,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.32,
+   0.2
+  ],
+  "pants": [
+   0.12,
+   0.1,
+   0.09
+  ],
+  "hair": [
+   0.06,
+   0.04,
+   0.03
+  ],
+  "extra": [
+   "tie",
+   "glasses"
+  ]
+ },
+ "acts": [
+  "nod",
+  "point",
+  "stare"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "tall",
+ "title": "3 New Teachers In The Hallway. One Is NOT A Teacher 😨 #shorts",
+ "hook": "Three new teachers wait in the empty hallway. The floor shows you who does not belong there.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "teacher horror"
+ ],
+ "shots": [
+  {
+   "text": "Three new teachers are waiting in the hallway. One of them is not a teacher."
+  },
+  {
+   "text": "Number one is nodding."
+  },
+  {
+   "text": "Number two is pointing at you."
+  },
+  {
+   "text": "Number three is just staring."
+  },
+  {
+   "text": "The floor is like a mirror. One of them is missing in it."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 NEW",
+  "TEACHERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "A TEACHER"
+ ],
+ "look": [
+  "LOOK AT THE",
+  "SHINY FLOOR"
+ ],
+ "answer": "NO REFLECTION"
+}
+=== fk-rain-uncles.json
+{
+ "id": "fk-rain-uncles",
+ "n": 11,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.7,
+   0.62,
+   0.1
+  ],
+  "pants": [
+   0.1,
+   0.12,
+   0.1
+  ],
+  "hair": [
+   0.12,
+   0.08,
+   0.05
+  ],
+  "extra": [
+   "moustache",
+   "cap"
+  ],
+  "cap": [
+   0.7,
+   0.62,
+   0.1
+  ]
+ },
+ "acts": [
+  "point",
+  "laugh",
+  "nod"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "tall",
+ "title": "3 Uncles Stand On The Wet Road. One Is NOT There 😨 #shorts",
+ "hook": "Three uncles stand on the wet road at night. The road shows you only two of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "rain horror",
+  "no reflection"
+ ],
+ "shots": [
+  {
+   "text": "My three uncles are standing in the rain. One of them is not really there."
+  },
+  {
+   "text": "Number one is pointing at you."
+  },
+  {
+   "text": "Number two is laughing."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Look at the wet road. One of them has no reflection."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3 UNCLES",
+  "IN THE RAIN"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "REALLY THERE"
+ ],
+ "look": [
+  "LOOK AT THE",
+  "WET ROAD"
+ ],
+ "answer": "NO REFLECTION"
+}
+=== fk-snow-friends.json
+{
+ "id": "fk-snow-friends",
+ "n": 10,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.24,
+   0.55
+  ],
+  "pants": [
+   0.12,
+   0.12,
+   0.14
+  ],
+  "hair": [
+   0.3,
+   0.15,
+   0.05
+  ],
+  "size": 0.82,
+  "extra": [
+   "scarf"
+  ]
+ },
+ "acts": [
+  "wave",
+  "laugh",
+  "smile"
+ ],
+ "fake": 2,
+ "clue": "prints",
+ "reveal": "lunge",
+ "title": "3 Friends Came Over In The Snow. One Did NOT Walk 😨 #shorts",
+ "hook": "Three friends stand in the fresh snow. Two of them walked there. One did not.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "snow horror",
+  "no footprints"
+ ],
+ "shots": [
+  {
+   "text": "My three friends came over in the snow. One of them did not walk here."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is laughing."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "Look at the snow. One of them left no footprints."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 FRIENDS IN",
+  "THE SNOW"
+ ],
+ "head2": [
+  "ONE DID NOT",
+  "WALK HERE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SNOW"
+ ],
+ "answer": "NO FOOTPRINTS"
+}
+=== fk-three-anna.json
+{
+ "id": "fk-three-anna",
+ "n": 12,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.75,
+   0.2,
+   0.35
+  ],
+  "pants": [
+   0.3,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.75,
+   0.5,
+   0.15
+  ],
+  "size": 0.8,
+  "extra": [
+   "tails",
+   "dress"
+  ]
+ },
+ "names": [
+  "ANИA",
+  "ANNA",
+  "ANNA"
+ ],
+ "acts": [
+  "smile",
+  "cry",
+  "wave"
+ ],
+ "fake": 1,
+ "clue": "name",
+ "reveal": "dark",
+ "title": "3 Girls Called Anna. One Of Them Copied The Name 😨 #shorts",
+ "hook": "Three girls say that their name is Anna. One of them only copied the name.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "winter horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three girls say that their name is Anna. One of them only copied it."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is crying."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Read their names very carefully."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 GIRLS",
+  "CALLED ANNA"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "COPIED THE NAME"
+ ],
+ "look": [
+  "READ THEIR",
+  "NAMES"
+ ],
+ "answer": "WRONG LETTER",
+ "she": true
+}
+=== fk-three-cousins.json
+{
+ "id": "fk-three-cousins",
+ "n": 6,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.08,
+   0.42,
+   0.4
+  ],
+  "pants": [
+   0.2,
+   0.15,
+   0.1
+  ],
+  "hair": [
+   0.45,
+   0.22,
+   0.05
+  ],
+  "size": 0.86,
+  "extra": []
+ },
+ "acts": [
+  "laugh",
+  "cry",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "horns",
+ "reveal": "lunge",
+ "title": "My 3 Cousins Came To Sleep Over. One Is NOT My Cousin 😨 #shorts",
+ "hook": "Three cousins came to sleep over. Their shadows tell you who one of them really is.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "shadow horror",
+  "sleepover horror"
+ ],
+ "shots": [
+  {
+   "text": "My three cousins came to sleep over. One of them is not my cousin."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is crying."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Do not look at them. Look at their shadows."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3",
+  "COUSINS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "MY COUSIN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SHADOWS"
+ ],
+ "answer": "THAT IS NO HUMAN SHADOW"
+}
+=== fk-three-max.json
+{
+ "id": "fk-three-max",
+ "n": 2,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.62,
+   0.14,
+   0.08
+  ],
+  "pants": [
+   0.1,
+   0.13,
+   0.25
+  ],
+  "hair": [
+   0.28,
+   0.13,
+   0.04
+  ],
+  "size": 0.8,
+  "extra": [
+   "backpack"
+  ]
+ },
+ "names": [
+  "MAX",
+  "MAX",
+  "MXA"
+ ],
+ "acts": [
+  "wave",
+  "smile",
+  "nod"
+ ],
+ "fake": 3,
+ "clue": "name",
+ "reveal": "dark",
+ "title": "3 Boys Say They Are Max. One Of Them Is LYING 😨 #shorts",
+ "hook": "Three boys at school say that their name is Max. One of them is lying. Can you find him?",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three boys at my school are called Max. One of them is lying."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Read their name tags. One of them made a mistake."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 BOYS",
+  "CALLED MAX"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "IS LYING"
+ ],
+ "look": [
+  "READ THE",
+  "NAME TAGS"
+ ],
+ "answer": "M - X - A"
+}

@@ -1,0 +1,66 @@
+name: Blocky Nightmares - which one is not human
+# Owner 31 Dec 2026: "hn thek hai chala do asy he style" + "no body and blocky par b aj sari new style ki lagy videos". The only style of this channel now.
+# Needs nobody: takes the next checked items (fake/items, "ok": true), fills the free slots (7 AM, 10 AM, 5 PM, 7 PM Malaysia) of the next 38 hours,
+# renders, uploads (scheduled) to YouTube and TikTok. dry = only render to branch v/<id> (to look at a new item).
+on:
+  schedule: [{cron: "23 18 * * *"}, {cron: "37 3 * * *"}]
+  workflow_dispatch:
+    inputs:
+      most: {description: "how many at most", default: "4"}
+      item: {description: "only these ids (comma list); needed with dry", default: ""}
+      dry: {description: "true = render only, upload nothing", default: "true"}
+permissions: {contents: write}
+concurrency: {group: "blocky-fake-${{ inputs.dry == 'true' && github.run_id || 'live' }}"}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: {todo: "${{ steps.p.outputs.todo }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: p
+        env: {MOST: "${{ inputs.most }}", ITEM: "${{ inputs.item }}", DRY: "${{ inputs.dry }}"}
+        run: X=$(python3 fake/plan.py "${MOST:-4}" "$ITEM" "$DRY"); echo "$X"; echo "todo=$X" >> $GITHUB_OUTPUT
+  make:
+    needs: plan
+    if: needs.plan.outputs.todo != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, max-parallel: 4, matrix: {x: "${{ fromJSON(needs.plan.outputs.todo) }}"}}
+    env: {ID: "${{ matrix.x.item }}", AT: "${{ matrix.x.at }}", STORY: "fake/items/${{ matrix.x.item }}.json"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Tools
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq || true; timeout 300 sudo apt-get install -y -qq ffmpeg fontconfig libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null && break; sleep 8; done
+          pip install -q edge-tts numpy opencv-python-headless pillow; pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          mkdir -p ~/.fonts; curl -fsSL --retry 6 --retry-all-errors -o ~/.fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf
+      - name: Make the film
+        run: |
+          python choice/tools.py voice "$STORY" vo
+          python fake/scene.py "$STORY" 12 864 fr 0,1,2,3,4,5,6,7,8,9,10,11,$(seq -s, 100 123) 2>&1 | grep -E "Error|Traceback|line [0-9]+," | tail -5 || true
+          ls fr/*.png | wc -l; test "$(ls fr/*.png | wc -l)" = 36
+          F="python fake/film.py $STORY fr vo out"; N=$($F info | cut -d' ' -f1); $F sound; $F st; seq 0 60 $((N-1)) | xargs -P4 -I{} sh -c "$F part {} \$(({}+60)) > /dev/null"
+          sed -n '/^join()/,/^  ffmpeg/p' choice/make.sh > j.sh; . ./j.sh; cd out; join final.mp4; ffprobe -v error -show_entries format=duration -of csv=p=0 final.mp4
+      - name: Keep on branch v/<id>
+        run: |
+          mkdir pub && cp out/final.mp4 out/sheet.jpg pub/ && cd pub && git init -q -b "v/$ID" && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "$ID"
+          for i in 1 2 3 4; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "v/$ID" && break; sleep 10; done; echo "OUT_SHA=$(git rev-parse HEAD)" >> $GITHUB_ENV
+      - name: Upload to YouTube
+        if: matrix.x.at != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BN_YT_REFRESH_TOKEN: ${{ secrets.BN_YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          HIST: history.json
+        run: git checkout -q -- . ; git pull -q --rebase origin main || true; python blocky/upload.py out "$AT" && python choice/tools.py save "$ID"
+      - name: Schedule on TikTok
+        if: matrix.x.at != ''
+        continue-on-error: true
+        env: {BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}"}
+        run: python blocky/tiktok.py schedule "https://raw.githubusercontent.com/${{ github.repository }}/$OUT_SHA/final.mp4" "$AT"
