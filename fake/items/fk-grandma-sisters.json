@@ -1,7 +1,7 @@
 {
  "id": "fk-grandma-sisters",
  "n": 3,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "snow",
  "cast": {
