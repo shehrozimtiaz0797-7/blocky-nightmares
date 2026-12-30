@@ -1,0 +1,84 @@
+{
+ "fps": 30,
+ "total": 57.97,
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "dur": 8.762,
+   "text": "At 11:40 PM, your new teacher texts you. Your class has 24 kids. So why does her list say 25?"
+  },
+  {
+   "id": "s2",
+   "start": 9.562,
+   "dur": 3.55,
+   "text": "Sorry it's late. I'm checking tomorrow's seating chart."
+  },
+  {
+   "id": "s3",
+   "start": 13.612,
+   "dur": 3.373,
+   "text": "Student 25 has your name. Written twice."
+  },
+  {
+   "id": "s4",
+   "start": 17.364,
+   "dur": 4.88,
+   "text": "At school today, you kept hearing steps behind you. Nobody was ever there."
+  },
+  {
+   "id": "s5",
+   "start": 22.744,
+   "dur": 1.55,
+   "text": "There's only one of me."
+  },
+  {
+   "id": "s6",
+   "start": 24.794,
+   "dur": 1.642,
+   "text": "Then who sat behind you all day?"
+  },
+  {
+   "id": "s7",
+   "start": 26.816,
+   "dur": 1.863,
+   "text": "Then a text from a number you don't know."
+  },
+  {
+   "id": "s8",
+   "start": 29.179,
+   "dur": 5.091,
+   "text": "Hi! I'm the new kid. I sit right behind you."
+  },
+  {
+   "id": "s9",
+   "start": 34.651,
+   "dur": 3.822,
+   "text": "It sends a photo. It's your bed. Taken one minute ago."
+  },
+  {
+   "id": "s10",
+   "start": 38.853,
+   "dur": 3.726,
+   "text": "Taken from inside your closet. The door is open a crack."
+  },
+  {
+   "id": "s11",
+   "start": 43.079,
+   "dur": 2.736,
+   "text": "Don't answer it. Get out of that room."
+  },
+  {
+   "id": "s12",
+   "start": 46.315,
+   "dur": 2.917,
+   "text": "Don't listen to her. Please."
+  },
+  {
+   "id": "s13",
+   "start": 49.611,
+   "dur": 6.659,
+   "text": "What would you do? A, text it back? Or B, run out of your room? Part two is coming today."
+  }
+ ]
+}
