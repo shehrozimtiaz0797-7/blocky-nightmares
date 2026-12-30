@@ -1,0 +1,85 @@
+{
+ "id": "fk-rain-uncles",
+ "n": 11,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.7,
+   0.62,
+   0.1
+  ],
+  "pants": [
+   0.1,
+   0.12,
+   0.1
+  ],
+  "hair": [
+   0.12,
+   0.08,
+   0.05
+  ],
+  "extra": [
+   "moustache",
+   "cap"
+  ],
+  "cap": [
+   0.7,
+   0.62,
+   0.1
+  ]
+ },
+ "acts": [
+  "point",
+  "laugh",
+  "nod"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "tall",
+ "title": "3 Uncles Stand On The Wet Road. One Is NOT There 😨 #shorts",
+ "hook": "Three uncles stand on the wet road at night. The road shows you only two of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "rain horror",
+  "no reflection"
+ ],
+ "shots": [
+  {
+   "text": "My three uncles are standing in the rain. One of them is not really there."
+  },
+  {
+   "text": "Number one is pointing at you."
+  },
+  {
+   "text": "Number two is laughing."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Look at the wet road. One of them has no reflection."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3 UNCLES",
+  "IN THE RAIN"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "REALLY THERE"
+ ],
+ "look": [
+  "LOOK AT THE",
+  "WET ROAD"
+ ],
+ "answer": "NO REFLECTION"
+}
