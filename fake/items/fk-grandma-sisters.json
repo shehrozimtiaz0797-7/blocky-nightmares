@@ -1,0 +1,84 @@
+{
+ "id": "fk-grandma-sisters",
+ "n": 3,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.4,
+   0.16,
+   0.42
+  ],
+  "pants": [
+   0.16,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.62,
+   0.62,
+   0.64
+  ],
+  "size": 0.94,
+  "extra": [
+   "bun",
+   "glasses",
+   "dress",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "laugh",
+  "wave",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "breath",
+ "reveal": "lunge",
+ "title": "Grandma And Her Sisters Are Outside. One Is NOT Alive 😨 #shorts",
+ "hook": "Grandma and her sisters stand outside in the cold. One of them is not breathing.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "grandma horror",
+  "winter horror"
+ ],
+ "shots": [
+  {
+   "text": "Grandma and her sisters are standing in the snow. One of them is not alive."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "It is freezing cold. Look at their breath."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "GRANDMA AND",
+  "HER SISTERS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT ALIVE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR BREATH"
+ ],
+ "answer": "NO BREATH",
+ "she": true
+}
