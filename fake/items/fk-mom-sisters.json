@@ -1,0 +1,82 @@
+{
+ "id": "fk-mom-sisters",
+ "n": 8,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.7,
+   0.1,
+   0.22
+  ],
+  "pants": [
+   0.12,
+   0.12,
+   0.16
+  ],
+  "hair": [
+   0.16,
+   0.07,
+   0.03
+  ],
+  "size": 0.95,
+  "extra": [
+   "long",
+   "dress"
+  ]
+ },
+ "acts": [
+  "smile",
+  "smile",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "eyes",
+ "reveal": "lunge",
+ "title": "Mom And Her Sisters Smile At You. One NEVER Blinks 😨 #shorts",
+ "hook": "Mom and her sisters stand outside and smile. Look into their eyes for five seconds.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "mom horror",
+  "she never blinks"
+ ],
+ "shots": [
+  {
+   "text": "Mom and her sisters are waiting outside. One of them is not her sister."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is smiling too."
+  },
+  {
+   "text": "Look into their eyes. One of them never blinks."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "MOM AND",
+  "HER SISTERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "HER SISTER"
+ ],
+ "look": [
+  "LOOK INTO",
+  "THEIR EYES"
+ ],
+ "answer": "SHE NEVER BLINKS",
+ "she": true
+}
