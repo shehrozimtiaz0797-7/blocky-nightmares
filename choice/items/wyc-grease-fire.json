@@ -1,0 +1,330 @@
+{
+ "id": "wyc-grease-fire",
+ "n": 2,
+ "ok": false,
+ "set": "kitchen",
+ "title": "Your Pan Is On Fire. Water, Flour Or The Lid? 🔥 #shorts",
+ "hook": "A pan of oil is burning and you have ten seconds. Only one of these three things is safe.",
+ "keywords": [
+  "grease fire",
+  "kitchen fire",
+  "fire safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Your pan is on fire. You have ten seconds."
+  },
+  {
+   "text": "One. Throw water on it."
+  },
+  {
+   "text": "Two. Pour flour on it."
+  },
+  {
+   "text": "Three. Cover it with the lid."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Water? It turns to steam and throws burning oil at you."
+  },
+  {
+   "text": "Flour? Flour burns too. It feeds the fire."
+  },
+  {
+   "text": "Slide the lid on. Turn off the heat. And leave it on until the pan is cold."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "YOUR PAN IS",
+  "ON FIRE"
+ ],
+ "choices": [
+  [
+   "jug",
+   "WATER"
+  ],
+  [
+   "jar",
+   "FLOUR"
+  ],
+  [
+   "lid",
+   "LID"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "WATER?",
+   [
+    "IT THROWS",
+    "BURNING OIL"
+   ]
+  ],
+  [
+   2,
+   "FLOUR?",
+   [
+    "FLOUR BURNS",
+    "TOO"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. LID ON",
+  "2. HEAT OFF",
+  "3. DO NOT LIFT IT"
+ ],
+ "cues": [
+  0,
+  4,
+  8
+ ],
+ "note": "until the pan is completely cold",
+ "clock": [
+  10,
+  7,
+  5,
+  1,
+  9,
+  4
+ ],
+ "focus": "pan",
+ "source": "https://usf.edu/administrative-services/environmental-health-safety/programs-services/fire-safety/cooking-safety.aspx",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.55
+    ],
+    [
+     4,
+     0.75
+    ],
+    [
+     5.3,
+     0.8
+    ],
+    [
+     5.42,
+     1.25
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6.3,
+     0.8
+    ],
+    [
+     6.45,
+     1.2
+    ],
+    [
+     6.95,
+     1.1
+    ],
+    [
+     7,
+     0.6
+    ],
+    [
+     7.12,
+     0.6
+    ],
+    [
+     7.2,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "pan",
+   "dy": -18,
+   "w": 150,
+   "h": 430,
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5.32,
+     1
+    ],
+    [
+     5.42,
+     2.5
+    ],
+    [
+     5.9,
+     2.2
+    ],
+    [
+     6.2,
+     1.2
+    ],
+    [
+     6.4,
+     1.3
+    ],
+    [
+     6.5,
+     2.3
+    ],
+    [
+     6.95,
+     2.1
+    ],
+    [
+     7,
+     0.9
+    ],
+    [
+     7.08,
+     0.8
+    ],
+    [
+     7.17,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "done",
+   "p": [
+    [
+     7.09,
+     0
+    ],
+    [
+     7.12,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0.25
+    ],
+    [
+     4,
+     0.45
+    ],
+    [
+     5.4,
+     0.6
+    ],
+    [
+     6.9,
+     0.95
+    ],
+    [
+     7,
+     0.35
+    ],
+    [
+     8,
+     0.1
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.35,
+     0
+    ],
+    [
+     5.42,
+     1
+    ],
+    [
+     5.8,
+     0.2
+    ],
+    [
+     6.4,
+     0.2
+    ],
+    [
+     6.5,
+     1
+    ],
+    [
+     6.9,
+     0.2
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "pan",
+   "at": 5.3,
+   "c": [
+    0.7,
+    0.9,
+    1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "pan",
+   "at": 6.36,
+   "c": [
+    1,
+    1,
+    0.95
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "fire",
+  "hits": [
+   [
+    5.4,
+    "boom"
+   ],
+   [
+    6.47,
+    "boom"
+   ],
+   [
+    7.11,
+    "clang"
+   ]
+  ]
+ },
+ "style": "wys_choice"
+}
