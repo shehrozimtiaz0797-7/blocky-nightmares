@@ -1,0 +1,80 @@
+{
+ "id": "fk-new-teachers",
+ "n": 4,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.32,
+   0.2
+  ],
+  "pants": [
+   0.12,
+   0.1,
+   0.09
+  ],
+  "hair": [
+   0.06,
+   0.04,
+   0.03
+  ],
+  "extra": [
+   "tie",
+   "glasses"
+  ]
+ },
+ "acts": [
+  "nod",
+  "point",
+  "stare"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "tall",
+ "title": "3 New Teachers In The Hallway. One Is NOT A Teacher 😨 #shorts",
+ "hook": "Three new teachers wait in the empty hallway. The floor shows you who does not belong there.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "teacher horror"
+ ],
+ "shots": [
+  {
+   "text": "Three new teachers are waiting in the hallway. One of them is not a teacher."
+  },
+  {
+   "text": "Number one is nodding."
+  },
+  {
+   "text": "Number two is pointing at you."
+  },
+  {
+   "text": "Number three is just staring."
+  },
+  {
+   "text": "The floor is like a mirror. One of them is missing in it."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 NEW",
+  "TEACHERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "A TEACHER"
+ ],
+ "look": [
+  "LOOK AT THE",
+  "SHINY FLOOR"
+ ],
+ "answer": "NO REFLECTION"
+}
