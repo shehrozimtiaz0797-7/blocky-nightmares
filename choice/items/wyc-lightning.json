@@ -1,0 +1,308 @@
+{
+ "id": "wyc-lightning",
+ "n": 3,
+ "ok": false,
+ "set": "field",
+ "title": "Your Hair Stands Up In A Storm. Car, Tree Or Ground? ⚡ #shorts",
+ "hook": "When your hair stands up in a storm, lightning is about to strike. Which one keeps you safe?",
+ "keywords": [
+  "lightning",
+  "thunderstorm",
+  "lightning safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Your hair is standing up. Lightning is about to strike."
+  },
+  {
+   "text": "One. Run to the car."
+  },
+  {
+   "text": "Two. Hide under the tree."
+  },
+  {
+   "text": "Three. Lie flat on the grass."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The tree? Lightning hits the tallest thing. Then it jumps to you."
+  },
+  {
+   "text": "Lying flat? The strike runs through the ground, straight into you."
+  },
+  {
+   "text": "Get in the car. Close the doors. Windows up. And do not touch the metal."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "YOUR HAIR IS",
+  "STANDING UP"
+ ],
+ "choices": [
+  [
+   "car",
+   "CAR"
+  ],
+  [
+   "tree",
+   "TREE"
+  ],
+  [
+   "ground",
+   "LIE FLAT"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "THE TREE?",
+   [
+    "IT JUMPS",
+    "TO YOU"
+   ]
+  ],
+  [
+   3,
+   "LIE FLAT?",
+   [
+    "IT RUNS THROUGH",
+    "THE GROUND"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. GET IN THE CAR",
+  "2. WINDOWS UP",
+  "3. TOUCH NO METAL"
+ ],
+ "cues": [
+  0,
+  7,
+  9
+ ],
+ "note": "stay inside for 30 minutes after the last thunder",
+ "clock": [
+  30,
+  22,
+  16,
+  3,
+  28,
+  18
+ ],
+ "focus": "tree",
+ "sky": "storm",
+ "source": "https://www.weather.gov/safety/lightning-tips",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.24
+    ],
+    [
+     8.9,
+     0.24
+    ]
+   ]
+  },
+  {
+   "k": "rain",
+   "p": [
+    [
+     0,
+     0.8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    0.06,
+    1.3,
+    3.2,
+    4.1
+   ],
+   "x": [
+    620,
+    930,
+    260,
+    760
+   ],
+   "y": 760,
+   "s": [
+    1,
+    0.55,
+    0.6,
+    0.8
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    5.5,
+    5.57
+   ],
+   "on": "tree",
+   "top": 1,
+   "s": [
+    1.3,
+    1.1
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "tree",
+   "dy": -60,
+   "w": 90,
+   "h": 170,
+   "p": [
+    [
+     5.5,
+     0
+    ],
+    [
+     5.56,
+     1
+    ],
+    [
+     5.95,
+     0.8
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    6.42
+   ],
+   "x": [
+    560
+   ],
+   "y": 1010,
+   "s": [
+    1.3
+   ]
+  },
+  {
+   "k": "ground",
+   "on": "ground",
+   "p": [
+    [
+     6.42,
+     0
+    ],
+    [
+     6.47,
+     1
+    ],
+    [
+     6.9,
+     0.8
+    ],
+    [
+     6.95,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    7.45,
+    8.3
+   ],
+   "x": [
+    900,
+    300
+   ],
+   "y": 760,
+   "s": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.48,
+     0
+    ],
+    [
+     5.52,
+     1
+    ],
+    [
+     5.8,
+     0
+    ],
+    [
+     6.4,
+     0
+    ],
+    [
+     6.45,
+     1
+    ],
+    [
+     6.8,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "rain",
+  "hits": [
+   [
+    0.06,
+    "thunder"
+   ],
+   [
+    1.3,
+    "far"
+   ],
+   [
+    3.2,
+    "far"
+   ],
+   [
+    4.1,
+    "far"
+   ],
+   [
+    5.5,
+    "thunder"
+   ],
+   [
+    6.42,
+    "thunder"
+   ],
+   [
+    7.45,
+    "far"
+   ]
+  ]
+ },
+ "style": "wys_choice"
+}
