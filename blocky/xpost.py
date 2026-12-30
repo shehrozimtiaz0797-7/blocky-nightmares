@@ -60,7 +60,7 @@ def next_due():
         if not _public(h["videoId"]):
             continue
         c = _gh("GET", f"/commits/v/{sid}")
-        st, _ = _file(f"stories/{sid}.json")
+        st, _ = _file(f"fake/items/{sid}.json" if sid.startswith("fk-") else f"stories/{sid}.json")
         return {"key": sid, "videoId": h["videoId"], "title": h.get("title", ""), "hook": (st or {}).get("hook", ""),
                 "url": f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{c['sha']}/final.mp4",
                 "fb": v.get("fb"), "ig": v.get("ig")}
@@ -72,7 +72,7 @@ def _clean(t):
 
 
 def _caption(item):
-    return f"{_clean(item['title'])}\n\n{item.get('hook', '')}\n\n🔔 New scary story every day on Blocky Nightmares.\n\n{TAGS}"
+    return f"{_clean(item['title'])}\n\n{item.get('hook', '')}\n\n1, 2 or 3? Comment your number 👇 New horror every day on Blocky Nightmares.\n\n{TAGS}"
 
 
 def _find(d, *keys):
