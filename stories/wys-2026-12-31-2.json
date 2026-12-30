@@ -73,18 +73,14 @@
   {
    "view": "chat",
    "who": "kid",
-   "text": "She's not a teacher. Check the class photo.",
+   "text": "She's not a teacher. Check the school website.",
    "id": "s7"
   },
   {
+   "id": "s8",
    "view": "chat",
    "chat": "kid",
-   "photo": {
-    "place": "school",
-    "light": "on"
-   },
-   "text": "It sends this year's class photo. No Ms. Harlow. Nobody at school knows her.",
-   "id": "s8"
+   "text": "You check. No Ms. Harlow. Nobody at your school has ever heard of her."
   },
   {
    "view": "chat",
