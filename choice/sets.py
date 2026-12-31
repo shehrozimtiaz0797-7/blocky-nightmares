@@ -363,8 +363,61 @@ def sea():
     for sd in(-1,1):tube([(sd*.62,-.35,-.22),(sd*.52,.10,.03),(sd*.36,.62,.10)],.068,SKN,r2=.045);ball((sd*.335,.72,.105),(.048,.078,.026),SKN,sub=4);[tube([(sd*.335+(i-1.5)*.022,.78,.105),(sd*.335+(i-1.5)*.030,.875,.100)],.0105,SKN,r2=.007) for i in range(4)];tube([(sd*.300,.70,.105),(sd*.262,.755,.108)],.013,SKN,r2=.009)
     k=1 if not alt else .55;light('SUN',(-14,-8,16),3.2*k,(1,.90,.74),.02,(0,10,0))
     cam((0,-.95,.62),(0,14,.35),17)
-TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks']
-PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3)]
+def pool():
+    DMAX[0]=40;alt=MODE=='alt';world((.50,.68,.90),1.0)
+    DK=mat('dk',(.74,.68,.58),.8,c2=(.66,.60,.50),cs=3,bump=.25,sc_=60);CP=mat('cp',(.88,.86,.82),.5,bump=.1,sc_=120);TL=mat('tl',(.30,.62,.78),.25,c2=(.24,.54,.70),cs=4);LN=mat('ln',(.04,.12,.32),.3)
+    WA=mat('wa',(.06,.42,.58),.04,tr=.55,bump=.06,sc_=6);WT=mat('wt',(.92,.92,.90),.45);RD=mat('rd',(.85,.10,.07),.55);CH=mat('ch',(.78,.78,.80),.15,1);HG=mat('hg',(.10,.24,.08),.9,c2=(.16,.32,.10),cs=2,bump=.6,sc_=20)
+    X0,X1,Y0,Y1=-1.35,1.35,.9,11.0;dep=lambda y:-1.0-1.6*min(1,max(0,(y-4.5)/4.5))
+    # deck around the hole
+    box((0,(Y0-6)/2,-.05),(14,Y0+6,.1),DK,None,0);box((0,(Y1+30)/2,-.05),(14,30-Y1,.1),DK,None,0)
+    for s in(-1,1):box((s*(X1+(7-X1)/2),(Y0+Y1)/2,-.05),(7-X1,Y1-Y0,.1),DK,None,0)
+    for s in(-1,1):box((s*(X1+.17),(Y0+Y1)/2,.025),(.34,Y1-Y0+.68,.05),CP,None,.01)
+    for y in(Y0-.17,Y1+.17):box((0,y,.025),(2*X1,.34,.05),CP,None,.01)
+    # walls and the sloping floor with a dark lane line
+    n=24;v=[];f=[]
+    for i in range(n+1):
+        y=Y0+(Y1-Y0)*i/n;v+=[(X0,y,dep(y)),(X1,y,dep(y))]
+    mesh(v,[(2*i,2*i+1,2*i+3,2*i+2) for i in range(n)],TL)
+    for s in(X0,X1):mesh([(s,Y0+(Y1-Y0)*i/n,z) for i in range(n+1) for z in(dep(Y0+(Y1-Y0)*i/n),0)],[(2*i,2*i+1,2*i+3,2*i+2) for i in range(n)],TL)
+    box((0,Y0,-.6),(2*X1,.02,1.2),TL,None,0);box((0,Y1,-1.4),(2*X1,.02,2.8),TL,None,0)
+    v=[];
+    for i in range(n+1):y=Y0+.8+(Y1-Y0-1.6)*i/n;v+=[(-.12,y,dep(y)+.01),(.12,y,dep(y)+.01)]
+    mesh(v,[(2*i,2*i+1,2*i+3,2*i+2) for i in range(n)],LN)
+    box((0,Y1-.03,-1.6),(1.2,.02,.24),LN,None,0)
+    for x in(-1.6,1.6):box((x,Y1-.03,-.14),(.24,.02,.20),LN,None,0)
+    mesh([(X0,Y0,-.12),(X1,Y0,-.12),(X1,Y1,-.12),(X0,Y1,-.12)],[(0,1,2,3)],WA,'pool')
+    # depth marks on the edge, near and far
+    text('3 FT',(-.55,Y0-.17,.052),.18,mat('dm',(.05,.10,.30),.5),(0,0,0),'sign');text('3 FT',(.55,Y0-.17,.052),.18,mat('dm2',(.05,.10,.30),.5),(0,0,0),'sign')
+    text('9 FT',(-.8,Y1+.17,.052),.26,mat('dm3',(.05,.10,.30),.5),(0,0,0));text('9 FT',(.8,Y1+.17,.052),.26,mat('dm4',(.05,.10,.30),.5),(0,0,0))
+    # ladder, right side
+    for dy in(-.28,.28):tube([(X1+.30,3.4+dy,0),(X1+.30,3.4+dy,.72),(X1+.12,3.4+dy,.88),(X1-.06,3.4+dy,.72),(X1-.10,3.4+dy,.2),(X1-.10,3.4+dy,-.9)],.026,CH,'ladder')
+    for z in(-.25,-.6):box((X1-.10,3.4,z),(.09,.56,.03),CH,'ladder',.005)
+    # life ring on a post, left side
+    tube([(X0-.55,4.3,0),(X0-.55,4.3,1.65)],.045,WT,'ring');tube([(X0-.55,4.3,1.62),(X0-.55,4.22,1.62)],.02,CH,'ring')
+    bpy.ops.mesh.primitive_torus_add(major_radius=.30,minor_radius=.075,location=(X0-.55,4.2,1.22),rotation=(math.pi/2,0,0),major_segments=48,minor_segments=16);o=add(bpy.context.object,RD,'ring')
+    for a in range(4):b=a*math.pi/2+math.pi/4;box((X0-.55+.30*math.cos(b),4.19,1.22+.30*math.sin(b)),(.11,.17,.17),WT,'ring',.02,(0,-b,0))
+    # lounge chair, right far deck
+    def chair(x,y):
+        box((x,y,.30),(.62,1.4,.06),WT,'chair',.02);box((x,y+.92,.58),(.62,.62,.06),WT,'chair',.02,(-1.0,0,0))
+        for dx in(-.27,.27):
+            for dy in(-.6,.6):tube([(x+dx,y+dy,0),(x+dx,y+dy,.30)],.022,CH,'chair')
+        box((x,y+.1,.36),(.54,1.2,.04),mat('cu',(.15,.45,.70),.8),'chair',.015)
+    chair(X1+1.0,7.6)
+    # umbrella, hedge, fence, pool house, trees
+    tube([(X0-1.9,9.5,0),(X0-1.9,9.5,2.3)],.035,WT);lathe([(0,2.55),(1.1,2.05),(1.08,2.02),(0,2.5)],(X0-1.9,9.5,0),mat('um',(.95,.55,.10),.7),n=12)
+    for i in range(36):x=-12+i*.7;ball((x,Y1+3.2+.3*math.sin(i),.7),(.55,.5,.9),HG,None,sub=3,rough=.35)
+    box((5.5,Y1+1.2,1.3),(3.2,2.2,2.6),mat('ph',(.88,.82,.72),.8),None,.02);mesh([(3.8,Y1-.05,2.6),(7.2,Y1-.05,2.6),(7.2,Y1+2.45,2.6),(3.8,Y1+2.45,2.6),(3.8,Y1+1.2,3.3),(7.2,Y1+1.2,3.3)],[(0,1,5,4),(2,3,4,5),(0,4,3),(1,2,5)],mat('rf',(.55,.22,.12),.8));box((5.0,Y1+.08,1.0),(.8,.04,1.9),mat('dr',(.22,.30,.38),.6),None,.01)
+    for x,y,h_ in((-7,14,5),(-4.5,15.5,6),(8.5,14.5,5.5),(-9,12,4.5)):tube([(x,y,0),(x,y,h_)],.18,mat('bk',(.25,.17,.10),.9));ball((x,y,h_+.6),(1.8,1.8,1.5),HG,None,sub=3,rough=.4)
+    # the friend in the deep end, arms up
+    if alt or MODE=='mask':
+        sx,sy=.22,5.6;SK=mat('sk',(.60,.38,.26),.55);CAP=mat('cap',(.98,.78,.10),.5)
+        ball((sx,sy,.03),(.16,.16,.18),SK,'swimmer',sub=4);ball((sx,sy+.012,.115),(.165,.165,.12),CAP,'swimmer',sub=4)
+        for s in(-1,1):tube([(sx+s*.19,sy,-.18),(sx+s*.36,sy-.02,.30),(sx+s*.41,sy-.03,.66)],.054,SK,'swimmer',r2=.042);ball((sx+s*.415,sy-.03,.72),(.06,.042,.072),SK,'swimmer',sub=3)
+        for i in range(14):a=2*math.pi*i/14;ball((sx+.38*math.cos(a),sy+.30*math.sin(a),-.11),(.12,.08,.035),mat('fo',(.95,.97,.98),.6),'swimmer',sub=2,rough=.3)
+    light('SUN',(-10,-6,14),4.2,(1,.95,.86),.03,(0,6,0));light('AREA',(0,-2,6),60,(.70,.82,1),6,(0,4,0))
+    cam((0,-.45,1.62),(0,6.5,.05),17.5)
+TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks','pool','ring','ladder','chair','sign','swimmer']
+PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3),(.75,1,1),(1,.75,1),(1,1,.75)]
 def emis(c):
     m=bpy.data.materials.new('x');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(*c,1);u=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],u.inputs[0]);return m
 if __name__=='__main__':
