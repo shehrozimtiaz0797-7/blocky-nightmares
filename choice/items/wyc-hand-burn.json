@@ -1,0 +1,214 @@
+{
+ "id": "wyc-hand-burn",
+ "n": 13,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "kitchen",
+ "title": "You Burned Your Hand. Ice, Tap Water Or Flour? 🔥 #shorts",
+ "hook": "You touched a hot pan and your hand burns. Only one of these three things helps.",
+ "keywords": [
+  "burn first aid",
+  "kitchen safety",
+  "first aid",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "You touched the hot pan. Your hand burns."
+  },
+  {
+   "text": "One. Put it in ice water."
+  },
+  {
+   "text": "Two. Hold it under cool tap water."
+  },
+  {
+   "text": "Three. Cover it with flour."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Ice water? Ice can hurt your skin even more."
+  },
+  {
+   "text": "Flour? Never put things like flour or butter on a burn."
+  },
+  {
+   "text": "Cool tap water. Keep it there twenty minutes or more. Then tell an adult."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "YOU BURNED",
+  "YOUR HAND"
+ ],
+ "choices": [
+  [
+   "jug",
+   "ICE WATER"
+  ],
+  [
+   "tap",
+   "COOL WATER"
+  ],
+  [
+   "jar",
+   "FLOUR"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "ICE WATER?",
+   [
+    "ICE CAN HURT",
+    "YOUR SKIN MORE"
+   ]
+  ],
+  [
+   3,
+   "FLOUR?",
+   [
+    "IT DOES NOT",
+    "COOL A BURN"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. COOL TAP WATER",
+  "2. 20 MINUTES",
+  "3. TELL AN ADULT"
+ ],
+ "cues": [
+  0,
+  6,
+  10
+ ],
+ "note": "no ice, no butter, no flour",
+ "focus": "pan",
+ "source": "https://www.nidirect.gov.uk/conditions/burns-and-scalds",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0.22
+    ],
+    [
+     4,
+     0.15
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.6
+    ],
+    [
+     0.4,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "frost",
+   "p": [
+    [
+     5,
+     0
+    ],
+    [
+     5.4,
+     0.7
+    ],
+    [
+     5.9,
+     0.9
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dust",
+   "p": [
+    [
+     6,
+     0
+    ],
+    [
+     6.3,
+     0.8
+    ],
+    [
+     6.9,
+     0.9
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "tap",
+   "at": 7.05,
+   "c": [
+    0.6,
+    0.85,
+    1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "tap",
+   "at": 7.5,
+   "c": [
+    0.6,
+    0.85,
+    1
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    0,
+    "clang"
+   ]
+  ]
+ }
+}
