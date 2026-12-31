@@ -387,11 +387,11 @@ def pool():
     for x in(-1.6,1.6):box((x,Y1-.03,-.14),(.24,.02,.20),LN,None,0)
     mesh([(X0,Y0,-.12),(X1,Y0,-.12),(X1,Y1,-.12),(X0,Y1,-.12)],[(0,1,2,3)],WA,'pool')
     # depth marks on the edge, near and far
-    text('3 FT',(-.55,Y0-.17,.052),.18,mat('dm',(.05,.10,.30),.5),(0,0,0),'sign');text('3 FT',(.55,Y0-.17,.052),.18,mat('dm2',(.05,.10,.30),.5),(0,0,0),'sign')
+    text('3 FT',(X0-.17,2.3,.052),.16,mat('dm',(.05,.10,.30),.5),(0,0,-math.pi/2),'sign');text('3 FT',(X1+.17,2.3,.052),.16,mat('dm2',(.05,.10,.30),.5),(0,0,math.pi/2),'sign')
     text('9 FT',(-.8,Y1+.17,.052),.26,mat('dm3',(.05,.10,.30),.5),(0,0,0));text('9 FT',(.8,Y1+.17,.052),.26,mat('dm4',(.05,.10,.30),.5),(0,0,0))
     # ladder, right side
-    for dy in(-.28,.28):tube([(X1+.30,3.4+dy,0),(X1+.30,3.4+dy,.72),(X1+.12,3.4+dy,.88),(X1-.06,3.4+dy,.72),(X1-.10,3.4+dy,.2),(X1-.10,3.4+dy,-.9)],.026,CH,'ladder')
-    for z in(-.25,-.6):box((X1-.10,3.4,z),(.09,.56,.03),CH,'ladder',.005)
+    for dy in(-.28,.28):tube([(X1+.30,2.7+dy,0),(X1+.30,2.7+dy,.72),(X1+.12,2.7+dy,.88),(X1-.06,2.7+dy,.72),(X1-.10,2.7+dy,.2),(X1-.10,2.7+dy,-.9)],.026,CH,'ladder')
+    for z in(-.25,-.6):box((X1-.10,2.7,z),(.09,.56,.03),CH,'ladder',.005)
     # life ring on a post, left side
     tube([(X0-.55,4.3,0),(X0-.55,4.3,1.65)],.045,WT,'ring');tube([(X0-.55,4.3,1.62),(X0-.55,4.22,1.62)],.02,CH,'ring')
     bpy.ops.mesh.primitive_torus_add(major_radius=.30,minor_radius=.075,location=(X0-.55,4.2,1.22),rotation=(math.pi/2,0,0),major_segments=48,minor_segments=16);o=add(bpy.context.object,RD,'ring')
@@ -402,7 +402,7 @@ def pool():
         for dx in(-.27,.27):
             for dy in(-.6,.6):tube([(x+dx,y+dy,0),(x+dx,y+dy,.30)],.022,CH,'chair')
         box((x,y+.1,.36),(.54,1.2,.04),mat('cu',(.15,.45,.70),.8),'chair',.015)
-    chair(X1+1.0,7.6)
+    chair(X1+.75,6.6)
     # umbrella, hedge, fence, pool house, trees
     tube([(X0-1.9,9.5,0),(X0-1.9,9.5,2.3)],.035,WT);lathe([(0,2.55),(1.1,2.05),(1.08,2.02),(0,2.5)],(X0-1.9,9.5,0),mat('um',(.95,.55,.10),.7),n=12)
     for i in range(36):x=-12+i*.7;ball((x,Y1+3.2+.3*math.sin(i),.7),(.55,.5,.9),HG,None,sub=3,rough=.35)
