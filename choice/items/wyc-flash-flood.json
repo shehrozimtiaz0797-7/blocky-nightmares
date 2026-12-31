@@ -1,0 +1,250 @@
+{
+ "id": "wyc-flash-flood",
+ "n": 14,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "field",
+ "sky": "storm",
+ "title": "Flood Water Is Rising. Drive, Walk Or High Ground? 🌊 #shorts",
+ "hook": "It rained for hours and the water is rising. Two of these choices can sweep you away.",
+ "keywords": [
+  "flash flood",
+  "flood safety",
+  "turn around dont drown",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "It rained for hours. Now the water is rising fast."
+  },
+  {
+   "text": "One. Go up to high ground."
+  },
+  {
+   "text": "Two. Drive through it."
+  },
+  {
+   "text": "Three. Walk through it."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Drive? One foot of moving water can sweep a car away."
+  },
+  {
+   "text": "Walk? Just six inches of moving water can knock you down."
+  },
+  {
+   "text": "Turn around. Go up to high ground. And stay out of the water."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "THE WATER",
+  "IS RISING"
+ ],
+ "choices": [
+  [
+   "house",
+   "HIGH GROUND"
+  ],
+  [
+   "car",
+   "DRIVE"
+  ],
+  [
+   "ground",
+   "WALK"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "DRIVE THROUGH?",
+   [
+    "1 FOOT CAN",
+    "SWEEP A CAR"
+   ]
+  ],
+  [
+   3,
+   "WALK THROUGH?",
+   [
+    "6 INCHES CAN",
+    "KNOCK YOU DOWN"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. TURN AROUND",
+  "2. GO UP HIGH",
+  "3. STAY OUT OF IT"
+ ],
+ "cues": [
+  0,
+  2,
+  8
+ ],
+ "note": "turn around, don't drown",
+ "focus": "car",
+ "source": "https://www.ready.gov/floods",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.22
+    ],
+    [
+     8.9,
+     0.22
+    ]
+   ]
+  },
+  {
+   "k": "rain",
+   "p": [
+    [
+     0,
+     0.9
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     8.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "k": "water",
+   "p": [
+    [
+     0,
+     2050
+    ],
+    [
+     0.4,
+     1720
+    ],
+    [
+     4.9,
+     1640
+    ],
+    [
+     5.2,
+     1620
+    ],
+    [
+     5.6,
+     1150
+    ],
+    [
+     5.95,
+     1350
+    ],
+    [
+     6,
+     1600
+    ],
+    [
+     6.5,
+     1250
+    ],
+    [
+     6.9,
+     1350
+    ],
+    [
+     7,
+     1620
+    ],
+    [
+     8.9,
+     1660
+    ]
+   ]
+  },
+  {
+   "k": "bolt",
+   "at": [
+    1.2,
+    3.4
+   ],
+   "x": [
+    850,
+    250
+   ],
+   "y": 760,
+   "s": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.5,
+     0
+    ],
+    [
+     5.6,
+     0.8
+    ],
+    [
+     5.9,
+     0.2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.45,
+     0
+    ],
+    [
+     6.55,
+     0.7
+    ],
+    [
+     6.9,
+     0.2
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "rain",
+  "hits": [
+   [
+    1.2,
+    "far"
+   ],
+   [
+    3.4,
+    "far"
+   ],
+   [
+    5.55,
+    "plunge"
+   ],
+   [
+    6.5,
+    "plunge"
+   ]
+  ]
+ }
+}
