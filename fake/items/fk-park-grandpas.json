@@ -1,7 +1,7 @@
 {
  "id": "fk-park-grandpas",
  "n": 13,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "park",
  "cast": {

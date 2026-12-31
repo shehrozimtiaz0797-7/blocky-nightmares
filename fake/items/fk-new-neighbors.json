@@ -1,7 +1,7 @@
 {
  "id": "fk-new-neighbors",
  "n": 18,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "porch",
  "cast": {

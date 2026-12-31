@@ -1,7 +1,7 @@
 {
  "id": "fk-snowman-kids",
  "n": 20,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "snow",
  "cast": {

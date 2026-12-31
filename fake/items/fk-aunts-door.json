@@ -1,7 +1,7 @@
 {
  "id": "fk-aunts-door",
  "n": 14,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "porch",
  "cast": {

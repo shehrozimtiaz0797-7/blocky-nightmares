@@ -1,7 +1,7 @@
 {
  "id": "fk-school-nurses",
  "n": 15,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "school",
  "cast": {
