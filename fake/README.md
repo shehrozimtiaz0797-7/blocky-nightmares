@@ -8,7 +8,7 @@ Owner: "hn thek hai chala do asy he style mujh grow chaye channels" and "no body
 `dry: true` + `item: id` only renders to branch `v/<id>`. LOOK at sheet.jpg, then set `"ok": true`.
 
 ## An item: `fake/items/fk-NAME.json` (copy the nearest one)
-- `place`: porch, school, street (rain, bus stop), snow.
+- `place`: porch, school, street (rain, bus stop), snow, park (light path, swings, slide, bench; good for shadow, float, feet, name, eyes).
 - `cast`: shirt, pants, hair, skin, shoe, cap (colours 0-1), size (kids about .8), extra: tie, moustache, glasses, cap, apron, backpack, scarf, badge, box, dress, long, bun, tails. `each` (list of 3) can change single things per person. `names` (3 texts) = name tags.
 - `acts` (3): smile, wave, cry, laugh, nod, stare, point, dance. `fake`: 1-3 (change it from video to video).
 - `clue`: shadow (none), horns (a shadow that is not human, porch or snow), reflect (no mirror image, school or street), breath (no breath, snow), float (feet above the ground), feet (backwards), name (wrong tag), prints (no footprints, snow), eyes (never blinks), late (dances too late, all acts dance). For shadow, horns, reflect and prints use fake 2 (the floor in the middle is easy to see).

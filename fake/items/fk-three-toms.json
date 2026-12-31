@@ -1,0 +1,90 @@
+{
+ "id": "fk-three-toms",
+ "n": 19,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.75,
+   0.45,
+   0.08
+  ],
+  "pants": [
+   0.12,
+   0.12,
+   0.2
+  ],
+  "hair": [
+   0.2,
+   0.1,
+   0.03
+  ],
+  "size": 0.84,
+  "extra": [
+   "cap"
+  ],
+  "cap": [
+   0.1,
+   0.3,
+   0.6
+  ]
+ },
+ "names": [
+  "TOM",
+  "TOM",
+  "MOT"
+ ],
+ "acts": [
+  "laugh",
+  "smile",
+  "wave"
+ ],
+ "fake": 3,
+ "clue": "name",
+ "reveal": "tall",
+ "title": "3 Boys Called Tom In The School At Night. One Is NOT Tom 😨 #shorts",
+ "hook": "Three boys called Tom wait in the school at night. One of them cannot even write the name.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three boys say that their name is Tom. One of them only copied it."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Read their names very carefully."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 BOYS",
+  "CALLED TOM"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT TOM"
+ ],
+ "look": [
+  "READ THEIR",
+  "NAMES"
+ ],
+ "answer": "NAME BACKWARDS"
+}

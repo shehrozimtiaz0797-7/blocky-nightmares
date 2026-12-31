@@ -1,0 +1,81 @@
+{
+ "id": "fk-park-grandpas",
+ "n": 13,
+ "ok": false,
+ "style": "fake",
+ "place": "park",
+ "cast": {
+  "shirt": [
+   0.32,
+   0.24,
+   0.14
+  ],
+  "pants": [
+   0.16,
+   0.15,
+   0.14
+  ],
+  "hair": [
+   0.7,
+   0.7,
+   0.72
+  ],
+  "size": 0.96,
+  "extra": [
+   "moustache",
+   "glasses"
+  ]
+ },
+ "acts": [
+  "smile",
+  "nod",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "shadow",
+ "reveal": "tall",
+ "title": "Grandpa And His 2 Brothers In The Park. One Is NOT Alive 😨 #shorts",
+ "hook": "Grandpa and his two brothers wait in the park at night. One of them has no shadow.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "park horror",
+  "grandpa horror"
+ ],
+ "shots": [
+  {
+   "text": "Grandpa and his two brothers are in the park at night. One of them is not alive."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is nodding."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "The lamp is right behind them. Look at their shadows."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "GRANDPA AND",
+  "HIS 2 BROTHERS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT ALIVE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR SHADOWS"
+ ],
+ "answer": "NO SHADOW"
+}

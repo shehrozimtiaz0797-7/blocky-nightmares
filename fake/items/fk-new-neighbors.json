@@ -1,0 +1,79 @@
+{
+ "id": "fk-new-neighbors",
+ "n": 18,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.2,
+   0.4,
+   0.18
+  ],
+  "pants": [
+   0.22,
+   0.17,
+   0.12
+  ],
+  "hair": [
+   0.3,
+   0.15,
+   0.05
+  ],
+  "extra": [
+   "glasses"
+  ]
+ },
+ "acts": [
+  "smile",
+  "wave",
+  "nod"
+ ],
+ "fake": 2,
+ "clue": "horns",
+ "reveal": "dark",
+ "title": "3 New Neighbors Came To Say Hello. One Is NOT A Neighbor 😨 #shorts",
+ "hook": "Three new neighbors came to say hello at night. One of them has a shadow that is not human.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "neighbor horror",
+  "shadow horror"
+ ],
+ "shots": [
+  {
+   "text": "Three new neighbors came to say hello tonight. One of them is not a neighbor."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Do not look at them. Look at their shadows."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 NEW",
+  "NEIGHBORS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT A NEIGHBOR"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SHADOWS"
+ ],
+ "answer": "THAT IS NO HUMAN SHADOW"
+}

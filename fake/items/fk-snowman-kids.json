@@ -1,0 +1,80 @@
+{
+ "id": "fk-snowman-kids",
+ "n": 20,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.12,
+   0.45,
+   0.2
+  ],
+  "pants": [
+   0.15,
+   0.12,
+   0.25
+  ],
+  "hair": [
+   0.55,
+   0.3,
+   0.08
+  ],
+  "size": 0.78,
+  "extra": [
+   "scarf"
+  ]
+ },
+ "acts": [
+  "laugh",
+  "wave",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "eyes",
+ "reveal": "lunge",
+ "title": "3 Kids Built A Snowman With Me. One NEVER Blinks 😨 #shorts",
+ "hook": "Three kids built a snowman with me at night. One of them never closes its eyes.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "winter horror",
+  "never blinks"
+ ],
+ "shots": [
+  {
+   "text": "Three kids built a snowman with me tonight. One of them is not a kid."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "Watch their eyes. One of them never blinks."
+  },
+  {
+   "text": "Did you find it?"
+  },
+  {
+   "text": "It's number one. And now, it knows that you know."
+  }
+ ],
+ "head": [
+  "3 KIDS IN",
+  "THE SNOW"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT A KID"
+ ],
+ "look": [
+  "WATCH",
+  "THEIR EYES"
+ ],
+ "answer": "NEVER BLINKS"
+}

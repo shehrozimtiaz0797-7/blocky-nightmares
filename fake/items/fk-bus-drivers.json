@@ -1,0 +1,85 @@
+{
+ "id": "fk-bus-drivers",
+ "n": 17,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.2,
+   0.42
+  ],
+  "pants": [
+   0.08,
+   0.09,
+   0.12
+  ],
+  "hair": [
+   0.07,
+   0.04,
+   0.02
+  ],
+  "cap": [
+   0.1,
+   0.18,
+   0.38
+  ],
+  "extra": [
+   "cap",
+   "badge"
+  ]
+ },
+ "acts": [
+  "nod",
+  "wave",
+  "stare"
+ ],
+ "fake": 1,
+ "clue": "feet",
+ "reveal": "lunge",
+ "title": "3 Bus Drivers At The Bus Stop At 2 AM. Check Their Feet 😨 #shorts",
+ "hook": "Three bus drivers wait at the stop at two in the morning. One of them wears his feet backwards.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "rainy night horror",
+  "who is not human"
+ ],
+ "shots": [
+  {
+   "text": "Three bus drivers are waiting at the bus stop at two in the morning. One of them is not a driver."
+  },
+  {
+   "text": "Number one is nodding."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is staring."
+  },
+  {
+   "text": "Look at their feet. One of them wears them backwards."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number one. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 BUS DRIVERS",
+  "AT 2 AM"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "FEET BACKWARDS"
+}
