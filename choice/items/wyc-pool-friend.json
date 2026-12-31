@@ -1,7 +1,7 @@
 {
  "id": "wyc-pool-friend",
  "n": 15,
- "ok": false,
+ "ok": true,
  "style": "wys_choice",
  "set": "pool",
  "sky": "day",
