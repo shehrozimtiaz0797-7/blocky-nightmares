@@ -1,0 +1,184 @@
+{
+ "id": "wyc-pool-friend",
+ "n": 15,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "pool",
+ "sky": "day",
+ "title": "Your Friend Is Sinking. Jump In, Wait Or Throw? 🏊 #shorts",
+ "hook": "Your friend is in trouble in the deep end. One of these choices can turn one rescue into two.",
+ "keywords": [
+  "water safety",
+  "pool safety",
+  "drowning",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Your friend is sinking in the deep end."
+  },
+  {
+   "text": "One. Jump in and grab them."
+  },
+  {
+   "text": "Two. Wait and see."
+  },
+  {
+   "text": "Three. Throw the life ring."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Jump in? Never go in yourself. One person is easier to save than two."
+  },
+  {
+   "text": "Wait and see? Do not wait. Get help right now."
+  },
+  {
+   "text": "Throw the ring. Shout for an adult. Then call for help."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "YOUR FRIEND",
+  "IS SINKING"
+ ],
+ "choices": [
+  [
+   "pool",
+   "JUMP IN"
+  ],
+  [
+   "chair",
+   "WAIT"
+  ],
+  [
+   "ring",
+   "THROW RING"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "JUMP IN?",
+   [
+    "NEVER GO IN",
+    "YOURSELF"
+   ]
+  ],
+  [
+   2,
+   "WAIT AND SEE?",
+   [
+    "DO NOT",
+    "WAIT"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. THROW THE RING",
+  "2. SHOUT FOR AN ADULT",
+  "3. CALL FOR HELP"
+ ],
+ "cues": [
+  0,
+  3,
+  7
+ ],
+ "note": "never go in the water yourself",
+ "focus": "swimmer",
+ "source": "https://www.cheshirefire.gov.uk/your-safety/water-safety/what-to-do-in-a-water-emergency/",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     1
+    ],
+    [
+     8.9,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "swimmer",
+   "at": 0.05,
+   "c": [
+    0.9,
+    0.97,
+    1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "swimmer",
+   "at": 2.4,
+   "c": [
+    0.9,
+    0.97,
+    1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "pool",
+   "at": 5.4,
+   "c": [
+    0.9,
+    0.97,
+    1
+   ]
+  },
+  {
+   "k": "splash",
+   "on": "swimmer",
+   "at": 7.15,
+   "c": [
+    0.9,
+    0.97,
+    1
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.35,
+     0
+    ],
+    [
+     5.45,
+     0.6
+    ],
+    [
+     5.9,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "sea",
+  "hits": [
+   [
+    5.42,
+    "plunge"
+   ],
+   [
+    7.15,
+    "plunge"
+   ]
+  ]
+ }
+}
