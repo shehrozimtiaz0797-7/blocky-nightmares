@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # the newest ledger, also when this run had to wait for another one (1 Jan 2027: double posts)
       - env: {BUFFER_API_KEY: "${{ secrets.WYS_BUFFER_API_KEY }}"}
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
