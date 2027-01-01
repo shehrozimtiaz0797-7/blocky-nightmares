@@ -3,7 +3,7 @@
  "n": 26,
  "ok": false,
  "style": "fake",
- "place": "street",
+ "place": "park",
  "cast": {
   "shirt": [
    0.5,
@@ -34,17 +34,17 @@
  "fake": 2,
  "clue": "float",
  "reveal": "dark",
- "title": "3 Sisters Wait At The Bus Stop At 2 AM. One Is NOT Standing 😨 #shorts",
- "hook": "Three sisters wait for the last bus at 2 AM. One of them does not touch the ground.",
+ "title": "3 Sisters Wait In The Dark Park At 2 AM. One Is NOT Standing 😨 #shorts",
+ "hook": "Three sisters wait on the park path at 2 AM. One of them does not touch the ground.",
  "keywords": [
   "find the fake",
   "spot the difference",
-  "bus stop horror",
+  "park horror",
   "family horror"
  ],
  "shots": [
   {
-   "text": "Three sisters wait for the last bus at 2 AM. One of them is not a sister."
+   "text": "Three sisters wait on the park path at 2 AM. One of them is not a sister."
   },
   {
    "text": "Number one is smiling."
@@ -66,8 +66,8 @@
   }
  ],
  "head": [
-  "3 SISTERS AT",
-  "THE BUS STOP"
+  "3 SISTERS IN",
+  "THE DARK PARK"
  ],
  "head2": [
   "ONE OF THEM IS",
