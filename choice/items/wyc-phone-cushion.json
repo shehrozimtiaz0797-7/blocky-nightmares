@@ -1,0 +1,242 @@
+{
+ "id": "wyc-phone-cushion",
+ "n": 19,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "living",
+ "title": "Your Phone Is Charging Under The Cushion. Hot! 📱 #shorts",
+ "hook": "Your phone is charging under the sofa cushion and it is getting hot. Where should it go?",
+ "keywords": [
+  "phone charging safety",
+  "battery fire",
+  "home safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Your phone is charging under the sofa cushion. It is getting hot."
+  },
+  {
+   "text": "One. Put it on the table."
+  },
+  {
+   "text": "Two. Keep it under the cushion."
+  },
+  {
+   "text": "Three. Put it by the heater."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Under the cushion? The heat has nowhere to go."
+  },
+  {
+   "text": "By the heater? Batteries do not like heat."
+  },
+  {
+   "text": "Take it out. Charge it on a table, from a wall outlet. Unplug it when it is full."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "YOUR PHONE",
+  "IS GETTING HOT"
+ ],
+ "choices": [
+  [
+   "phone",
+   "ON THE TABLE"
+  ],
+  [
+   "sofa",
+   "UNDER CUSHION"
+  ],
+  [
+   "heater",
+   "BY THE HEATER"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "UNDER THE CUSHION?",
+   [
+    "THE HEAT HAS",
+    "NOWHERE TO GO"
+   ]
+  ],
+  [
+   3,
+   "BY THE HEATER?",
+   [
+    "BATTERIES",
+    "HATE HEAT"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. ON A TABLE",
+  "2. WALL OUTLET",
+  "3. UNPLUG WHEN FULL"
+ ],
+ "cues": [
+  3,
+  9,
+  12
+ ],
+ "note": "never charge it on a bed, pillow or sofa",
+ "focus": "sofa",
+ "source": "https://www.dhses.ny.gov/tips-when-using-charging-maintaining-storing",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.2
+    ],
+    [
+     5,
+     0.3
+    ],
+    [
+     5.4,
+     0.9
+    ],
+    [
+     5.95,
+     0.9
+    ],
+    [
+     6,
+     0.4
+    ],
+    [
+     6.4,
+     1
+    ],
+    [
+     6.95,
+     1
+    ],
+    [
+     7,
+     0.2
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0.1
+    ],
+    [
+     4,
+     0.15
+    ],
+    [
+     5.35,
+     0.2
+    ],
+    [
+     5.5,
+     0.55
+    ],
+    [
+     5.95,
+     0.55
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "sofa",
+   "x": 150,
+   "dy": -20,
+   "w": 60,
+   "h": 260,
+   "p": [
+    [
+     5.33,
+     0
+    ],
+    [
+     5.42,
+     1.1
+    ],
+    [
+     5.95,
+     1.5
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.33,
+     0
+    ],
+    [
+     5.42,
+     0.6
+    ],
+    [
+     5.8,
+     0.1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.35,
+     0
+    ],
+    [
+     6.45,
+     0.5
+    ],
+    [
+     6.8,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    5.36,
+    "crack"
+   ],
+   [
+    6.4,
+    "crack"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "id": "wyc-home-alone-knock",
+ "n": 20,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "You Are Home Alone. Someone Knocks. What Now? 🚪 #shorts",
+ "hook": "You are home alone and someone knocks on the door. One of these three choices keeps you safe.",
+ "keywords": [
+  "home alone safety",
+  "stranger safety",
+  "kids safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "You are home alone. Someone knocks on the door."
+  },
+  {
+   "text": "One. Open the door."
+  },
+  {
+   "text": "Two. Shout that you are alone."
+  },
+  {
+   "text": "Three. Keep it shut and call a parent."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Open it? Never open the door when you are home alone."
+  },
+  {
+   "text": "Shout that you are alone? Never tell anyone you are alone."
+  },
+  {
+   "text": "Keep the door shut. Do not say you are alone. Call your parent."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "YOU ARE HOME ALONE.",
+  "SOMEONE KNOCKS."
+ ],
+ "choices": [
+  [
+   "door",
+   "OPEN IT"
+  ],
+  [
+   "window",
+   "SHOUT OUT"
+  ],
+  [
+   "phone",
+   "CALL A PARENT"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "OPEN IT?",
+   [
+    "NEVER OPEN",
+    "THE DOOR"
+   ]
+  ],
+  [
+   2,
+   "SHOUT OUT?",
+   [
+    "NEVER SAY",
+    "YOU ARE ALONE"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. KEEP IT SHUT",
+  "2. DO NOT SAY ALONE",
+  "3. CALL A PARENT"
+ ],
+ "cues": [
+  0,
+  4,
+  9
+ ],
+ "note": "keep doors and windows locked",
+ "focus": "door",
+ "source": "https://ncdps.gov/dps-services/safety-tips/children-staying-home-alone",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.25
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     5,
+     0.1
+    ],
+    [
+     5.4,
+     0.4
+    ],
+    [
+     5.9,
+     0.4
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     5.35,
+     0
+    ],
+    [
+     5.45,
+     0.5
+    ],
+    [
+     5.8,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    0.05,
+    "knock"
+   ],
+   [
+    0.45,
+    "knock"
+   ],
+   [
+    3.5,
+    "knock"
+   ],
+   [
+    5.4,
+    "creak"
+   ]
+  ]
+ }
+}
