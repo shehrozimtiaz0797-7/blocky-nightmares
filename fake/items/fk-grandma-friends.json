@@ -1,0 +1,83 @@
+{
+ "id": "fk-grandma-friends",
+ "n": 24,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.2,
+   0.35,
+   0.25
+  ],
+  "pants": [
+   0.2,
+   0.18,
+   0.2
+  ],
+  "hair": [
+   0.75,
+   0.75,
+   0.78
+  ],
+  "size": 0.92,
+  "extra": [
+   "bun",
+   "glasses",
+   "dress"
+  ]
+ },
+ "acts": [
+  "smile",
+  "stare",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "shadow",
+ "reveal": "lunge",
+ "title": "Grandma And 2 Friends Knock At Midnight. One Is NOT Alive 😨 #shorts",
+ "hook": "Grandma and her two friends knock on your door at midnight. One of them has no shadow.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "family horror",
+  "shadow horror"
+ ],
+ "shots": [
+  {
+   "text": "Grandma and her two friends knocked at midnight. One of them is not alive."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is staring."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Do not look at their faces. Look at their shadows."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number two. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "GRANDMA AND",
+  "2 FRIENDS"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT ALIVE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR SHADOWS"
+ ],
+ "answer": "NO SHADOW",
+ "she": true
+}

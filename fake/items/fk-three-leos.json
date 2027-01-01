@@ -1,0 +1,91 @@
+{
+ "id": "fk-three-leos",
+ "n": 27,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.1,
+   0.45,
+   0.2
+  ],
+  "pants": [
+   0.2,
+   0.2,
+   0.25
+  ],
+  "hair": [
+   0.6,
+   0.35,
+   0.12
+  ],
+  "cap": [
+   0.8,
+   0.15,
+   0.1
+  ],
+  "size": 0.82,
+  "extra": [
+   "cap",
+   "backpack"
+  ]
+ },
+ "names": [
+  "LEO",
+  "OEL",
+  "LEO"
+ ],
+ "acts": [
+  "laugh",
+  "stare",
+  "nod"
+ ],
+ "fake": 2,
+ "clue": "name",
+ "reveal": "lunge",
+ "title": "3 Boys Called Leo In The Rain. One Of Them Is LYING 😨 #shorts",
+ "hook": "Three boys in the rain say that their name is Leo. One of them cannot even write it.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "rain horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three boys say that their name is Leo. One of them is lying."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is staring."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Read their names very carefully."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 BOYS",
+  "CALLED LEO"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "IS LYING"
+ ],
+ "look": [
+  "READ THEIR",
+  "NAMES"
+ ],
+ "answer": "NAME BACKWARDS"
+}

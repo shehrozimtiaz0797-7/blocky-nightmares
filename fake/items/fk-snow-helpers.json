@@ -1,0 +1,80 @@
+{
+ "id": "fk-snow-helpers",
+ "n": 22,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.55,
+   0.08,
+   0.08
+  ],
+  "pants": [
+   0.1,
+   0.1,
+   0.12
+  ],
+  "hair": [
+   0.08,
+   0.05,
+   0.03
+  ],
+  "extra": [
+   "moustache",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "wave",
+  "nod",
+  "laugh"
+ ],
+ "fake": 2,
+ "clue": "breath",
+ "reveal": "tall",
+ "title": "3 Men Came To Help In The Snow. One Is NOT Breathing 😨 #shorts",
+ "hook": "Three men came to help you after the snow storm. One of them is not breathing.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "snow horror",
+  "winter horror"
+ ],
+ "shots": [
+  {
+   "text": "Three men came to help after the snow storm. One of them is not alive."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is nodding."
+  },
+  {
+   "text": "Number three is laughing."
+  },
+  {
+   "text": "It is freezing cold. Look at their breath."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 MEN IN",
+  "THE SNOW"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT ALIVE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR BREATH"
+ ],
+ "answer": "NO BREATH"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "fk-sled-kids",
+ "n": 28,
+ "ok": false,
+ "style": "fake",
+ "place": "snow",
+ "cast": {
+  "shirt": [
+   0.9,
+   0.4,
+   0.1
+  ],
+  "pants": [
+   0.1,
+   0.15,
+   0.35
+  ],
+  "hair": [
+   0.05,
+   0.03,
+   0.02
+  ],
+  "cap": [
+   0.1,
+   0.5,
+   0.7
+  ],
+  "size": 0.8,
+  "extra": [
+   "cap",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "laugh",
+  "point",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "prints",
+ "reveal": "tall",
+ "title": "3 Kids Came Back From Sledding. One Left NO Footprints 😨 #shorts",
+ "hook": "Three kids came back from sledding. Two of them walked here. One did not.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "snow horror",
+  "no footprints"
+ ],
+ "shots": [
+  {
+   "text": "Three kids came back from sledding. One of them did not walk here."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is pointing."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Look at the snow. One of them left no footprints."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 KIDS BACK",
+  "FROM SLEDDING"
+ ],
+ "head2": [
+  "ONE DID NOT",
+  "WALK HERE"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SNOW"
+ ],
+ "answer": "NO FOOTPRINTS"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "fk-three-emmas",
+ "n": 23,
+ "ok": false,
+ "style": "fake",
+ "place": "park",
+ "cast": {
+  "shirt": [
+   0.95,
+   0.75,
+   0.1
+  ],
+  "pants": [
+   0.1,
+   0.2,
+   0.45
+  ],
+  "hair": [
+   0.12,
+   0.06,
+   0.03
+  ],
+  "size": 0.8,
+  "extra": [
+   "tails",
+   "backpack"
+  ]
+ },
+ "names": [
+  "AMME",
+  "EMMA",
+  "EMMA"
+ ],
+ "acts": [
+  "wave",
+  "laugh",
+  "smile"
+ ],
+ "fake": 1,
+ "clue": "name",
+ "reveal": "dark",
+ "title": "3 Girls Called Emma In The Park. One Is NOT Emma 😨 #shorts",
+ "hook": "Three girls say that their name is Emma. One of them only copied the name.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "park horror",
+  "who is lying"
+ ],
+ "shots": [
+  {
+   "text": "Three girls say that their name is Emma. One of them only copied it."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is laughing."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "Read their names very carefully."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number one. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 GIRLS",
+  "CALLED EMMA"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT EMMA"
+ ],
+ "look": [
+  "READ THEIR",
+  "NAMES"
+ ],
+ "answer": "NAME BACKWARDS",
+ "she": true
+}

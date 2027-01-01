@@ -1,0 +1,81 @@
+{
+ "id": "fk-park-babysitters",
+ "n": 21,
+ "ok": false,
+ "style": "fake",
+ "place": "park",
+ "cast": {
+  "shirt": [
+   0.2,
+   0.5,
+   0.45
+  ],
+  "pants": [
+   0.15,
+   0.13,
+   0.2
+  ],
+  "hair": [
+   0.35,
+   0.18,
+   0.07
+  ],
+  "extra": [
+   "long",
+   "apron"
+  ]
+ },
+ "acts": [
+  "smile",
+  "wave",
+  "nod"
+ ],
+ "fake": 3,
+ "clue": "feet",
+ "reveal": "lunge",
+ "title": "3 Babysitters Wait In The Park At Night. Check Their Feet 😨 #shorts",
+ "hook": "Three babysitters wait for you in the dark park. Something is wrong with the feet of one of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "park horror",
+  "babysitter horror"
+ ],
+ "shots": [
+  {
+   "text": "Three babysitters are waiting for you in the park. One of them is not a babysitter."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is nodding."
+  },
+  {
+   "text": "Look at their feet. One of them wears them backwards."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number three. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 BABYSITTERS",
+  "IN THE PARK"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "FEET BACKWARDS",
+ "she": true
+}

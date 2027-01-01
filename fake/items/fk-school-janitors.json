@@ -1,0 +1,85 @@
+{
+ "id": "fk-school-janitors",
+ "n": 25,
+ "ok": false,
+ "style": "fake",
+ "place": "school",
+ "cast": {
+  "shirt": [
+   0.3,
+   0.35,
+   0.42
+  ],
+  "pants": [
+   0.2,
+   0.22,
+   0.3
+  ],
+  "hair": [
+   0.15,
+   0.1,
+   0.06
+  ],
+  "cap": [
+   0.15,
+   0.2,
+   0.35
+  ],
+  "extra": [
+   "cap",
+   "badge"
+  ]
+ },
+ "acts": [
+  "nod",
+  "point",
+  "smile"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "tall",
+ "title": "3 Janitors Clean The School At Night. One Has NO Reflection 😨 #shorts",
+ "hook": "Three janitors clean the school at night. The floor shines like a mirror, but not for one of them.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "school horror",
+  "janitor horror"
+ ],
+ "shots": [
+  {
+   "text": "Three janitors clean the school at night. One of them is not a janitor."
+  },
+  {
+   "text": "Number one is nodding."
+  },
+  {
+   "text": "Number two is pointing."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "The floor is like a mirror. One of them is missing in it."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 JANITORS",
+  "AT MIDNIGHT"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT THE",
+  "SHINY FLOOR"
+ ],
+ "answer": "NO REFLECTION"
+}

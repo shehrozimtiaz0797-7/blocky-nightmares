@@ -1,0 +1,82 @@
+{
+ "id": "fk-bus-sisters",
+ "n": 26,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.5,
+   0.2,
+   0.6
+  ],
+  "pants": [
+   0.12,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.55,
+   0.28,
+   0.1
+  ],
+  "size": 0.86,
+  "extra": [
+   "long",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "smile",
+  "cry",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "float",
+ "reveal": "dark",
+ "title": "3 Sisters Wait At The Bus Stop At 2 AM. One Is NOT Standing 😨 #shorts",
+ "hook": "Three sisters wait for the last bus at 2 AM. One of them does not touch the ground.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "bus stop horror",
+  "family horror"
+ ],
+ "shots": [
+  {
+   "text": "Three sisters wait for the last bus at 2 AM. One of them is not a sister."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is crying."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Look at their feet. One of them does not touch the ground."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number two. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 SISTERS AT",
+  "THE BUS STOP"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK UNDER",
+  "THEIR SHOES"
+ ],
+ "answer": "FLOATING",
+ "she": true
+}
