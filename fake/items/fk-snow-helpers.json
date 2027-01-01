@@ -1,7 +1,7 @@
 {
  "id": "fk-snow-helpers",
  "n": 22,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "snow",
  "cast": {

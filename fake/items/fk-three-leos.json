@@ -1,7 +1,7 @@
 {
  "id": "fk-three-leos",
  "n": 27,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "street",
  "cast": {
