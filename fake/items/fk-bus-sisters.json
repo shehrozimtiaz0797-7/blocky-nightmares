@@ -1,7 +1,7 @@
 {
  "id": "fk-bus-sisters",
  "n": 26,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "park",
  "cast": {
