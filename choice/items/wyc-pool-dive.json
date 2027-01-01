@@ -18,7 +18,7 @@
    "text": "You want to dive in head first. Is it deep enough?"
   },
   {
-   "text": "One. Just dive right in."
+   "text": "One. Just dive in here."
   },
   {
    "text": "Two. Check the sign first."
@@ -30,7 +30,7 @@
    "text": "Choose. Now."
   },
   {
-   "text": "Just dive in? In shallow water your head can hit the bottom."
+   "text": "Dive in here? In shallow water your head can hit the bottom."
   },
   {
    "text": "Run and jump? Never run by the pool. You can slip."
@@ -48,8 +48,8 @@
  ],
  "choices": [
   [
-   "pool",
-   "DIVE IN"
+   "ladder",
+   "DIVE IN HERE"
   ],
   [
    "sign",
@@ -64,7 +64,7 @@
  "wrong": [
   [
    1,
-   "JUST DIVE IN?",
+   "DIVE IN HERE?",
    [
     "YOUR HEAD CAN",
     "HIT THE BOTTOM"
@@ -90,7 +90,7 @@
   8
  ],
  "note": "never dive into the shallow end",
- "focus": "pool",
+ "focus": "ladder",
  "source": "https://www.healthychildren.org/English/safety-prevention/at-play/pages/Swimming-Pool-Safety.aspx",
  "fx": [
   {
@@ -108,7 +108,7 @@
   },
   {
    "k": "splash",
-   "on": "pool",
+   "on": "ladder",
    "at": 5.4,
    "c": [
     0.9,
@@ -148,16 +148,6 @@
      0
     ]
    ]
-  },
-  {
-   "k": "splash",
-   "on": "sign",
-   "at": 7.75,
-   "c": [
-    0.9,
-    0.97,
-    1
-   ]
   }
  ],
  "snd": {
@@ -170,11 +160,11 @@
    [
     6.38,
     "clang"
-   ],
-   [
-    7.75,
-    "plunge"
    ]
   ]
- }
+ },
+ "rfocus": [
+  "ladder",
+  1.6
+ ]
 }
