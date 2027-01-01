@@ -1,0 +1,242 @@
+{
+ "id": "wyc-heater-curtain",
+ "n": 16,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "living",
+ "title": "Your Heater Is Next To The Curtain. What Now? 🔥 #shorts",
+ "hook": "It is freezing and your heater is right next to the curtain. Only one of these choices keeps the room safe.",
+ "keywords": [
+  "space heater safety",
+  "home fire safety",
+  "winter safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "It is freezing. Your heater is right next to the curtain."
+  },
+  {
+   "text": "One. Move it far away."
+  },
+  {
+   "text": "Two. Cover it with your blanket."
+  },
+  {
+   "text": "Three. Plug your phone into its strip."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Your blanket? A blanket on a heater can catch fire."
+  },
+  {
+   "text": "The same strip? A heater needs its own wall outlet."
+  },
+  {
+   "text": "Move it three feet away from anything that can burn. Turn it off before bed."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "YOUR HEATER IS",
+  "BY THE CURTAIN"
+ ],
+ "choices": [
+  [
+   "heater",
+   "MOVE IT AWAY"
+  ],
+  [
+   "sofa",
+   "BLANKET ON IT"
+  ],
+  [
+   "strip",
+   "PLUG IN MORE"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "YOUR BLANKET?",
+   [
+    "IT CAN",
+    "CATCH FIRE"
+   ]
+  ],
+  [
+   3,
+   "THE SAME STRIP?",
+   [
+    "IT NEEDS ITS",
+    "OWN OUTLET"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. MOVE IT AWAY",
+  "2. 3 FEET FROM THINGS",
+  "3. OFF BEFORE BED"
+ ],
+ "cues": [
+  0,
+  2,
+  10
+ ],
+ "note": "plug it straight into the wall",
+ "focus": "heater",
+ "source": "https://www.usfa.fema.gov/downloads/pdf/publications/heater_fire_safety_card.pdf",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.6
+    ],
+    [
+     5,
+     0.8
+    ],
+    [
+     5.4,
+     1.2
+    ],
+    [
+     5.95,
+     1.1
+    ],
+    [
+     6,
+     0.7
+    ],
+    [
+     8.9,
+     0.2
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0.08
+    ],
+    [
+     4,
+     0.12
+    ],
+    [
+     5.35,
+     0.2
+    ],
+    [
+     5.5,
+     0.6
+    ],
+    [
+     5.95,
+     0.6
+    ],
+    [
+     6,
+     0.15
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "heater",
+   "dy": 40,
+   "w": 70,
+   "h": 300,
+   "p": [
+    [
+     5.33,
+     0
+    ],
+    [
+     5.42,
+     1.3
+    ],
+    [
+     5.95,
+     1.7
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.33,
+     0
+    ],
+    [
+     5.42,
+     0.7
+    ],
+    [
+     5.8,
+     0.1
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     6.3,
+     0
+    ],
+    [
+     6.5,
+     0.6
+    ],
+    [
+     6.55,
+     0
+    ],
+    [
+     6.62,
+     0.6
+    ],
+    [
+     6.7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    5.36,
+    "boom"
+   ],
+   [
+    6.5,
+    "crack"
+   ]
+  ]
+ }
+}

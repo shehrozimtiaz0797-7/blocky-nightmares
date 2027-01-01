@@ -416,8 +416,54 @@ def pool():
         for i in range(14):a=2*math.pi*i/14;ball((sx+.38*math.cos(a),sy+.30*math.sin(a),-.11),(.12,.08,.035),mat('fo',(.95,.97,.98),.6),'swimmer',sub=2,rough=.3)
     light('SUN',(-10,-6,14),4.2,(1,.95,.86),.03,(0,6,0));light('AREA',(0,-2,6),60,(.70,.82,1),6,(0,4,0))
     cam((0,-.45,1.62),(0,6.5,.05),17.5)
-TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks','pool','ring','ladder','chair','sign','swimmer']
-PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3),(.75,1,1),(1,.75,1),(1,1,.75)]
+def living():
+    DMAX[0]=6;alt=MODE=='alt';world((.05,.07,.13),.30);WL=mat('wl',(.40,.33,.26),.9,c2=(.35,.29,.23),cs=2);FL=mat('fl',(.30,.18,.09),.45,c2=(.21,.12,.06),cs=6);WH=mat('wh',(.66,.63,.58),.55);WD=mat('wd',(.26,.15,.07),.5,c2=(.18,.10,.05),cs=9);BR=mat('br',(.6,.48,.22),.25,1);BK=mat('bk',(.02,.02,.022),.4)
+    box((0,2,-.02),(5,7,.04),FL,None,0);box((0,4.0,1.4),(5,.06,2.8),WL,None,0);box((-1.95,2,1.4),(.06,7,2.8),WL,None,0);box((1.95,2,1.4),(.06,7,2.8),WL,None,0);box((0,2,2.72),(5,7,.05),WH,None,0);box((0,3.96,.07),(4,.04,.14),WH,None,.008)
+    # tall window, snowy night, long curtains to the floor, right half of the far wall
+    box((.72,3.97,1.45),(1.20,.07,1.70),WH,'window',.01);box((.72,3.93,1.45),(1.08,.02,1.58),mat('gl',(.01,.02,.05),.06,em=.6,ec=(.12,.18,.36)),'window',0)
+    for i in range(26):box((.72+R.uniform(-.5,.5),3.918,.70+R.uniform(0,1.5)),(.010,.003,.010),mat('sn',(1,1,1),.5,em=2.5),'window',0)
+    box((.72,3.91,1.45),(.045,.04,1.58),WH,'window');box((.72,3.91,1.45),(1.08,.04,.045),WH,'window')
+    CU=mat('cu',(.55,.12,.10),.95,c2=(.42,.08,.07),cs=8,bump=.3,sc_=80)
+    for sd in(-1,1):
+        x0=.72+sd*.66;mesh([(x0+sd*.05*i,3.86-.07*(i%2),z) for i in range(10) for z in(2.40,.02)],[(2*i,2*i+2,2*i+3,2*i+1) for i in range(9)],CU,'curtain',.014,smooth=True)
+    tube([(-.05,3.84,2.42),(1.55,3.84,2.42)],.016,BR)
+    # space heater on the floor, right next to the right curtain, glowing bars
+    HX,HY=1.28,3.58;HM=mat('hm',(.78,.76,.72),.35,.3)
+    box((HX,HY,.27),(.40,.20,.46),HM,'heater',.03);box((HX,HY,.03),(.50,.30,.04),BK,'heater',.01)
+    box((HX,HY-.102,.29),(.32,.01,.32),BK,'heater',.004)
+    GLO=mat('glo',(1,.25,.05),.5,em=14 if alt else 7,ec=(1,.28,.05))
+    for k in range(5):box((HX,HY-.108,.17+k*.06),(.29,.012,.018),GLO,'heater',.004)
+    cyl((HX+.14,HY-.11,.49),.018,.02,BK,'heater',.003,(math.pi/2,0,0))
+    # power strip on the floor in front, white, with plugs and a red switch, cords to the heater and the lamp
+    SX,SY=.82,2.05;PS=mat('ps',(.90,.89,.86),.35)
+    box((SX,SY,.025),(.46,.085,.045),PS,'strip',.012);box((SX-.19,SY,.052),(.045,.045,.012),mat('rs',(.9,.08,.05),.4,em=1.5,ec=(1,.1,.05)),'strip',.004)
+    for k in range(3):box((SX-.06+k*.11,SY,.062),(.05,.05,.035),BK,'strip',.006)
+    CO=mat('co',(.04,.04,.045),.5)
+    tube([(SX+.16,SY,.03),(SX+.35,SY+.5,.012),(HX-.05,HY-.5,.012),(HX,HY+.05,.02)],.008,CO,'strip');tube([(SX+.05,SY,.03),(SX-.2,SY+.6,.012),(-.6,3.0,.012),(-1.55,3.55,.02)],.007,CO)
+    # sofa along the left wall, facing right, a folded blanket on it
+    SO=mat('so',(.16,.28,.30),.9,c2=(.12,.22,.24),cs=5,bump=.35,sc_=90);SX2=-1.45
+    box((SX2,2.3,.24),(.90,2.1,.30),SO,'sofa',.05);box((SX2-.35,2.3,.62),(.22,2.1,.60),SO,'sofa',.08)
+    for y in(1.30,3.30):box((SX2,y,.42),(.92,.22,.40),SO,'sofa',.08)
+    for y in(1.82,2.78):box((SX2+.06,y,.45),(.74,.92,.14),SO,'sofa',.06)
+    box((SX2+.05,2.95,.56),(.55,.42,.09),mat('bl',(.85,.72,.40),.95,c2=(.70,.52,.25),cs=14,bump=.4,sc_=120),'sofa',.04)
+    for x,y in((SX2-.35,1.3),(SX2+.35,1.3),(SX2-.35,3.3),(SX2+.35,3.3)):cyl((x,y,.045),.03,.09,WD,'sofa')
+    # low coffee table in the middle with a burning candle and a phone
+    for x,y in((-.55,1.85),(.15,1.85),(-.55,2.45),(.15,2.45)):box((x,y,.19),(.05,.05,.38),WD,None,.006)
+    box((-.20,2.15,.40),(.86,.72,.045),WD,None,.01)
+    CX,CY=-.32,2.02;cyl((CX,CY,.50),.045,.16,mat('wx',(.93,.90,.82),.6),'candle',.006);tube([(CX,CY,.58),(CX,CY,.605)],.0025,BK,'candle')
+    ball((CX,CY,.635),(.016,.016,.040),mat('fla',(1,.7,.25),.5,em=40,ec=(1,.62,.20)),'candle',sub=3);ball((CX,CY,.625),(.008,.008,.016),mat('flb',(.6,.8,1),.5,em=20,ec=(.5,.7,1)),'candle',sub=2)
+    box((.02,2.25,.428),(.085,.165,.010),mat('ph',(.01,.01,.012),.1),'phone',.008,(0,0,-.5));box((.02,2.25,.4345),(.076,.150,.001),mat('phs',(.05,.08,.12),.1,em=1.6,ec=(.45,.65,.95)),'phone',.006,(0,0,-.5))
+    # floor lamp in the far left corner, rug, picture, little plant
+    tube([(-1.55,3.55,0),(-1.55,3.55,1.55)],.014,BR,'lamp');cyl((-1.55,3.55,.015),.14,.03,BR,'lamp');lathe([(.10,1.50),(.20,1.78),(.19,1.78),(.09,1.50)],(-1.55,3.55,0),mat('ls',(.9,.75,.45),.8,em=1.5,ec=(1,.68,.32)),'lamp')
+    v=[(-.20+1.05*math.cos(a),2.35+.75*math.sin(a),.006) for a in [2*math.pi*i/40 for i in range(40)]];mesh(v,[tuple(range(40))],mat('rug',(.42,.36,.30),1,bump=.7,sc_=180))
+    box((-.85,3.955,1.55),(.55,.02,.42),WD,None,.004);box((-.85,3.94,1.55),(.47,.01,.35),mat('pic',(.35,.45,.55),.6,c2=(.2,.3,.25),cs=4),None,0)
+    cyl((-.02,3.75,.16),.10,.30,mat('pot',(.55,.30,.20),.7),None,.01,r2=.08);ball((-.02,3.75,.50),(.20,.20,.24),mat('lv',(.08,.22,.08),.8),None,sub=3,rough=.4)
+    k=.45 if alt else 1;light('POINT',(-1.55,3.55,1.62),26*k,(1,.70,.38),.10);light('AREA',(.72,3.75,1.5),12,(.35,.52,1),1.0,(.1,1.2,.2));light('AREA',(0,.6,2.6),18*k,(.80,.80,.95),1.5,(0,2.8,.6))
+    light('POINT',(CX,CY,.66),1.2,(1,.6,.25),.02);light('POINT',(HX,HY-.35,.32),5 if alt else 2.5,(1,.35,.08),.10)
+    if alt:light('POINT',(1.12,3.66,.42),10,(1,.30,.06),.12);light('AREA',(0,-.6,2.3),4,(1,.45,.25),1,(0,2,.6))
+    cam((.02,-.72,1.62),(.05,2.9,.92),17.5)
+TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks','pool','ring','ladder','chair','sign','swimmer','heater','curtain','sofa','strip','candle']
+PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3),(.75,1,1),(1,.75,1),(1,1,.75),(.25,.5,0),(.5,.25,1),(1,.5,.25),(.25,1,.5),(.5,0,.25)]
 def emis(c):
     m=bpy.data.materials.new('x');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(*c,1);u=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],u.inputs[0]);return m
 if __name__=='__main__':

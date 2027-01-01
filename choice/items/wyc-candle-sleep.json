@@ -1,0 +1,255 @@
+{
+ "id": "wyc-candle-sleep",
+ "n": 18,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "living",
+ "title": "You Are Falling Asleep. The Candle Is Still Lit 🕯️ #shorts",
+ "hook": "Your eyes are closing and the candle is still burning. Only one of these three choices is safe.",
+ "keywords": [
+  "candle safety",
+  "home fire safety",
+  "fire prevention",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "You are falling asleep. The candle is still burning."
+  },
+  {
+   "text": "One. Sleep. It is only small."
+  },
+  {
+   "text": "Two. Put it by the curtain."
+  },
+  {
+   "text": "Three. Blow it out."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Sleep? A candle can start a fire while you sleep."
+  },
+  {
+   "text": "By the curtain? Keep it far from anything that burns."
+  },
+  {
+   "text": "Blow it out. Every time you sleep or leave the room. Keep it a foot from things that burn."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "THE CANDLE IS",
+  "STILL BURNING"
+ ],
+ "choices": [
+  [
+   "sofa",
+   "SLEEP"
+  ],
+  [
+   "curtain",
+   "BY THE CURTAIN"
+  ],
+  [
+   "candle",
+   "BLOW IT OUT"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "JUST SLEEP?",
+   [
+    "IT CAN START",
+    "A FIRE"
+   ]
+  ],
+  [
+   2,
+   "BY THE CURTAIN?",
+   [
+    "CURTAINS",
+    "CAN BURN"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. BLOW IT OUT",
+  "2. BEFORE SLEEP",
+  "3. 1 FOOT FROM THINGS"
+ ],
+ "cues": [
+  0,
+  3,
+  11
+ ],
+ "note": "in a power cut use a flashlight, not a candle",
+ "focus": "candle",
+ "source": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0.3
+    ],
+    [
+     5,
+     0.4
+    ],
+    [
+     6.3,
+     0.6
+    ],
+    [
+     6.5,
+     1.2
+    ],
+    [
+     6.95,
+     1.1
+    ],
+    [
+     7,
+     0.3
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.35
+    ],
+    [
+     0.6,
+     0.1
+    ],
+    [
+     5,
+     0.1
+    ],
+    [
+     5.4,
+     0.55
+    ],
+    [
+     5.9,
+     0.6
+    ],
+    [
+     6,
+     0.05
+    ],
+    [
+     7.2,
+     0
+    ],
+    [
+     7.5,
+     0.15
+    ],
+    [
+     7.9,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     6.3,
+     0
+    ],
+    [
+     6.5,
+     0.5
+    ],
+    [
+     6.95,
+     0.55
+    ],
+    [
+     7,
+     0.05
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "fire",
+   "on": "curtain",
+   "x": 863,
+   "dy": 210,
+   "w": 65,
+   "h": 380,
+   "p": [
+    [
+     6.33,
+     0
+    ],
+    [
+     6.45,
+     1.3
+    ],
+    [
+     6.95,
+     1.7
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     6.33,
+     0
+    ],
+    [
+     6.45,
+     0.7
+    ],
+    [
+     6.8,
+     0.1
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    6.36,
+    "boom"
+   ]
+  ]
+ }
+}
