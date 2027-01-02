@@ -1,0 +1,19 @@
+name: Duskville on TikTok
+# Films of empire-maps-pipeline/dusk; touches nothing of Blocky Nightmares or Would You Survive.
+on:
+  schedule:
+    - cron: "9 6,16,21 * * *"
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: dusk-tiktok}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}   # the newest ledger, also when this run had to wait for another one (1 Jan 2027: double posts)
+      - env: {BUFFER_API_KEY: "${{ secrets.WYS_BUFFER_API_KEY }}"}
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          python3 blocky/dusk_tiktok.py
