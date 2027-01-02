@@ -1,7 +1,7 @@
 {
  "id": "fk-big-brothers",
  "n": 34,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "street",
  "cast": {
