@@ -20,6 +20,7 @@ Owner: "bs yehi style lagao ab sy wys par isi time par old na chaly ab". Phone s
 | sea (sky day) | beach, rocks, side (buoys along the shore) | darker |
 | pool (sky day) | pool (the water), ring (life ring on a post), ladder, chair, sign (3 FT marks), swimmer (only with alt = 1) | a friend in trouble in the deep end |
 | living | heater (glowing, by the right curtain), curtain (both, use "x": 863 for the right one), sofa (with a blanket), strip (power strip on the floor), candle (on the table), phone, lamp, window | warmer, dimmer, the heater glows more |
+| shore (sky day) | shore (wet sand at the water's edge), hill (green hill with a HIGH GROUND sign), tower (lifeguard tower), log (driftwood), rocks (in the water, right) | the sea has drained far out |
 | car | own film (choice/car_film.py), only for the sinking car | |
 
 ## An item: `choice/items/wyc-NAME.json` (copy the nearest one)

@@ -1,0 +1,180 @@
+{
+ "id": "wyc-pan-handle",
+ "n": 21,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "kitchen",
+ "title": "The Pan Handle Sticks Out. What Do You Do? 🍳 #shorts",
+ "hook": "The pan handle sticks out and your little brother runs into the kitchen. Only one of these choices keeps him safe.",
+ "keywords": [
+  "kitchen safety",
+  "cooking safety",
+  "kids safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The pan handle sticks out. Your little brother runs in."
+  },
+  {
+   "text": "One. Turn the handle in."
+  },
+  {
+   "text": "Two. Turn it up and go play."
+  },
+  {
+   "text": "Three. Let him stand by the stove."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Go play? Stand by your pan. If you leave, turn it off."
+  },
+  {
+   "text": "By the stove? Kids stay three feet away from a hot stove."
+  },
+  {
+   "text": "Turn the handle to the back. Stay by the pan. Keep kids three feet away."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "THE HANDLE",
+  "STICKS OUT"
+ ],
+ "choices": [
+  [
+   "pan",
+   "TURN HANDLE IN"
+  ],
+  [
+   "knob",
+   "TURN UP AND GO"
+  ],
+  [
+   "towel",
+   "LET HIM STAND HERE"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "TURN UP AND GO?",
+   [
+    "STAND BY",
+    "YOUR PAN"
+   ]
+  ],
+  [
+   3,
+   "STAND HERE?",
+   [
+    "KIDS STAY",
+    "3 FEET AWAY"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. HANDLE TO THE BACK",
+  "2. STAY BY THE PAN",
+  "3. KIDS 3 FEET AWAY"
+ ],
+ "cues": [
+  0,
+  6,
+  10
+ ],
+ "note": "leaving the kitchen? turn the burner off",
+ "focus": "pan",
+ "source": "https://www.usfa.fema.gov/downloads/fief/handouts/fief_cooking_safety_flyer.pdf",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0.1
+    ],
+    [
+     5.2,
+     0.1
+    ],
+    [
+     5.6,
+     0.45
+    ],
+    [
+     5.95,
+     0.5
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     8.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     6.35,
+     0
+    ],
+    [
+     6.45,
+     0.5
+    ],
+    [
+     6.8,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    0.05,
+    "clang"
+   ],
+   [
+    6.4,
+    "clang"
+   ]
+  ]
+ }
+}

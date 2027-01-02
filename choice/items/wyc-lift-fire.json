@@ -1,0 +1,216 @@
+{
+ "id": "wyc-lift-fire",
+ "n": 25,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "lift",
+ "title": "Fire Alarm While You Are In The Elevator 🚨 #shorts",
+ "hook": "The fire alarm rings while you are in the elevator. Only one of these choices gets you out safely.",
+ "keywords": [
+  "fire safety",
+  "elevator safety",
+  "fire escape",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "The fire alarm rings. You are in the elevator."
+  },
+  {
+   "text": "One. Get out. Take the stairs."
+  },
+  {
+   "text": "Two. Ride it down."
+  },
+  {
+   "text": "Three. Climb out of the hatch."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Ride it down? In a fire, an elevator can stop working."
+  },
+  {
+   "text": "The hatch? Outside there are cables and a deep fall."
+  },
+  {
+   "text": "Get out at the next floor. Take the stairs all the way down. Then go outside."
+  },
+  {
+   "text": "Did you pick number one?"
+  }
+ ],
+ "head": [
+  "FIRE ALARM",
+  "IN THE ELEVATOR"
+ ],
+ "choices": [
+  [
+   "doors",
+   "GET OUT, STAIRS"
+  ],
+  [
+   "panel",
+   "RIDE IT DOWN"
+  ],
+  [
+   "hatch",
+   "CLIMB OUT TOP"
+  ]
+ ],
+ "right": 1,
+ "wrong": [
+  [
+   2,
+   "RIDE IT DOWN?",
+   [
+    "IT CAN STOP",
+    "IN A FIRE"
+   ]
+  ],
+  [
+   3,
+   "THE HATCH?",
+   [
+    "CABLES AND",
+    "A DEEP FALL"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. GET OUT",
+  "2. TAKE THE STAIRS",
+  "3. GO OUTSIDE"
+ ],
+ "cues": [
+  0,
+  6,
+  13
+ ],
+ "note": "in a fire, always the stairs",
+ "focus": "doors",
+ "source": "https://www.usfa.fema.gov/blog/protecting-people-who-live-or-work-in-high-rises/",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0.5
+    ],
+    [
+     0.3,
+     0.25
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     5,
+     0.35
+    ],
+    [
+     5.5,
+     0.9
+    ],
+    [
+     5.95,
+     0.9
+    ],
+    [
+     6,
+     0.35
+    ],
+    [
+     7,
+     0.25
+    ],
+    [
+     8.9,
+     0.1
+    ]
+   ]
+  },
+  {
+   "k": "smoke",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     5.3,
+     0
+    ],
+    [
+     5.7,
+     0.35
+    ],
+    [
+     5.95,
+     0.4
+    ],
+    [
+     6,
+     0.05
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.35,
+     0
+    ],
+    [
+     5.45,
+     1.0
+    ],
+    [
+     5.9,
+     0.2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.45,
+     0
+    ],
+    [
+     6.5,
+     0.8
+    ],
+    [
+     6.8,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "alarm",
+  "hits": [
+   [
+    5.45,
+    "boom"
+   ],
+   [
+    6.45,
+    "creak"
+   ]
+  ]
+ }
+}

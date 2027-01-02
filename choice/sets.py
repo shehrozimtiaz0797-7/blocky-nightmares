@@ -462,8 +462,74 @@ def living():
     light('POINT',(CX,CY,.66),1.2,(1,.6,.25),.02);light('POINT',(HX,HY-.35,.32),5 if alt else 2.5,(1,.35,.08),.10)
     if alt:light('POINT',(1.12,3.66,.42),10,(1,.30,.06),.12);light('AREA',(0,-.6,2.3),4,(1,.45,.25),1,(0,2,.6))
     cam((.02,-.72,1.62),(.05,2.9,.92),17.5)
-TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks','pool','ring','ladder','chair','sign','swimmer','heater','curtain','sofa','strip','candle']
-PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3),(.75,1,1),(1,.75,1),(1,1,.75),(.25,.5,0),(.5,.25,1),(1,.5,.25),(.25,1,.5),(.5,0,.25)]
+def shore():
+    'standing on a beach: the sea ahead and right, a green hill with a path and a sign on the left, a lifeguard tower, a driftwood log. alt = the sea has drained far out (tsunami sign)'
+    DMAX[0]=80;alt=MODE=='alt';world((.45,.64,.88),.9 if not alt else .6)
+    SA=mat('sa2',(.78,.64,.44),.95,c2=(.70,.56,.38),cs=.6,bump=.2,sc_=40);WS=mat('ws2',(.42,.34,.24),.35,c2=(.36,.29,.21),cs=.8,bump=.1,sc_=30);GS=mat('gs2',(.20,.36,.12),.9,c2=(.28,.42,.16),cs=.9,bump=.5,sc_=25)
+    SE=mat('se2',(.03,.24,.30),.06,c2=(.02,.17,.24),cs=.35,bump=.25,sc_=6);FO=mat('fo2',(.93,.96,.97),.7);WT=mat('wt2',(.90,.88,.84),.6);RD=mat('rd2',(.82,.12,.06),.6)
+    hl=lambda x,y:max(0,-x-2.6-.05*y)
+    hs=lambda x,y:.02*noise.noise(Vector((x*.6,y*.6,1)))+min(9,.9*hl(x,y)**1.2)+.12*noise.noise(Vector((x*.3,y*.3,5)))*min(1,hl(x,y))
+    ex=lambda y:(7.0 if alt else 1.6)-.20*y   # the water's edge: land left of it, sea right of it
+    # dry sand (ends at the hill foot) and the grassy hill
+    DL=5.4 if alt else 1.2;v=[];nx,ny=30,80
+    for j in range(ny+1):
+        y=-3+93*(j/ny)**1.3
+        for i in range(nx+1):x=-3.5+(ex(y)-DL+.02+3.5)*i/nx;v.append((x,y,hs(x,y)))
+    mesh(v,[(j*(nx+1)+i,j*(nx+1)+i+1,(j+1)*(nx+1)+i+1,(j+1)*(nx+1)+i) for j in range(ny) for i in range(nx)],SA,smooth=True)
+    v=[];nx,ny=40,60
+    for i in range(nx+1):
+        for j in range(ny+1):x=-30+26.4*i/nx;y=-3+93*(j/ny)**1.3;v.append((x,y,hs(x,y)))
+    mesh(v,[(i*(ny+1)+j,(i+1)*(ny+1)+j,(i+1)*(ny+1)+j+1,i*(ny+1)+j+1) for i in range(nx) for j in range(ny)],GS,'hill',smooth=True)
+    # a light path up the hill and a post with a sign
+    PT=mat('pt2',(.70,.60,.44),.95);v=[]
+    for i in range(31):
+        q=i/30;y=4.5+q*10;x=-3.0-q*6
+        for d in(-.45,.45):v.append((x+d*.3,y+d,hs(x+d*.3,y+d)+.03))
+    mesh(v,[(2*i,2*i+1,2*i+3,2*i+2) for i in range(30)],PT,'hill',smooth=True)
+    sx_,sy_=-2.3,6.2;z=hs(sx_,sy_);WDp=mat('wdp',(.35,.22,.12),.8);tube([(sx_,sy_,z-.2),(sx_,sy_,z+2.2)],.06,WDp,'hill')
+    box((sx_+.05,sy_-.07,z+1.95),(1.5,.05,.5),mat('sg2',(.08,.32,.62),.5),'hill',.02,(0,0,-.25));TX=mat('tx2',(.97,.97,.95),.5)
+    text('HIGH GROUND',(sx_+.05-.015,sy_-.125,z+1.95),.18,TX,(math.pi/2,0,-.25),'hill')
+    # wet sand next to the water, foam line, the sea
+    v=[];n=80;D=(0,1.5,3,4.5,5.4) if alt else (0,.6,1.2)
+    for i in range(n+1):
+        y=-3+93*(i/n)**1.3;x0=ex(y)
+        for d in D:x=x0-D[-1]+d;v.append((x,y,hs(x,y)+.012))
+    k=len(D);mesh(v,[(i*k+j,i*k+j+1,(i+1)*k+j+1,(i+1)*k+j) for i in range(n) for j in range(k-1)],WS,'shore',smooth=True)
+    if alt:
+        for i in range(24):y=R.uniform(1,22);x=ex(y)-R.uniform(.5,5);ball((x,y,.01),(R.uniform(.2,.7),R.uniform(.3,1.0),.01),mat('pd%d'%(i%3),(.30,.42,.46),.05),'shore',sub=3,rough=.3)
+        for i in range(30):y=R.uniform(1,22);x=ex(y)-R.uniform(.3,5);ball((x,y,.03),(R.uniform(.06,.22),R.uniform(.06,.2),R.uniform(.04,.1)),mat('rkk',(.22,.20,.18),.85),'shore',sub=2,rough=.4)
+    tube([(ex(y)+.04*math.sin(y*2.1),y,.05) for y in [-3+93*(i/160)**1.3 for i in range(161)]],.06,FO,'shore')
+    wv=lambda x,y:.05*math.sin(x*1.3+y*.2)+.03*noise.noise(Vector((x*.8,y*.8,2)))
+    v=[];nx,ny=80,90
+    for j in range(ny+1):
+        y=-3+93*(j/ny)**1.3
+        for i in range(nx+1):x=ex(y)+120*(i/nx)**1.5;v.append((x,y,wv(x,y)-.02))
+    mesh(v,[(j*(nx+1)+i,j*(nx+1)+i+1,(j+1)*(nx+1)+i+1,(j+1)*(nx+1)+i) for j in range(ny) for i in range(nx)],SE,smooth=True)
+    for r_ in((2.2,4.8,8.5,14) if not alt else (3,8)):
+        v=[]
+        for i in range(61):y=-3+70*(i/60)**1.3;x=ex(y)+r_+.5*math.sin(y*.5+r_);v+=[(x,y,.06),(x+.35+.03*r_,y,.08)]
+        mesh(v,[(2*i,2*i+2,2*i+3,2*i+1) for i in range(60)],FO,None,.03,smooth=True)
+    # rocks in the water on the right, where the waves break
+    RK=mat('rk2',(.20,.19,.18),.85,bump=.8,sc_=2,c2=(.12,.11,.11),cs=.7)
+    for i in range(12):q=i/11;y=9+q*6+R.uniform(-.6,.6);x=ex(y) if alt else 1.6-.20*y;x+=2.6+R.uniform(-.4,1.4)+q*1.5;s_=R.uniform(.45,.9)*(1+q*.4);ball((x,y,.1*s_),(s_,s_*.8,s_*R.uniform(.6,1)),RK,'rocks',sub=4,rough=.5,rs=1.6)
+    for i in range(8 if not alt else 0):y=9+i*.8;x=1.6-.20*y+2.2;ball((x,y,.2),(.3,R.uniform(.5,1),R.uniform(.15,.4)),FO,None,sub=3,rough=.5)
+    # driftwood log lying on the sand near the water
+    LG=mat('lg2',(.55,.46,.36),.9,bump=.7,sc_=14,c2=(.45,.37,.28),cs=3);lx,ly=-.2,4.6
+    tube([(lx+.55,ly-1.3,.24),(lx,ly,.30),(lx-.6,ly+1.5,.22)],.25,LG,'log',r2=.17);tube([(lx+.1,ly+.3,.35),(lx+.5,ly+.6,.62)],.07,LG,'log',r2=.04)
+    # lifeguard tower, further along the beach
+    x,y=-1.5,11.0;z=hs(x,y)
+    for a in(-1,1):
+        for b in(-1,1):tube([(x+a*.75,y+b*.65,z-.2),(x+a*.55,y+b*.5,z+2.0)],.07,WT,'tower')
+    box((x,y,z+2.05),(1.5,1.3,.12),WT,'tower',.02);box((x,y,z+2.6),(1.4,1.2,1.0),WT,'tower',.03);box((x,y-.62,z+2.7),(.9,.02,.45),mat('tw2',(.10,.14,.18),.2),'tower',.01);box((x,y,z+3.2),(1.8,1.6,.16),RD,'tower',.03)
+    tube([(x+.5,y-.9,z+2.05),(x+.5,y-2.0,z+.02)],.05,WT,'tower');[box((x+.5,y-.9-1.1*q,z+2.05-2.03*q),(.5,.08,.04),WT,'tower',.01) for q in(.25,.5,.75)]
+    C=[(.85,.15,.08),(.95,.78,.12),(.12,.38,.78)]
+    for i in range(5):uy=R.uniform(22,36);ux=R.uniform(-4.5,-1)+(1.6-.2*uy)-1.6;cyl((ux,uy,1.0),.04,2.0,WT);lathe([(0,2.4),(1.1,1.9),(1.08,1.86),(0,2.35)],(ux,uy,0),mat('u2%d'%i,C[i%3],.7),n=10)
+    PL=mat('pl2',(.10,.24,.08),.9)
+    for i in range(30):x=R.uniform(-30,-8);y=R.uniform(15,70);ball((x,y,hs(x,y)+.8),(R.uniform(1,2.4),R.uniform(1,2),R.uniform(1.2,2.5)),PL,'hill',sub=3,rough=.4)
+    k=1 if not alt else .6;light('SUN',(-10,-12,14),3.4*k,(1,.92,.78),.02,(0,8,0));light('AREA',(0,-3,6),80*k,(.7,.82,1),6,(0,5,0))
+    cam((-.3,-1.6,1.75),(.15,10,.9),21)
+TAGS=['pan','lid','tap','jug','jar','knob','towel','switch','window','tree','car','ground','house','trail','front','cabin','door','bed','desk','phone','closet','lamp','doors','panel','hatch','rail','stream','path','pack','log','beach','side','board','alarm','eyes','rocks','pool','ring','ladder','chair','sign','swimmer','heater','curtain','sofa','strip','candle','shore','hill','tower']
+PAL=[(r,g,b) for r in(0,.5,1) for g in(0,.5,1) for b in(0,.5,1)][1:]+[(.25,.75,.25),(.75,.25,.75),(.25,.25,.75),(.75,.75,.25),(.25,.75,.75),(.75,.25,.25),(.25,.25,.25),(.3,.95,.1),(.95,.1,.3),(.1,.3,.95),(.8,.3,.95),(.3,.8,.95),(.95,.8,.3),(.75,1,1),(1,.75,1),(1,1,.75),(.25,.5,0),(.5,.25,1),(1,.5,.25),(.25,1,.5),(.5,0,.25),(0,.25,.5),(0,.75,0),(0,.62,.75)]
 def emis(c):
     m=bpy.data.materials.new('x');m.use_nodes=True;t=m.node_tree;t.nodes.clear();e=t.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(*c,1);u=t.nodes.new('ShaderNodeOutputMaterial');t.links.new(e.outputs[0],u.inputs[0]);return m
 if __name__=='__main__':

@@ -1,0 +1,221 @@
+{
+ "id": "wyc-tsunami-signs",
+ "n": 22,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "shore",
+ "sky": "day",
+ "title": "The Sea Suddenly Runs Away. Look, Hill Or Tower? 🌊 #shorts",
+ "hook": "You are on the beach and the sea suddenly drains far away. Only one of these choices is safe.",
+ "keywords": [
+  "tsunami safety",
+  "beach safety",
+  "natural disasters",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "You are on the beach. The sea suddenly runs far away."
+  },
+  {
+   "text": "One. Walk out and look."
+  },
+  {
+   "text": "Two. Run up the hill."
+  },
+  {
+   "text": "Three. Climb the lifeguard tower."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Walk out? The water can come back as a huge wave."
+  },
+  {
+   "text": "The tower? It is too low and too close to the sea."
+  },
+  {
+   "text": "Up the hill, now. Go high and far from the sea. Stay there until it is safe."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "THE SEA",
+  "RUNS AWAY"
+ ],
+ "choices": [
+  [
+   "shore",
+   "WALK OUT"
+  ],
+  [
+   "hill",
+   "RUN UP THE HILL"
+  ],
+  [
+   "tower",
+   "CLIMB THE TOWER"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "WALK OUT?",
+   [
+    "THE WAVE",
+    "COMES BACK"
+   ]
+  ],
+  [
+   3,
+   "THE TOWER?",
+   [
+    "TOO LOW, TOO",
+    "CLOSE TO THE SEA"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. GO NOW",
+  "2. HIGH AND INLAND",
+  "3. STAY UNTIL SAFE"
+ ],
+ "cues": [
+  0,
+  4,
+  11
+ ],
+ "note": "a sea that drains fast is a warning sign",
+ "focus": "shore",
+ "source": "https://www.ready.gov/tsunamis",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     0.15,
+     0
+    ],
+    [
+     0.8,
+     1
+    ],
+    [
+     8.9,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "water",
+   "p": [
+    [
+     0,
+     2100
+    ],
+    [
+     5.3,
+     2100
+    ],
+    [
+     5.6,
+     1150
+    ],
+    [
+     5.95,
+     950
+    ],
+    [
+     6,
+     2100
+    ],
+    [
+     6.3,
+     2100
+    ],
+    [
+     6.6,
+     1350
+    ],
+    [
+     6.95,
+     1250
+    ],
+    [
+     7,
+     2100
+    ],
+    [
+     8.9,
+     2100
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.3,
+     0
+    ],
+    [
+     5.45,
+     0.9
+    ],
+    [
+     5.95,
+     0.3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.4,
+     0
+    ],
+    [
+     6.55,
+     0.7
+    ],
+    [
+     6.95,
+     0.2
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "sea",
+  "hits": [
+   [
+    0.3,
+    "far"
+   ],
+   [
+    5.45,
+    "plunge"
+   ],
+   [
+    6.5,
+    "plunge"
+   ]
+  ]
+ },
+ "rfocus": [
+  "hill",
+  1.3
+ ]
+}

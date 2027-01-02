@@ -1,0 +1,176 @@
+{
+ "id": "wyc-online-stranger",
+ "n": 23,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "bedroom",
+ "title": "A Stranger In Your Game Asks Where You Live 🎮 #shorts",
+ "hook": "Someone you do not know in your game asks for your address. Only one of these choices is safe.",
+ "keywords": [
+  "online safety",
+  "internet safety for kids",
+  "stranger danger",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "A stranger in your game asks where you live."
+  },
+  {
+   "text": "One. Tell him. He seems nice."
+  },
+  {
+   "text": "Two. Tell a parent."
+  },
+  {
+   "text": "Three. Keep it a secret."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "Tell him? Never give your address to people online."
+  },
+  {
+   "text": "A secret? Never hide this. An adult can help you."
+  },
+  {
+   "text": "Tell a parent right away. Never share your address. Never meet someone from a game without a parent."
+  },
+  {
+   "text": "Did you pick number two?"
+  }
+ ],
+ "head": [
+  "A STRANGER ASKS",
+  "WHERE YOU LIVE"
+ ],
+ "choices": [
+  [
+   "phone",
+   "TELL HIM"
+  ],
+  [
+   "door",
+   "TELL A PARENT"
+  ],
+  [
+   "desk",
+   "KEEP IT SECRET"
+  ]
+ ],
+ "right": 2,
+ "wrong": [
+  [
+   1,
+   "TELL HIM?",
+   [
+    "NEVER SHARE",
+    "YOUR ADDRESS"
+   ]
+  ],
+  [
+   3,
+   "A SECRET?",
+   [
+    "ALWAYS TELL",
+    "AN ADULT"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. TELL A PARENT",
+  "2. NO ADDRESS",
+  "3. NO MEETING"
+ ],
+ "cues": [
+  0,
+  5,
+  9
+ ],
+ "note": "online friends are still strangers",
+ "focus": "phone",
+ "source": "https://www.fbi.gov/fun-games/kids/safety-tips-text-version/",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "dark",
+   "p": [
+    [
+     0,
+     0.2
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     5,
+     0.1
+    ],
+    [
+     5.4,
+     0.35
+    ],
+    [
+     5.9,
+     0.35
+    ],
+    [
+     6,
+     0.1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.35,
+     0
+    ],
+    [
+     5.45,
+     0.4
+    ],
+    [
+     5.8,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "room",
+  "hits": [
+   [
+    0.05,
+    "bell"
+   ]
+  ]
+ }
+}

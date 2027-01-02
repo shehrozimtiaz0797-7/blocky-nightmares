@@ -1,0 +1,213 @@
+{
+ "id": "wyc-sneaker-wave",
+ "n": 26,
+ "ok": false,
+ "style": "wys_choice",
+ "set": "shore",
+ "sky": "day",
+ "title": "Big Waves Today. Where Is It Safe To Stand? 🌊 #shorts",
+ "hook": "The waves are big today and you want to play close to the water. Only one of these choices is safe.",
+ "keywords": [
+  "beach safety",
+  "sneaker waves",
+  "ocean safety",
+  "survival choices"
+ ],
+ "shots": [
+  {
+   "text": "Big waves today. You want to play close to the water."
+  },
+  {
+   "text": "One. Sit on the big log."
+  },
+  {
+   "text": "Two. Play at the edge with your back to the sea."
+  },
+  {
+   "text": "Three. Stay far back and watch the sea."
+  },
+  {
+   "text": "Choose. Now."
+  },
+  {
+   "text": "The log? A big wave can lift it and roll it."
+  },
+  {
+   "text": "Back to the sea? A surprise wave can run far up the beach."
+  },
+  {
+   "text": "Stay far back. Never turn your back on the sea. Keep off logs near the water."
+  },
+  {
+   "text": "Did you pick number three?"
+  }
+ ],
+ "head": [
+  "BIG WAVES",
+  "TODAY"
+ ],
+ "choices": [
+  [
+   "log",
+   "SIT ON THE LOG"
+  ],
+  [
+   "shore",
+   "PLAY AT THE EDGE"
+  ],
+  [
+   "hill",
+   "STAY FAR BACK"
+  ]
+ ],
+ "right": 3,
+ "wrong": [
+  [
+   1,
+   "THE LOG?",
+   [
+    "A WAVE CAN",
+    "ROLL IT"
+   ]
+  ],
+  [
+   2,
+   "BACK TO THE SEA?",
+   [
+    "SURPRISE WAVES",
+    "RUN FAR UP"
+   ]
+  ]
+ ],
+ "steps": [
+  "1. STAY FAR BACK",
+  "2. FACE THE SEA",
+  "3. OFF THE LOGS"
+ ],
+ "cues": [
+  0,
+  3,
+  10
+ ],
+ "note": "waves can run 150 feet up the beach",
+ "focus": "shore",
+ "source": "https://www.weather.gov/safety/sneaker-waves",
+ "fx": [
+  {
+   "k": "alt",
+   "p": [
+    [
+     0,
+     0
+    ],
+    [
+     8.9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "water",
+   "p": [
+    [
+     0,
+     2100
+    ],
+    [
+     5.3,
+     2100
+    ],
+    [
+     5.6,
+     1250
+    ],
+    [
+     5.95,
+     1150
+    ],
+    [
+     6,
+     2100
+    ],
+    [
+     6.3,
+     2100
+    ],
+    [
+     6.6,
+     1300
+    ],
+    [
+     6.95,
+     1200
+    ],
+    [
+     7,
+     2100
+    ],
+    [
+     8.9,
+     2100
+    ]
+   ]
+  },
+  {
+   "k": "shake",
+   "p": [
+    [
+     5.3,
+     0
+    ],
+    [
+     5.45,
+     0.8
+    ],
+    [
+     5.95,
+     0.2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6.4,
+     0
+    ],
+    [
+     6.55,
+     0.7
+    ],
+    [
+     6.95,
+     0.2
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ],
+ "snd": {
+  "bed": "sea",
+  "hits": [
+   [
+    0.2,
+    "plunge"
+   ],
+   [
+    5.45,
+    "plunge"
+   ],
+   [
+    6.5,
+    "plunge"
+   ]
+  ]
+ },
+ "rfocus": [
+  "hill",
+  1.3
+ ]
+}
