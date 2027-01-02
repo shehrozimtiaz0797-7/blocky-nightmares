@@ -1,7 +1,7 @@
 {
  "id": "wyc-tsunami-signs",
  "n": 22,
- "ok": false,
+ "ok": true,
  "style": "wys_choice",
  "set": "shore",
  "sky": "day",
