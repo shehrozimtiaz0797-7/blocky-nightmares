@@ -3,7 +3,7 @@ name: Would You Survive - choice Shorts
 # Runs on the clock, needs nobody: takes the next checked items (choice/items, "ok": true), fills the free slots of phone/slots.json for the next 38 hours,
 # renders, uploads (scheduled) to YouTube and TikTok. dry = only render to branch v/<id> (to look at a new item).
 on:
-  schedule: [{cron: "41 21 * * *"}, {cron: "11 6 * * *"}]
+  # 2 Jan 2027 11:25, owner: no more videos in the old style on this channel. The clock is off, do not start it again.
   workflow_dispatch:
     inputs:
       most: {description: "how many at most", default: "4"}
