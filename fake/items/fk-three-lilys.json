@@ -1,7 +1,7 @@
 {
  "id": "fk-three-lilys",
  "n": 30,
- "ok": false,
+ "ok": true,
  "style": "fake",
  "place": "school",
  "cast": {
