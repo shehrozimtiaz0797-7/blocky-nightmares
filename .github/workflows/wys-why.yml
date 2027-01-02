@@ -1,28 +1,37 @@
-name: WYS check
-# Read only: asks YouTube why the Shorts of Would You Survive? get no views (status, restrictions, kids flag, processing). Prints no login data.
+name: WYS - why no views (read only)
 on:
   workflow_dispatch:
-permissions: {}
+permissions: {contents: read}
 jobs:
-  check:
+  go:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 8
     steps:
       - env:
-          T: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
-          I: ${{ secrets.WYS_YT_CLIENT_ID }}
-          S: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          CI: ${{ secrets.WYS_YT_CLIENT_ID }}
+          CS: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          RT: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          CI2: ${{ secrets.YT_CLIENT_ID }}
+          CS2: ${{ secrets.YT_CLIENT_SECRET }}
+          RT2: ${{ secrets.BN_YT_REFRESH_TOKEN }}
         run: |
-          cat > c.js <<'E'
-          (async () => {
-            const e = process.env, k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.I, client_secret: e.S, refresh_token: e.T, grant_type: 'refresh_token' }) })).json();
-            if (!k.access_token) return console.log('R: login', k.error);
-            const g = async p => (await fetch('https://www.googleapis.com/youtube/v3/' + p, { headers: { Authorization: 'Bearer ' + k.access_token } })).json();
-            const c = (await g('channels?part=snippet,status,statistics,contentDetails,brandingSettings&mine=true')).items[0];
-            console.log('R: channel', JSON.stringify({ t: c.snippet.title, at: c.snippet.publishedAt, country: c.snippet.country, status: c.status, st: c.statistics, b: c.brandingSettings.channel }));
-            const l = await g('playlistItems?part=contentDetails&maxResults=30&playlistId=' + c.contentDetails.relatedPlaylists.uploads);
-            const v = await g('videos?part=snippet,status,contentDetails,statistics,processingDetails,topicDetails&id=' + l.items.map(x => x.contentDetails.videoId).join(','));
-            for (const x of v.items) console.log('R:', JSON.stringify({ id: x.id, t: x.snippet.title.slice(0, 40), at: x.snippet.publishedAt, cat: x.snippet.categoryId, lang: [x.snippet.defaultLanguage, x.snippet.defaultAudioLanguage], s: x.status, dur: x.contentDetails.duration, rat: x.contentDetails.contentRating, reg: x.contentDetails.regionRestriction, def: x.contentDetails.definition, pr: (x.processingDetails || {}).processingStatus, v: x.statistics.viewCount, topic: ((x.topicDetails || {}).topicCategories || []).map(z => z.split('/').pop()) }));
-          })();
+          cat > d.py <<'E'
+          import json,os,urllib.parse as U,urllib.request as R,urllib.error,datetime as dt
+          e=os.environ
+          def go(u,h=None,b=None):
+              try: return json.load(R.urlopen(R.Request(u,b,h or {}),timeout=60))
+              except urllib.error.HTTPError as x: return {'error':x.code,'why':x.read().decode()[:300]}
+          for n,a,b,c in(('WYS','CI','CS','RT'),('BLOCKY','CI2','CS2','RT2')):
+              t=go('https://oauth2.googleapis.com/token',None,U.urlencode(dict(client_id=e[a],client_secret=e[b],refresh_token=e[c].strip(),grant_type='refresh_token')).encode())
+              if 'access_token' not in t: print(n,'login failed');continue
+              h={'Authorization':'Bearer '+t['access_token']};A='https://www.googleapis.com/youtube/v3/'
+              ch=go(A+'channels?part=snippet,status,statistics,brandingSettings&mine=true',h)['items'][0]
+              print('RESULT',n,ch['snippet']['publishedAt'],ch['snippet'].get('country'),json.dumps(ch['status']),json.dumps(ch['statistics']))
+              ids=[x['contentDetails']['videoId'] for x in go(A+'playlistItems?part=contentDetails&maxResults=50&playlistId=UU'+ch['id'][2:],h).get('items',[])]
+              for v in go(A+'videos?part=status,statistics,contentDetails,snippet&id='+','.join(ids),h).get('items',[]):
+                  s=v['status'];print('V',n,v['id'],(s.get('publishAt') or v['snippet']['publishedAt'])[:16],s['privacyStatus'],s['uploadStatus'],'kids',s.get('madeForKids'),s.get('selfDeclaredMadeForKids'),v['contentDetails']['duration'],v['contentDetails'].get('regionRestriction'),v['contentDetails'].get('contentRating'),'views',v['statistics'].get('viewCount'),v['snippet']['title'][:40])
+              q=lambda **k:go('https://youtubeanalytics.googleapis.com/v2/reports?'+U.urlencode(dict(ids='channel==MINE',startDate='2026-12-01',endDate=dt.date.today().isoformat(),**k)),h)
+              for k in(dict(metrics='views,estimatedMinutesWatched,averageViewPercentage',dimensions='insightTrafficSourceType'),dict(metrics='views',dimensions='day'),dict(metrics='views,averageViewPercentage',dimensions='country',sort='-views',maxResults='6')):
+                  r=q(**k);print('A',n,k.get('dimensions'),json.dumps(r.get('rows') or r)[:900])
           E
-          node c.js
+          python3 d.py
