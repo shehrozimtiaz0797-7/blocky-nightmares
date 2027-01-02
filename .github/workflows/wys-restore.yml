@@ -1,0 +1,37 @@
+name: WYS - put stopped videos back on the schedule (owner request only)
+# 2 Jan 2027 12:09, owner: "jo phely chal rah hai wohi chalny do". Only private, never published videos of Would You Survive.
+on:
+  workflow_dispatch:
+    inputs:
+      plan: {description: 'comma list videoId|item|time', required: true}
+permissions: {contents: read}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          A: ${{ secrets.WYS_YT_CLIENT_ID }}
+          B: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          C: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.WYS_BUFFER_API_KEY }}
+          CHANNEL: wys
+          PLAN: ${{ inputs.plan }}
+        run: |
+          cat > /tmp/p.py <<'PY'
+          import json, os, subprocess, sys, urllib.parse as U, urllib.request as R
+          e = os.environ
+          def go(u, d=None, h={}, m=None): return json.load(R.urlopen(R.Request(u, d, h, method=m), timeout=60))
+          t = go('https://oauth2.googleapis.com/token', U.urlencode(dict(client_id=e['A'], client_secret=e['B'], refresh_token=e['C'], grant_type='refresh_token')).encode())['access_token']
+          H = {'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json'}; Y = 'https://www.googleapis.com/youtube/v3/'; me = go(Y + 'channels?part=id,snippet&mine=true', None, H)['items'][0]
+          if 'survive' not in me['snippet']['title'].lower(): sys.exit('REFUSING: other channel')
+          for x in e['PLAN'].split(','):
+              v, item, at = x.split('|'); it = go(Y + 'videos?part=status,snippet&id=' + v, None, H)['items'][0]; s = it['status']
+              if it['snippet']['channelId'] != me['id'] or s['privacyStatus'] != 'private': print('RESULT left as is', v, s['privacyStatus']); continue
+              st = {k: s[k] for k in ('selfDeclaredMadeForKids', 'embeddable', 'license', 'publicStatsViewable', 'containsSyntheticMedia') if k in s}; st.update(privacyStatus='private', publishAt=at)
+              go(Y + 'videos?part=status', json.dumps(dict(id=v, status=st)).encode(), H, 'PUT'); print('RESULT YouTube', v, item, go(Y + 'videos?part=status&id=' + v, None, H)['items'][0]['status'].get('publishAt'), flush=True)
+              sha = subprocess.run(['git', 'ls-remote', 'origin', 'refs/heads/v/' + item], capture_output=True, text=True).stdout.split()[0]
+              r = subprocess.run([sys.executable, 'blocky/tiktok.py', 'schedule', 'https://raw.githubusercontent.com/%s/%s/final.mp4' % (e['GITHUB_REPOSITORY'], sha), at], env=dict(e, STORY='choice/items/%s.json' % item), capture_output=True, text=True); print('RESULT', item, (r.stdout + r.stderr).strip()[-200:], flush=True)
+          PY
+          python3 /tmp/p.py
