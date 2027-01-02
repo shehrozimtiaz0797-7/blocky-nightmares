@@ -9,6 +9,14 @@ def main():
     slots = json.load(urllib.request.urlopen('https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/dusk/state.json?t=%d' % now.timestamp(), timeout=40))['slots']
     ch = [c for c in tiktok.channels() if str(c.get('service', '')).lower() == 'tiktok' and str(c.get('name', '')).lower() == 'welcometoduskville']
     if not ch: sys.exit('welcometoduskville is not in this Buffer account')
+    for at, r in slots.items():          # 2 Jan 2027: a planned post follows when the film gets another time
+        p = led.get(r['item']); f = lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+        if not p or p['at'] == at or f(p['at']) < now + dt.timedelta(minutes=15) or f(at) < now + dt.timedelta(minutes=15): continue
+        q = tiktok.q; text = '%s\n\n%s\n\n#animatedstory #mystery #scarystory #plottwist #storytime #duskville' % (r['title'].replace(' #shorts', ''), r['hook'])
+        res = tiktok.gql('mutation { editPost(input: { id: %s, text: %s, schedulingType: automatic, assets: [ { video: { url: %s } } ], mode: customScheduled, dueAt: %s }) { ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }' % (q(p['post']), q(text), q(r['url']), q(at)))['editPost']
+        if not res.get('post'): print('RESULT not moved', r['item'], res); continue
+        p['at'] = at; print('RESULT TikTok moved', r['item'], res['post'], flush=True); json.dump(led, open(L, 'w'), indent=1); sh('git', 'add', L); sh('git', 'commit', '-qm', 'Duskville TikTok: another time for ' + r['item'])
+        sh('git', 'pull', '-q', '--rebase', 'origin', 'main'); sh('git', 'push', '-q', 'origin', 'HEAD:main')
     for at, r in sorted(slots.items()):
         t = dt.datetime.fromisoformat(at.replace('Z', '+00:00'))
         if r['item'] in led or not r.get('url') or t < now - dt.timedelta(hours=20): continue
