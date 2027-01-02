@@ -1,0 +1,34 @@
+name: WYS - privacy back to how it was (owner request only)
+# 2 Jan 2027 12:13, owner: "tm khud lo jo setting karni wys ki khud kar lo". Only these six videos; nothing is deleted.
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - env:
+          A: ${{ secrets.WYS_YT_CLIENT_ID }}
+          B: ${{ secrets.WYS_YT_CLIENT_SECRET }}
+          C: ${{ secrets.WYS_YT_REFRESH_TOKEN }}
+        run: |
+          cat > /tmp/p.py <<'PY'
+          import json, os, sys, time, urllib.parse as U, urllib.request as R
+          e = os.environ
+          def go(u, d=None, h={}, m=None):
+              for n in range(5):
+                  try: return json.load(R.urlopen(R.Request(u, d, h, method=m), timeout=60))
+                  except Exception as q:
+                      if n == 4: raise
+                      time.sleep(6)
+          t = go('https://oauth2.googleapis.com/token', U.urlencode(dict(client_id=e['A'], client_secret=e['B'], refresh_token=e['C'], grant_type='refresh_token')).encode())['access_token']
+          H = {'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json'}; Y = 'https://www.googleapis.com/youtube/v3/'; me = go(Y + 'channels?part=id,snippet&mine=true', None, H)['items'][0]
+          if 'survive' not in me['snippet']['title'].lower(): sys.exit('REFUSING: other channel')
+          for v, want in (('lYkJCWPbLFs', 'private'), ('lBkiUk7AyVk', 'private'), ('uE77oiwPzjA', 'private'), ('Br8QHldJxxc', 'private'), ('VBp7tfiZnTg', 'public'), ('jhU6AQ3FgwE', 'public')):
+              it = go(Y + 'videos?part=status,snippet&id=' + v, None, H)['items'][0]; s = it['status']
+              if it['snippet']['channelId'] != me['id'] or s['privacyStatus'] == want: print('RESULT nothing to do', v, s['privacyStatus']); continue
+              st = {k: s[k] for k in ('selfDeclaredMadeForKids', 'embeddable', 'license', 'publicStatsViewable', 'containsSyntheticMedia') if k in s}; st['privacyStatus'] = want
+              print('RESULT', v, go(Y + 'videos?part=status', json.dumps(dict(id=v, status=st)).encode(), H, 'PUT')['status']['privacyStatus'], it['snippet']['title'][:50], flush=True)
+          PY
+          python3 /tmp/p.py
