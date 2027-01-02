@@ -1,0 +1,81 @@
+{
+ "id": "fk-park-moms",
+ "n": 33,
+ "ok": false,
+ "style": "fake",
+ "place": "park",
+ "cast": {
+  "shirt": [
+   0.8,
+   0.35,
+   0.3
+  ],
+  "pants": [
+   0.15,
+   0.15,
+   0.22
+  ],
+  "hair": [
+   0.2,
+   0.1,
+   0.05
+  ],
+  "extra": [
+   "dress",
+   "bun"
+  ]
+ },
+ "acts": [
+  "smile",
+  "wave",
+  "laugh"
+ ],
+ "fake": 2,
+ "clue": "shadow",
+ "reveal": "dark",
+ "title": "3 Moms Wait At The Park At Night. One Has NO Shadow 😨 #shorts",
+ "hook": "Three moms wait for their kids at the park at night. Look under the lamp.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "mom horror",
+  "shadow horror"
+ ],
+ "shots": [
+  {
+   "text": "Three moms wait at the park at night. One of them is not a mom."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is laughing."
+  },
+  {
+   "text": "Look at the ground under the lamp. One has no shadow."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number two. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "3 MOMS AT",
+  "THE PARK AT NIGHT"
+ ],
+ "head2": [
+  "ONE OF THEM",
+  "IS NOT A MOM"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE GROUND"
+ ],
+ "answer": "SHE HAS NO SHADOW",
+ "she": true
+}

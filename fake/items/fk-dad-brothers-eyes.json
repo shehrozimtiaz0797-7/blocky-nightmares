@@ -1,0 +1,79 @@
+{
+ "id": "fk-dad-brothers-eyes",
+ "n": 29,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.15,
+   0.35,
+   0.55
+  ],
+  "pants": [
+   0.15,
+   0.15,
+   0.2
+  ],
+  "hair": [
+   0.1,
+   0.06,
+   0.03
+  ],
+  "extra": [
+   "moustache"
+  ]
+ },
+ "acts": [
+  "smile",
+  "nod",
+  "smile"
+ ],
+ "fake": 2,
+ "clue": "eyes",
+ "reveal": "tall",
+ "title": "Dad And His 2 Brothers At The Door. One NEVER Blinks 😨 #shorts",
+ "hook": "Dad and his two brothers stand at the door and smile. Look into their eyes.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "dad horror",
+  "he never blinks"
+ ],
+ "shots": [
+  {
+   "text": "Dad and his two brothers are at the door. One of them is not his brother."
+  },
+  {
+   "text": "Number one is smiling."
+  },
+  {
+   "text": "Number two is nodding."
+  },
+  {
+   "text": "Number three is smiling."
+  },
+  {
+   "text": "Look into their eyes. One of them never blinks."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "DAD AND HIS",
+  "2 BROTHERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "HIS BROTHER"
+ ],
+ "look": [
+  "LOOK INTO",
+  "THEIR EYES"
+ ],
+ "answer": "HE NEVER BLINKS"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "fk-rain-grandpas",
+ "n": 32,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.35,
+   0.3,
+   0.25
+  ],
+  "pants": [
+   0.2,
+   0.18,
+   0.15
+  ],
+  "hair": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "extra": [
+   "glasses",
+   "cap"
+  ],
+  "cap": [
+   0.25,
+   0.2,
+   0.15
+  ]
+ },
+ "acts": [
+  "nod",
+  "wave",
+  "point"
+ ],
+ "fake": 3,
+ "clue": "float",
+ "reveal": "tall",
+ "title": "3 Grandpas Wait In The Rain. One Is NOT Standing 😨 #shorts",
+ "hook": "Three grandpas wait for you at the bus stop in the rain. Look at their feet.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "grandpa horror",
+  "rain horror"
+ ],
+ "shots": [
+  {
+   "text": "Three grandpas wait at the bus stop in the rain. One of them is not a grandpa."
+  },
+  {
+   "text": "Number one is nodding."
+  },
+  {
+   "text": "Number two is waving."
+  },
+  {
+   "text": "Number three is pointing."
+  },
+  {
+   "text": "Look at their feet. One of them is not on the ground."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number three. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "3 GRANDPAS",
+  "IN THE RAIN"
+ ],
+ "head2": [
+  "ONE OF THEM IS",
+  "NOT HUMAN"
+ ],
+ "look": [
+  "LOOK AT",
+  "THEIR FEET"
+ ],
+ "answer": "HE IS FLOATING"
+}

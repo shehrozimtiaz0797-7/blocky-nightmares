@@ -1,0 +1,80 @@
+{
+ "id": "fk-big-brothers",
+ "n": 34,
+ "ok": false,
+ "style": "fake",
+ "place": "street",
+ "cast": {
+  "shirt": [
+   0.12,
+   0.4,
+   0.2
+  ],
+  "pants": [
+   0.1,
+   0.1,
+   0.18
+  ],
+  "hair": [
+   0.12,
+   0.07,
+   0.03
+  ],
+  "size": 0.92,
+  "extra": [
+   "backpack"
+  ]
+ },
+ "acts": [
+  "laugh",
+  "stare",
+  "wave"
+ ],
+ "fake": 2,
+ "clue": "reflect",
+ "reveal": "lunge",
+ "title": "My 3 Big Brothers Walk Me Home. One Has NO Reflection 😨 #shorts",
+ "hook": "Your three big brothers walk you home on the wet road. Look at the puddle.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "brother horror",
+  "reflection horror"
+ ],
+ "shots": [
+  {
+   "text": "My three big brothers walk me home. One of them is not my brother."
+  },
+  {
+   "text": "Number one is laughing."
+  },
+  {
+   "text": "Number two is staring."
+  },
+  {
+   "text": "Number three is waving."
+  },
+  {
+   "text": "Look at the wet road. One has no reflection."
+  },
+  {
+   "text": "Did you find him?"
+  },
+  {
+   "text": "It's number two. And now, he knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3 BIG",
+  "BROTHERS"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "MY BROTHER"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE WET ROAD"
+ ],
+ "answer": "NO REFLECTION"
+}

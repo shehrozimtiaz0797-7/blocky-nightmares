@@ -1,0 +1,81 @@
+{
+ "id": "fk-big-sisters",
+ "n": 31,
+ "ok": false,
+ "style": "fake",
+ "place": "porch",
+ "cast": {
+  "shirt": [
+   0.2,
+   0.5,
+   0.45
+  ],
+  "pants": [
+   0.1,
+   0.1,
+   0.14
+  ],
+  "hair": [
+   0.35,
+   0.18,
+   0.07
+  ],
+  "extra": [
+   "long",
+   "scarf"
+  ]
+ },
+ "acts": [
+  "wave",
+  "smile",
+  "stare"
+ ],
+ "fake": 2,
+ "clue": "horns",
+ "reveal": "lunge",
+ "title": "My 3 Big Sisters Came Home Late. Look At The Shadows 😨 #shorts",
+ "hook": "Your three big sisters come home late at night. Look at their shadows on the porch.",
+ "keywords": [
+  "find the fake",
+  "spot the difference",
+  "sister horror",
+  "shadow horror"
+ ],
+ "shots": [
+  {
+   "text": "My three big sisters came home late. One of them is not my sister."
+  },
+  {
+   "text": "Number one is waving."
+  },
+  {
+   "text": "Number two is smiling."
+  },
+  {
+   "text": "Number three is staring."
+  },
+  {
+   "text": "Look at their shadows. One is not a human shadow."
+  },
+  {
+   "text": "Did you find her?"
+  },
+  {
+   "text": "It's number two. And now, she knows that you know."
+  }
+ ],
+ "head": [
+  "MY 3 BIG SISTERS",
+  "CAME HOME LATE"
+ ],
+ "head2": [
+  "ONE IS NOT",
+  "MY SISTER"
+ ],
+ "look": [
+  "LOOK AT",
+  "THE SHADOWS"
+ ],
+ "answer": "NOT A HUMAN SHADOW",
+ "she": true
+}
