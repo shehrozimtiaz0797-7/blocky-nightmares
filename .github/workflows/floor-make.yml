@@ -1,0 +1,46 @@
+name: WYS - falling floor film
+# 2 Jan 2027: new style for Would You Survive (owner chose it from three pictures). Simulation -> 3D pictures -> words and sound -> release "floor-films". Uploads nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      seed: {description: 'number of the game (python sim.py find A B lists good ones)', required: true}
+      name: {description: 'name of the film', required: true}
+run-name: Falling floor ${{ inputs.name }}
+permissions: {contents: write}
+env: {SEED: '${{ inputs.seed }}', NAME: '${{ inputs.name }}'}
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          cd floor; python sim.py "$SEED"; N=$(python -c "import json;print(len(json.load(open('sim.json'))['F']))"); A=$((N*${{ matrix.k }}/10)); B=$((N*(${{ matrix.k }}+1)/10-1))
+          python render.py $A-$B o 20 720 2>&1 | grep -E "Error|error" || true
+          for f in $(seq $A $B); do [ -s o/f$(printf %05d $f).png ] || python render.py $f-$f o 20 720 > /dev/null 2>&1; done
+          mkdir -p p; ffmpeg -v error -framerate 24 -start_number $A -i o/f%05d.png -frames:v $((B-A+1)) -c:v libx264 -crf 10 -pix_fmt yuv420p p/p${{ matrix.k }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: 'floor-${{ matrix.k }}', path: floor/p, retention-days: 3}
+  finish:
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: floor-*, path: floor/p, merge-multiple: true}
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 8; done
+          pip install -q numpy opencv-python-headless pillow edge-tts
+          cd floor; curl -fsSL --retry 5 -o NB.ttf https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/dusk/NB.ttf
+          python3 sim.py "$SEED"; python3 voices.py v; for k in 0 1 2 3 4 5 6 7 8 9; do echo "file 'p/p$k.mp4'"; done > l.txt
+          ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy all.mp4; python3 finish.py all.mp4 v "$NAME.mp4"
+          ffmpeg -v error -y -i "$NAME.mp4" -vf "fps=1,scale=270:-1,tile=7x3" -frames:v 1 "$NAME.jpg"; ffmpeg -i "$NAME.mp4" -vf blackdetect=d=0.1 -af ebur128=framelog=quiet -f null - 2>&1 | grep -E "  I:|black_start" || true
+          gh release view floor-films > /dev/null 2>&1 || gh release create floor-films --title "Falling floor films" --notes "Finished films" --latest=false
+          gh release upload floor-films "$NAME.mp4" "$NAME.jpg" --clobber
