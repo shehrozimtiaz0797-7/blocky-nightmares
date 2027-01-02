@@ -3,7 +3,7 @@
  "n": 32,
  "ok": false,
  "style": "fake",
- "place": "street",
+ "place": "park",
  "cast": {
   "shirt": [
    0.45,
@@ -38,17 +38,17 @@
  "fake": 2,
  "clue": "float",
  "reveal": "tall",
- "title": "3 Grandpas Wait In The Rain. One Is NOT Standing 😨 #shorts",
- "hook": "Three grandpas wait for you at the bus stop in the rain. Look at their feet.",
+ "title": "3 Grandpas In The Park At Night. One Is NOT Standing 😨 #shorts",
+ "hook": "Three grandpas wait for you in the park at night. Look at their feet.",
  "keywords": [
   "find the fake",
   "spot the difference",
   "grandpa horror",
-  "rain horror"
+  "park horror"
  ],
  "shots": [
   {
-   "text": "Three grandpas wait at the bus stop in the rain. One of them is not a grandpa."
+   "text": "Three grandpas wait in the park at night. One of them is not a grandpa."
   },
   {
    "text": "Number one is nodding."
@@ -71,7 +71,7 @@
  ],
  "head": [
   "3 GRANDPAS",
-  "IN THE RAIN"
+  "IN THE PARK"
  ],
  "head2": [
   "ONE OF THEM IS",

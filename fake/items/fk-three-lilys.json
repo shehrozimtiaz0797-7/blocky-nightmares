@@ -29,7 +29,7 @@
  "names": [
   "LILY",
   "LILY",
-  "L1LY"
+  "LILLY"
  ],
  "acts": [
   "wave",
@@ -82,6 +82,6 @@
   "READ THEIR",
   "NAMES"
  ],
- "answer": "A 1 NOT AN L",
+ "answer": "ONE L TOO MANY",
  "she": true
 }
